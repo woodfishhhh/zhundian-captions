@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible problem in an implemented experiment or product path.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Do not include API keys, cookies, private media, authorization headers, or reusable signed URLs.
+  - type: input
+    id: surface
+    attributes:
+      label: Surface
+      description: Script, module, platform, mode, browser, and media protocol if known.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior
+      description: Include media-time symptoms and visible mode/delay state, not only wall-clock impressions.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide minimal steps and non-secret environment details.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Sanitized metrics, artifact names, sync error, actual delay, or recovery events.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed credentials, cookies, signed URLs and private media.
+          required: true

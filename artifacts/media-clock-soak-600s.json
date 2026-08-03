@@ -1,0 +1,4542 @@
+{
+  "generatedAt": "2026-08-03T08:35:20.876Z",
+  "reanalyzedFromGeneratedAt": "2026-08-03T08:33:01.643Z",
+  "durationSec": 600,
+  "wallPlaybackMs": 607900,
+  "sampleCount": 607,
+  "cueCount": 120,
+  "scheduledCueCount": 120,
+  "cueSyncErrorMs": {
+    "count": 120,
+    "min": 0,
+    "median": 0,
+    "p95": 0,
+    "max": 0
+  },
+  "signedCueSyncErrorMs": {
+    "count": 120,
+    "min": 0,
+    "median": 0,
+    "p95": 0,
+    "max": 0
+  },
+  "captionClockAccumulatedDriftMs": 0,
+  "wallClockPhaseErrorMs": {
+    "count": 607,
+    "min": -7900.929,
+    "median": -195.218,
+    "p95": -138.128,
+    "max": -128.527
+  },
+  "wallClockPhaseChangeMs": -7762.079,
+  "endedMediaTimeSec": 600,
+  "mediaEvents": [
+    {
+      "event": "waiting",
+      "atEpochMs": 1785745367546,
+      "mediaTimeSec": 0
+    },
+    {
+      "event": "playing",
+      "atEpochMs": 1785745367611,
+      "mediaTimeSec": 0
+    },
+    {
+      "event": "ended",
+      "atEpochMs": 1785745975446,
+      "mediaTimeSec": 600
+    }
+  ],
+  "acceptance": {
+    "playedAtLeastTenMinutes": true,
+    "allCuesDisplayed": true,
+    "p95CueSyncErrorAtMost300Ms": true,
+    "absoluteCaptionClockDriftAtMost300Ms": true
+  },
+  "samples": [
+    {
+      "atEpochMs": 1785745368549,
+      "mediaTimeSec": 0.874473,
+      "wallElapsedMs": 1003,
+      "phaseErrorMs": -128.52700000000004
+    },
+    {
+      "atEpochMs": 1785745369549,
+      "mediaTimeSec": 1.866661,
+      "wallElapsedMs": 2003,
+      "phaseErrorMs": -136.33900000000017
+    },
+    {
+      "atEpochMs": 1785745370546,
+      "mediaTimeSec": 2.866196,
+      "wallElapsedMs": 3000,
+      "phaseErrorMs": -133.8040000000001
+    },
+    {
+      "atEpochMs": 1785745371549,
+      "mediaTimeSec": 3.871177,
+      "wallElapsedMs": 4003,
+      "phaseErrorMs": -131.82300000000032
+    },
+    {
+      "atEpochMs": 1785745372549,
+      "mediaTimeSec": 4.873323,
+      "wallElapsedMs": 5003,
+      "phaseErrorMs": -129.67699999999968
+    },
+    {
+      "atEpochMs": 1785745373546,
+      "mediaTimeSec": 5.862419,
+      "wallElapsedMs": 6000,
+      "phaseErrorMs": -137.58100000000013
+    },
+    {
+      "atEpochMs": 1785745374547,
+      "mediaTimeSec": 6.865321,
+      "wallElapsedMs": 7001,
+      "phaseErrorMs": -135.6790000000001
+    },
+    {
+      "atEpochMs": 1785745375549,
+      "mediaTimeSec": 7.870536,
+      "wallElapsedMs": 8003,
+      "phaseErrorMs": -132.46399999999994
+    },
+    {
+      "atEpochMs": 1785745376547,
+      "mediaTimeSec": 8.868184,
+      "wallElapsedMs": 9001,
+      "phaseErrorMs": -132.8160000000007
+    },
+    {
+      "atEpochMs": 1785745377550,
+      "mediaTimeSec": 9.865093,
+      "wallElapsedMs": 10004,
+      "phaseErrorMs": -138.90699999999924
+    },
+    {
+      "atEpochMs": 1785745378546,
+      "mediaTimeSec": 10.864228,
+      "wallElapsedMs": 11000,
+      "phaseErrorMs": -135.77199999999903
+    },
+    {
+      "atEpochMs": 1785745379550,
+      "mediaTimeSec": 11.86939,
+      "wallElapsedMs": 12004,
+      "phaseErrorMs": -134.61000000000058
+    },
+    {
+      "atEpochMs": 1785745380550,
+      "mediaTimeSec": 12.87217,
+      "wallElapsedMs": 13004,
+      "phaseErrorMs": -131.82999999999993
+    },
+    {
+      "atEpochMs": 1785745381546,
+      "mediaTimeSec": 13.859717,
+      "wallElapsedMs": 14000,
+      "phaseErrorMs": -140.28299999999945
+    },
+    {
+      "atEpochMs": 1785745382546,
+      "mediaTimeSec": 14.862469,
+      "wallElapsedMs": 15000,
+      "phaseErrorMs": -137.53099999999904
+    },
+    {
+      "atEpochMs": 1785745383548,
+      "mediaTimeSec": 15.867469,
+      "wallElapsedMs": 16002,
+      "phaseErrorMs": -134.53100000000086
+    },
+    {
+      "atEpochMs": 1785745384546,
+      "mediaTimeSec": 16.867027,
+      "wallElapsedMs": 17000,
+      "phaseErrorMs": -132.97299999999814
+    },
+    {
+      "atEpochMs": 1785745385547,
+      "mediaTimeSec": 17.860825,
+      "wallElapsedMs": 18001,
+      "phaseErrorMs": -140.1750000000029
+    },
+    {
+      "atEpochMs": 1785745386546,
+      "mediaTimeSec": 18.859943,
+      "wallElapsedMs": 19000,
+      "phaseErrorMs": -140.05699999999706
+    },
+    {
+      "atEpochMs": 1785745387546,
+      "mediaTimeSec": 19.862557,
+      "wallElapsedMs": 20000,
+      "phaseErrorMs": -137.4429999999993
+    },
+    {
+      "atEpochMs": 1785745388546,
+      "mediaTimeSec": 20.865819,
+      "wallElapsedMs": 21000,
+      "phaseErrorMs": -134.1810000000005
+    },
+    {
+      "atEpochMs": 1785745389546,
+      "mediaTimeSec": 21.867421,
+      "wallElapsedMs": 22000,
+      "phaseErrorMs": -132.57900000000154
+    },
+    {
+      "atEpochMs": 1785745390546,
+      "mediaTimeSec": 22.859891,
+      "wallElapsedMs": 23000,
+      "phaseErrorMs": -140.10900000000038
+    },
+    {
+      "atEpochMs": 1785745391546,
+      "mediaTimeSec": 23.861924,
+      "wallElapsedMs": 24000,
+      "phaseErrorMs": -138.07600000000093
+    },
+    {
+      "atEpochMs": 1785745392546,
+      "mediaTimeSec": 24.86443,
+      "wallElapsedMs": 25000,
+      "phaseErrorMs": -135.5699999999997
+    },
+    {
+      "atEpochMs": 1785745393546,
+      "mediaTimeSec": 25.866711,
+      "wallElapsedMs": 26000,
+      "phaseErrorMs": -133.28900000000067
+    },
+    {
+      "atEpochMs": 1785745394546,
+      "mediaTimeSec": 26.858791,
+      "wallElapsedMs": 27000,
+      "phaseErrorMs": -141.20899999999892
+    },
+    {
+      "atEpochMs": 1785745395546,
+      "mediaTimeSec": 27.861649,
+      "wallElapsedMs": 28000,
+      "phaseErrorMs": -138.35099999999875
+    },
+    {
+      "atEpochMs": 1785745396546,
+      "mediaTimeSec": 28.864178,
+      "wallElapsedMs": 29000,
+      "phaseErrorMs": -135.82200000000012
+    },
+    {
+      "atEpochMs": 1785745397546,
+      "mediaTimeSec": 29.86622,
+      "wallElapsedMs": 30000,
+      "phaseErrorMs": -133.78000000000247
+    },
+    {
+      "atEpochMs": 1785745398546,
+      "mediaTimeSec": 30.858038,
+      "wallElapsedMs": 31000,
+      "phaseErrorMs": -141.96199999999953
+    },
+    {
+      "atEpochMs": 1785745399546,
+      "mediaTimeSec": 31.860266,
+      "wallElapsedMs": 32000,
+      "phaseErrorMs": -139.73400000000038
+    },
+    {
+      "atEpochMs": 1785745400546,
+      "mediaTimeSec": 32.863605,
+      "wallElapsedMs": 33000,
+      "phaseErrorMs": -136.3949999999968
+    },
+    {
+      "atEpochMs": 1785745401546,
+      "mediaTimeSec": 33.86627,
+      "wallElapsedMs": 34000,
+      "phaseErrorMs": -133.7300000000032
+    },
+    {
+      "atEpochMs": 1785745402547,
+      "mediaTimeSec": 34.857342,
+      "wallElapsedMs": 35001,
+      "phaseErrorMs": -143.6579999999958
+    },
+    {
+      "atEpochMs": 1785745403548,
+      "mediaTimeSec": 35.861543,
+      "wallElapsedMs": 36002,
+      "phaseErrorMs": -140.45700000000215
+    },
+    {
+      "atEpochMs": 1785745404546,
+      "mediaTimeSec": 36.861872,
+      "wallElapsedMs": 37000,
+      "phaseErrorMs": -138.12800000000425
+    },
+    {
+      "atEpochMs": 1785745405547,
+      "mediaTimeSec": 37.865839,
+      "wallElapsedMs": 38001,
+      "phaseErrorMs": -135.16100000000006
+    },
+    {
+      "atEpochMs": 1785745406547,
+      "mediaTimeSec": 38.857174,
+      "wallElapsedMs": 39001,
+      "phaseErrorMs": -143.82600000000093
+    },
+    {
+      "atEpochMs": 1785745407547,
+      "mediaTimeSec": 39.86008,
+      "wallElapsedMs": 40001,
+      "phaseErrorMs": -140.91999999999825
+    },
+    {
+      "atEpochMs": 1785745408547,
+      "mediaTimeSec": 40.861558,
+      "wallElapsedMs": 41001,
+      "phaseErrorMs": -139.44199999999546
+    },
+    {
+      "atEpochMs": 1785745409547,
+      "mediaTimeSec": 41.864179,
+      "wallElapsedMs": 42001,
+      "phaseErrorMs": -136.82100000000355
+    },
+    {
+      "atEpochMs": 1785745410546,
+      "mediaTimeSec": 42.855318,
+      "wallElapsedMs": 43000,
+      "phaseErrorMs": -144.6820000000007
+    },
+    {
+      "atEpochMs": 1785745411547,
+      "mediaTimeSec": 43.858914,
+      "wallElapsedMs": 44001,
+      "phaseErrorMs": -142.08600000000297
+    },
+    {
+      "atEpochMs": 1785745412547,
+      "mediaTimeSec": 44.860942,
+      "wallElapsedMs": 45001,
+      "phaseErrorMs": -140.05799999999726
+    },
+    {
+      "atEpochMs": 1785745413547,
+      "mediaTimeSec": 45.863602,
+      "wallElapsedMs": 46001,
+      "phaseErrorMs": -137.39800000000105
+    },
+    {
+      "atEpochMs": 1785745414547,
+      "mediaTimeSec": 46.855331,
+      "wallElapsedMs": 47001,
+      "phaseErrorMs": -145.6690000000017
+    },
+    {
+      "atEpochMs": 1785745415547,
+      "mediaTimeSec": 47.857697,
+      "wallElapsedMs": 48001,
+      "phaseErrorMs": -143.30299999999988
+    },
+    {
+      "atEpochMs": 1785745416547,
+      "mediaTimeSec": 48.860877,
+      "wallElapsedMs": 49001,
+      "phaseErrorMs": -140.1229999999996
+    },
+    {
+      "atEpochMs": 1785745417547,
+      "mediaTimeSec": 49.863427,
+      "wallElapsedMs": 50001,
+      "phaseErrorMs": -137.57299999999668
+    },
+    {
+      "atEpochMs": 1785745418547,
+      "mediaTimeSec": 50.854712,
+      "wallElapsedMs": 51001,
+      "phaseErrorMs": -146.28800000000047
+    },
+    {
+      "atEpochMs": 1785745419546,
+      "mediaTimeSec": 51.856314,
+      "wallElapsedMs": 52000,
+      "phaseErrorMs": -143.6860000000015
+    },
+    {
+      "atEpochMs": 1785745420547,
+      "mediaTimeSec": 52.860328,
+      "wallElapsedMs": 53001,
+      "phaseErrorMs": -140.67199999999866
+    },
+    {
+      "atEpochMs": 1785745421547,
+      "mediaTimeSec": 53.862895,
+      "wallElapsedMs": 54001,
+      "phaseErrorMs": -138.10499999999593
+    },
+    {
+      "atEpochMs": 1785745422547,
+      "mediaTimeSec": 54.854205,
+      "wallElapsedMs": 55001,
+      "phaseErrorMs": -146.79499999999825
+    },
+    {
+      "atEpochMs": 1785745423547,
+      "mediaTimeSec": 55.856547,
+      "wallElapsedMs": 56001,
+      "phaseErrorMs": -144.45300000000134
+    },
+    {
+      "atEpochMs": 1785745424547,
+      "mediaTimeSec": 56.859316,
+      "wallElapsedMs": 57001,
+      "phaseErrorMs": -141.6840000000011
+    },
+    {
+      "atEpochMs": 1785745425547,
+      "mediaTimeSec": 57.86177,
+      "wallElapsedMs": 58001,
+      "phaseErrorMs": -139.2300000000032
+    },
+    {
+      "atEpochMs": 1785745426548,
+      "mediaTimeSec": 58.854292,
+      "wallElapsedMs": 59002,
+      "phaseErrorMs": -147.70799999999872
+    },
+    {
+      "atEpochMs": 1785745427548,
+      "mediaTimeSec": 59.856245,
+      "wallElapsedMs": 60002,
+      "phaseErrorMs": -145.75499999999738
+    },
+    {
+      "atEpochMs": 1785745428548,
+      "mediaTimeSec": 60.858963,
+      "wallElapsedMs": 61002,
+      "phaseErrorMs": -143.03699999999662
+    },
+    {
+      "atEpochMs": 1785745429548,
+      "mediaTimeSec": 61.860986,
+      "wallElapsedMs": 62002,
+      "phaseErrorMs": -141.01400000000285
+    },
+    {
+      "atEpochMs": 1785745430548,
+      "mediaTimeSec": 62.852891,
+      "wallElapsedMs": 63002,
+      "phaseErrorMs": -149.10899999999674
+    },
+    {
+      "atEpochMs": 1785745431548,
+      "mediaTimeSec": 63.855989,
+      "wallElapsedMs": 64002,
+      "phaseErrorMs": -146.0109999999986
+    },
+    {
+      "atEpochMs": 1785745432546,
+      "mediaTimeSec": 64.856604,
+      "wallElapsedMs": 65000,
+      "phaseErrorMs": -143.39599999999336
+    },
+    {
+      "atEpochMs": 1785745433548,
+      "mediaTimeSec": 65.861068,
+      "wallElapsedMs": 66002,
+      "phaseErrorMs": -140.9320000000007
+    },
+    {
+      "atEpochMs": 1785745434548,
+      "mediaTimeSec": 66.852232,
+      "wallElapsedMs": 67002,
+      "phaseErrorMs": -149.7679999999964
+    },
+    {
+      "atEpochMs": 1785745435548,
+      "mediaTimeSec": 67.854849,
+      "wallElapsedMs": 68002,
+      "phaseErrorMs": -147.15099999999802
+    },
+    {
+      "atEpochMs": 1785745436548,
+      "mediaTimeSec": 68.857338,
+      "wallElapsedMs": 69002,
+      "phaseErrorMs": -144.66199999999662
+    },
+    {
+      "atEpochMs": 1785745437548,
+      "mediaTimeSec": 69.860128,
+      "wallElapsedMs": 70002,
+      "phaseErrorMs": -141.87200000000303
+    },
+    {
+      "atEpochMs": 1785745438548,
+      "mediaTimeSec": 70.851807,
+      "wallElapsedMs": 71002,
+      "phaseErrorMs": -150.1929999999993
+    },
+    {
+      "atEpochMs": 1785745439548,
+      "mediaTimeSec": 71.854398,
+      "wallElapsedMs": 72002,
+      "phaseErrorMs": -147.60199999999895
+    },
+    {
+      "atEpochMs": 1785745440548,
+      "mediaTimeSec": 72.857006,
+      "wallElapsedMs": 73002,
+      "phaseErrorMs": -144.99400000000605
+    },
+    {
+      "atEpochMs": 1785745441546,
+      "mediaTimeSec": 73.857416,
+      "wallElapsedMs": 74000,
+      "phaseErrorMs": -142.58400000000256
+    },
+    {
+      "atEpochMs": 1785745442548,
+      "mediaTimeSec": 74.851587,
+      "wallElapsedMs": 75002,
+      "phaseErrorMs": -150.41300000000047
+    },
+    {
+      "atEpochMs": 1785745443548,
+      "mediaTimeSec": 75.854062,
+      "wallElapsedMs": 76002,
+      "phaseErrorMs": -147.93799999999464
+    },
+    {
+      "atEpochMs": 1785745444548,
+      "mediaTimeSec": 76.856277,
+      "wallElapsedMs": 77002,
+      "phaseErrorMs": -145.72299999999814
+    },
+    {
+      "atEpochMs": 1785745445548,
+      "mediaTimeSec": 77.858294,
+      "wallElapsedMs": 78002,
+      "phaseErrorMs": -143.7060000000056
+    },
+    {
+      "atEpochMs": 1785745446548,
+      "mediaTimeSec": 78.850647,
+      "wallElapsedMs": 79002,
+      "phaseErrorMs": -151.3530000000028
+    },
+    {
+      "atEpochMs": 1785745447548,
+      "mediaTimeSec": 79.85282,
+      "wallElapsedMs": 80002,
+      "phaseErrorMs": -149.18000000000757
+    },
+    {
+      "atEpochMs": 1785745448549,
+      "mediaTimeSec": 80.855926,
+      "wallElapsedMs": 81003,
+      "phaseErrorMs": -147.0740000000078
+    },
+    {
+      "atEpochMs": 1785745449549,
+      "mediaTimeSec": 81.857541,
+      "wallElapsedMs": 82003,
+      "phaseErrorMs": -145.45900000000256
+    },
+    {
+      "atEpochMs": 1785745450549,
+      "mediaTimeSec": 82.849836,
+      "wallElapsedMs": 83003,
+      "phaseErrorMs": -153.1640000000043
+    },
+    {
+      "atEpochMs": 1785745451549,
+      "mediaTimeSec": 83.852366,
+      "wallElapsedMs": 84003,
+      "phaseErrorMs": -150.63399999999092
+    },
+    {
+      "atEpochMs": 1785745452549,
+      "mediaTimeSec": 84.855338,
+      "wallElapsedMs": 85003,
+      "phaseErrorMs": -147.66199999999662
+    },
+    {
+      "atEpochMs": 1785745453549,
+      "mediaTimeSec": 85.856818,
+      "wallElapsedMs": 86003,
+      "phaseErrorMs": -146.1820000000007
+    },
+    {
+      "atEpochMs": 1785745454549,
+      "mediaTimeSec": 86.849005,
+      "wallElapsedMs": 87003,
+      "phaseErrorMs": -153.99499999999534
+    },
+    {
+      "atEpochMs": 1785745455549,
+      "mediaTimeSec": 87.85153,
+      "wallElapsedMs": 88003,
+      "phaseErrorMs": -151.47000000000116
+    },
+    {
+      "atEpochMs": 1785745456549,
+      "mediaTimeSec": 88.854372,
+      "wallElapsedMs": 89003,
+      "phaseErrorMs": -148.62799999999697
+    },
+    {
+      "atEpochMs": 1785745457549,
+      "mediaTimeSec": 89.856716,
+      "wallElapsedMs": 90003,
+      "phaseErrorMs": -146.28399999999965
+    },
+    {
+      "atEpochMs": 1785745458549,
+      "mediaTimeSec": 90.848652,
+      "wallElapsedMs": 91003,
+      "phaseErrorMs": -154.34799999999814
+    },
+    {
+      "atEpochMs": 1785745459547,
+      "mediaTimeSec": 91.849399,
+      "wallElapsedMs": 92001,
+      "phaseErrorMs": -151.6009999999951
+    },
+    {
+      "atEpochMs": 1785745460549,
+      "mediaTimeSec": 92.853613,
+      "wallElapsedMs": 93003,
+      "phaseErrorMs": -149.38700000000244
+    },
+    {
+      "atEpochMs": 1785745461546,
+      "mediaTimeSec": 93.853463,
+      "wallElapsedMs": 94000,
+      "phaseErrorMs": -146.53699999999662
+    },
+    {
+      "atEpochMs": 1785745462546,
+      "mediaTimeSec": 94.845107,
+      "wallElapsedMs": 95000,
+      "phaseErrorMs": -154.8929999999964
+    },
+    {
+      "atEpochMs": 1785745463549,
+      "mediaTimeSec": 95.850754,
+      "wallElapsedMs": 96003,
+      "phaseErrorMs": -152.24599999999919
+    },
+    {
+      "atEpochMs": 1785745464546,
+      "mediaTimeSec": 96.850101,
+      "wallElapsedMs": 97000,
+      "phaseErrorMs": -149.8990000000049
+    },
+    {
+      "atEpochMs": 1785745465549,
+      "mediaTimeSec": 97.8559,
+      "wallElapsedMs": 98003,
+      "phaseErrorMs": -147.09999999999127
+    },
+    {
+      "atEpochMs": 1785745466549,
+      "mediaTimeSec": 98.846734,
+      "wallElapsedMs": 99003,
+      "phaseErrorMs": -156.26600000000326
+    },
+    {
+      "atEpochMs": 1785745467547,
+      "mediaTimeSec": 99.847692,
+      "wallElapsedMs": 100001,
+      "phaseErrorMs": -153.30800000000454
+    },
+    {
+      "atEpochMs": 1785745468549,
+      "mediaTimeSec": 100.852595,
+      "wallElapsedMs": 101003,
+      "phaseErrorMs": -150.4050000000134
+    },
+    {
+      "atEpochMs": 1785745469546,
+      "mediaTimeSec": 101.85159,
+      "wallElapsedMs": 102000,
+      "phaseErrorMs": -148.4100000000035
+    },
+    {
+      "atEpochMs": 1785745470549,
+      "mediaTimeSec": 102.846966,
+      "wallElapsedMs": 103003,
+      "phaseErrorMs": -156.03399999999965
+    },
+    {
+      "atEpochMs": 1785745471549,
+      "mediaTimeSec": 103.849249,
+      "wallElapsedMs": 104003,
+      "phaseErrorMs": -153.75100000000384
+    },
+    {
+      "atEpochMs": 1785745472547,
+      "mediaTimeSec": 104.849073,
+      "wallElapsedMs": 105001,
+      "phaseErrorMs": -151.92699999999604
+    },
+    {
+      "atEpochMs": 1785745473550,
+      "mediaTimeSec": 105.854307,
+      "wallElapsedMs": 106004,
+      "phaseErrorMs": -149.6929999999993
+    },
+    {
+      "atEpochMs": 1785745474547,
+      "mediaTimeSec": 106.843754,
+      "wallElapsedMs": 107001,
+      "phaseErrorMs": -157.24599999999919
+    },
+    {
+      "atEpochMs": 1785745475550,
+      "mediaTimeSec": 107.84796,
+      "wallElapsedMs": 108004,
+      "phaseErrorMs": -156.0399999999936
+    },
+    {
+      "atEpochMs": 1785745476550,
+      "mediaTimeSec": 108.85072,
+      "wallElapsedMs": 109004,
+      "phaseErrorMs": -153.27999999999884
+    },
+    {
+      "atEpochMs": 1785745477550,
+      "mediaTimeSec": 109.852376,
+      "wallElapsedMs": 110004,
+      "phaseErrorMs": -151.62399999999616
+    },
+    {
+      "atEpochMs": 1785745478550,
+      "mediaTimeSec": 110.845451,
+      "wallElapsedMs": 111004,
+      "phaseErrorMs": -158.54899999999907
+    },
+    {
+      "atEpochMs": 1785745479546,
+      "mediaTimeSec": 111.843962,
+      "wallElapsedMs": 112000,
+      "phaseErrorMs": -156.03800000000047
+    },
+    {
+      "atEpochMs": 1785745480546,
+      "mediaTimeSec": 112.845932,
+      "wallElapsedMs": 113000,
+      "phaseErrorMs": -154.0679999999993
+    },
+    {
+      "atEpochMs": 1785745481546,
+      "mediaTimeSec": 113.849141,
+      "wallElapsedMs": 114000,
+      "phaseErrorMs": -150.85899999999674
+    },
+    {
+      "atEpochMs": 1785745482546,
+      "mediaTimeSec": 114.840389,
+      "wallElapsedMs": 115000,
+      "phaseErrorMs": -159.61100000000442
+    },
+    {
+      "atEpochMs": 1785745483546,
+      "mediaTimeSec": 115.8427,
+      "wallElapsedMs": 116000,
+      "phaseErrorMs": -157.3000000000029
+    },
+    {
+      "atEpochMs": 1785745484546,
+      "mediaTimeSec": 116.845414,
+      "wallElapsedMs": 117000,
+      "phaseErrorMs": -154.5859999999957
+    },
+    {
+      "atEpochMs": 1785745485546,
+      "mediaTimeSec": 117.848341,
+      "wallElapsedMs": 118000,
+      "phaseErrorMs": -151.65899999999965
+    },
+    {
+      "atEpochMs": 1785745486546,
+      "mediaTimeSec": 118.840382,
+      "wallElapsedMs": 119000,
+      "phaseErrorMs": -159.61799999998766
+    },
+    {
+      "atEpochMs": 1785745487546,
+      "mediaTimeSec": 119.842447,
+      "wallElapsedMs": 120000,
+      "phaseErrorMs": -157.55299999999988
+    },
+    {
+      "atEpochMs": 1785745488546,
+      "mediaTimeSec": 120.84465,
+      "wallElapsedMs": 121000,
+      "phaseErrorMs": -155.35000000000582
+    },
+    {
+      "atEpochMs": 1785745489546,
+      "mediaTimeSec": 121.847156,
+      "wallElapsedMs": 122000,
+      "phaseErrorMs": -152.84399999999732
+    },
+    {
+      "atEpochMs": 1785745490546,
+      "mediaTimeSec": 122.838709,
+      "wallElapsedMs": 123000,
+      "phaseErrorMs": -161.291000000012
+    },
+    {
+      "atEpochMs": 1785745491546,
+      "mediaTimeSec": 123.841747,
+      "wallElapsedMs": 124000,
+      "phaseErrorMs": -158.25299999999697
+    },
+    {
+      "atEpochMs": 1785745492546,
+      "mediaTimeSec": 124.843758,
+      "wallElapsedMs": 125000,
+      "phaseErrorMs": -156.24200000001292
+    },
+    {
+      "atEpochMs": 1785745493546,
+      "mediaTimeSec": 125.846483,
+      "wallElapsedMs": 126000,
+      "phaseErrorMs": -153.51699999999255
+    },
+    {
+      "atEpochMs": 1785745494546,
+      "mediaTimeSec": 126.838075,
+      "wallElapsedMs": 127000,
+      "phaseErrorMs": -161.9250000000029
+    },
+    {
+      "atEpochMs": 1785745495546,
+      "mediaTimeSec": 127.840826,
+      "wallElapsedMs": 128000,
+      "phaseErrorMs": -159.17399999999907
+    },
+    {
+      "atEpochMs": 1785745496546,
+      "mediaTimeSec": 128.843419,
+      "wallElapsedMs": 129000,
+      "phaseErrorMs": -156.58099999999104
+    },
+    {
+      "atEpochMs": 1785745497546,
+      "mediaTimeSec": 129.845569,
+      "wallElapsedMs": 130000,
+      "phaseErrorMs": -154.4309999999823
+    },
+    {
+      "atEpochMs": 1785745498546,
+      "mediaTimeSec": 130.838239,
+      "wallElapsedMs": 131000,
+      "phaseErrorMs": -161.76100000001315
+    },
+    {
+      "atEpochMs": 1785745499547,
+      "mediaTimeSec": 131.840138,
+      "wallElapsedMs": 132001,
+      "phaseErrorMs": -160.8619999999937
+    },
+    {
+      "atEpochMs": 1785745500547,
+      "mediaTimeSec": 132.842614,
+      "wallElapsedMs": 133001,
+      "phaseErrorMs": -158.3859999999986
+    },
+    {
+      "atEpochMs": 1785745501547,
+      "mediaTimeSec": 133.8452,
+      "wallElapsedMs": 134001,
+      "phaseErrorMs": -155.79999999998836
+    },
+    {
+      "atEpochMs": 1785745502547,
+      "mediaTimeSec": 134.836554,
+      "wallElapsedMs": 135001,
+      "phaseErrorMs": -164.44599999999627
+    },
+    {
+      "atEpochMs": 1785745503547,
+      "mediaTimeSec": 135.839503,
+      "wallElapsedMs": 136001,
+      "phaseErrorMs": -161.49700000000303
+    },
+    {
+      "atEpochMs": 1785745504547,
+      "mediaTimeSec": 136.842586,
+      "wallElapsedMs": 137001,
+      "phaseErrorMs": -158.41399999998976
+    },
+    {
+      "atEpochMs": 1785745505547,
+      "mediaTimeSec": 137.844351,
+      "wallElapsedMs": 138001,
+      "phaseErrorMs": -156.6490000000049
+    },
+    {
+      "atEpochMs": 1785745506547,
+      "mediaTimeSec": 138.836287,
+      "wallElapsedMs": 139001,
+      "phaseErrorMs": -164.71299999998882
+    },
+    {
+      "atEpochMs": 1785745507547,
+      "mediaTimeSec": 139.838847,
+      "wallElapsedMs": 140001,
+      "phaseErrorMs": -162.15300000002026
+    },
+    {
+      "atEpochMs": 1785745508547,
+      "mediaTimeSec": 140.84115,
+      "wallElapsedMs": 141001,
+      "phaseErrorMs": -159.85000000000582
+    },
+    {
+      "atEpochMs": 1785745509546,
+      "mediaTimeSec": 141.842315,
+      "wallElapsedMs": 142000,
+      "phaseErrorMs": -157.68499999999767
+    },
+    {
+      "atEpochMs": 1785745510547,
+      "mediaTimeSec": 142.835683,
+      "wallElapsedMs": 143001,
+      "phaseErrorMs": -165.31700000001
+    },
+    {
+      "atEpochMs": 1785745511547,
+      "mediaTimeSec": 143.838476,
+      "wallElapsedMs": 144001,
+      "phaseErrorMs": -162.52399999997579
+    },
+    {
+      "atEpochMs": 1785745512547,
+      "mediaTimeSec": 144.840429,
+      "wallElapsedMs": 145001,
+      "phaseErrorMs": -160.57099999999627
+    },
+    {
+      "atEpochMs": 1785745513546,
+      "mediaTimeSec": 145.842686,
+      "wallElapsedMs": 146000,
+      "phaseErrorMs": -157.31400000001304
+    },
+    {
+      "atEpochMs": 1785745514547,
+      "mediaTimeSec": 146.834277,
+      "wallElapsedMs": 147001,
+      "phaseErrorMs": -166.72300000002724
+    },
+    {
+      "atEpochMs": 1785745515546,
+      "mediaTimeSec": 147.836643,
+      "wallElapsedMs": 148000,
+      "phaseErrorMs": -163.35699999998906
+    },
+    {
+      "atEpochMs": 1785745516546,
+      "mediaTimeSec": 148.839287,
+      "wallElapsedMs": 149000,
+      "phaseErrorMs": -160.71299999998882
+    },
+    {
+      "atEpochMs": 1785745517547,
+      "mediaTimeSec": 149.842969,
+      "wallElapsedMs": 150001,
+      "phaseErrorMs": -158.03099999998813
+    },
+    {
+      "atEpochMs": 1785745518547,
+      "mediaTimeSec": 150.833469,
+      "wallElapsedMs": 151001,
+      "phaseErrorMs": -167.53099999998813
+    },
+    {
+      "atEpochMs": 1785745519547,
+      "mediaTimeSec": 151.836927,
+      "wallElapsedMs": 152001,
+      "phaseErrorMs": -164.07300000000396
+    },
+    {
+      "atEpochMs": 1785745520546,
+      "mediaTimeSec": 152.837425,
+      "wallElapsedMs": 153000,
+      "phaseErrorMs": -162.57500000001164
+    },
+    {
+      "atEpochMs": 1785745521547,
+      "mediaTimeSec": 153.842004,
+      "wallElapsedMs": 154001,
+      "phaseErrorMs": -158.99599999998463
+    },
+    {
+      "atEpochMs": 1785745522548,
+      "mediaTimeSec": 154.834221,
+      "wallElapsedMs": 155002,
+      "phaseErrorMs": -167.77899999998044
+    },
+    {
+      "atEpochMs": 1785745523548,
+      "mediaTimeSec": 155.836388,
+      "wallElapsedMs": 156002,
+      "phaseErrorMs": -165.6119999999937
+    },
+    {
+      "atEpochMs": 1785745524548,
+      "mediaTimeSec": 156.838962,
+      "wallElapsedMs": 157002,
+      "phaseErrorMs": -163.03800000000047
+    },
+    {
+      "atEpochMs": 1785745525548,
+      "mediaTimeSec": 157.841094,
+      "wallElapsedMs": 158002,
+      "phaseErrorMs": -160.90599999998813
+    },
+    {
+      "atEpochMs": 1785745526548,
+      "mediaTimeSec": 158.832216,
+      "wallElapsedMs": 159002,
+      "phaseErrorMs": -169.7840000000142
+    },
+    {
+      "atEpochMs": 1785745527546,
+      "mediaTimeSec": 159.833048,
+      "wallElapsedMs": 160000,
+      "phaseErrorMs": -166.95200000001932
+    },
+    {
+      "atEpochMs": 1785745528549,
+      "mediaTimeSec": 160.837874,
+      "wallElapsedMs": 161003,
+      "phaseErrorMs": -165.1259999999893
+    },
+    {
+      "atEpochMs": 1785745529548,
+      "mediaTimeSec": 161.839114,
+      "wallElapsedMs": 162002,
+      "phaseErrorMs": -162.8859999999986
+    },
+    {
+      "atEpochMs": 1785745530548,
+      "mediaTimeSec": 162.831238,
+      "wallElapsedMs": 163002,
+      "phaseErrorMs": -170.7619999999879
+    },
+    {
+      "atEpochMs": 1785745531548,
+      "mediaTimeSec": 163.834185,
+      "wallElapsedMs": 164002,
+      "phaseErrorMs": -167.81500000000233
+    },
+    {
+      "atEpochMs": 1785745532546,
+      "mediaTimeSec": 164.834669,
+      "wallElapsedMs": 165000,
+      "phaseErrorMs": -165.3310000000056
+    },
+    {
+      "atEpochMs": 1785745533548,
+      "mediaTimeSec": 165.838514,
+      "wallElapsedMs": 166002,
+      "phaseErrorMs": -163.48600000000442
+    },
+    {
+      "atEpochMs": 1785745534546,
+      "mediaTimeSec": 166.828774,
+      "wallElapsedMs": 167000,
+      "phaseErrorMs": -171.2259999999951
+    },
+    {
+      "atEpochMs": 1785745535548,
+      "mediaTimeSec": 167.832926,
+      "wallElapsedMs": 168002,
+      "phaseErrorMs": -169.07400000002235
+    },
+    {
+      "atEpochMs": 1785745536548,
+      "mediaTimeSec": 168.835432,
+      "wallElapsedMs": 169002,
+      "phaseErrorMs": -166.5679999999993
+    },
+    {
+      "atEpochMs": 1785745537546,
+      "mediaTimeSec": 169.83617,
+      "wallElapsedMs": 170000,
+      "phaseErrorMs": -163.8299999999872
+    },
+    {
+      "atEpochMs": 1785745538548,
+      "mediaTimeSec": 170.830087,
+      "wallElapsedMs": 171002,
+      "phaseErrorMs": -171.91300000000047
+    },
+    {
+      "atEpochMs": 1785745539547,
+      "mediaTimeSec": 171.830401,
+      "wallElapsedMs": 172001,
+      "phaseErrorMs": -170.59900000001653
+    },
+    {
+      "atEpochMs": 1785745540549,
+      "mediaTimeSec": 172.834874,
+      "wallElapsedMs": 173003,
+      "phaseErrorMs": -168.1259999999893
+    },
+    {
+      "atEpochMs": 1785745541547,
+      "mediaTimeSec": 173.836368,
+      "wallElapsedMs": 174001,
+      "phaseErrorMs": -164.63200000001234
+    },
+    {
+      "atEpochMs": 1785745542546,
+      "mediaTimeSec": 174.827254,
+      "wallElapsedMs": 175000,
+      "phaseErrorMs": -172.74599999998463
+    },
+    {
+      "atEpochMs": 1785745543547,
+      "mediaTimeSec": 175.829566,
+      "wallElapsedMs": 176001,
+      "phaseErrorMs": -171.43400000000838
+    },
+    {
+      "atEpochMs": 1785745544549,
+      "mediaTimeSec": 176.834681,
+      "wallElapsedMs": 177003,
+      "phaseErrorMs": -168.3190000000177
+    },
+    {
+      "atEpochMs": 1785745545549,
+      "mediaTimeSec": 177.836744,
+      "wallElapsedMs": 178003,
+      "phaseErrorMs": -166.25599999999395
+    },
+    {
+      "atEpochMs": 1785745546549,
+      "mediaTimeSec": 178.828897,
+      "wallElapsedMs": 179003,
+      "phaseErrorMs": -174.1029999999737
+    },
+    {
+      "atEpochMs": 1785745547549,
+      "mediaTimeSec": 179.83119,
+      "wallElapsedMs": 180003,
+      "phaseErrorMs": -171.80999999999767
+    },
+    {
+      "atEpochMs": 1785745548549,
+      "mediaTimeSec": 180.833953,
+      "wallElapsedMs": 181003,
+      "phaseErrorMs": -169.04699999999139
+    },
+    {
+      "atEpochMs": 1785745549546,
+      "mediaTimeSec": 181.83369,
+      "wallElapsedMs": 182000,
+      "phaseErrorMs": -166.30999999999767
+    },
+    {
+      "atEpochMs": 1785745550548,
+      "mediaTimeSec": 182.827569,
+      "wallElapsedMs": 183002,
+      "phaseErrorMs": -174.4309999999823
+    },
+    {
+      "atEpochMs": 1785745551546,
+      "mediaTimeSec": 183.826933,
+      "wallElapsedMs": 184000,
+      "phaseErrorMs": -173.06700000001
+    },
+    {
+      "atEpochMs": 1785745552548,
+      "mediaTimeSec": 184.83137,
+      "wallElapsedMs": 185002,
+      "phaseErrorMs": -170.63000000000466
+    },
+    {
+      "atEpochMs": 1785745553548,
+      "mediaTimeSec": 185.834895,
+      "wallElapsedMs": 186002,
+      "phaseErrorMs": -167.10500000001048
+    },
+    {
+      "atEpochMs": 1785745554549,
+      "mediaTimeSec": 186.827148,
+      "wallElapsedMs": 187003,
+      "phaseErrorMs": -175.8520000000135
+    },
+    {
+      "atEpochMs": 1785745555549,
+      "mediaTimeSec": 187.829655,
+      "wallElapsedMs": 188003,
+      "phaseErrorMs": -173.34500000000116
+    },
+    {
+      "atEpochMs": 1785745556549,
+      "mediaTimeSec": 188.832158,
+      "wallElapsedMs": 189003,
+      "phaseErrorMs": -170.8420000000042
+    },
+    {
+      "atEpochMs": 1785745557549,
+      "mediaTimeSec": 189.834111,
+      "wallElapsedMs": 190003,
+      "phaseErrorMs": -168.88899999999558
+    },
+    {
+      "atEpochMs": 1785745558546,
+      "mediaTimeSec": 190.823841,
+      "wallElapsedMs": 191000,
+      "phaseErrorMs": -176.1590000000142
+    },
+    {
+      "atEpochMs": 1785745559547,
+      "mediaTimeSec": 191.827273,
+      "wallElapsedMs": 192001,
+      "phaseErrorMs": -173.7270000000135
+    },
+    {
+      "atEpochMs": 1785745560548,
+      "mediaTimeSec": 192.829923,
+      "wallElapsedMs": 193002,
+      "phaseErrorMs": -172.07699999999022
+    },
+    {
+      "atEpochMs": 1785745561549,
+      "mediaTimeSec": 193.834674,
+      "wallElapsedMs": 194003,
+      "phaseErrorMs": -168.32600000000093
+    },
+    {
+      "atEpochMs": 1785745562549,
+      "mediaTimeSec": 194.826078,
+      "wallElapsedMs": 195003,
+      "phaseErrorMs": -176.92199999999139
+    },
+    {
+      "atEpochMs": 1785745563549,
+      "mediaTimeSec": 195.828641,
+      "wallElapsedMs": 196003,
+      "phaseErrorMs": -174.35899999999674
+    },
+    {
+      "atEpochMs": 1785745564547,
+      "mediaTimeSec": 196.828857,
+      "wallElapsedMs": 197001,
+      "phaseErrorMs": -172.14300000001094
+    },
+    {
+      "atEpochMs": 1785745565549,
+      "mediaTimeSec": 197.833017,
+      "wallElapsedMs": 198003,
+      "phaseErrorMs": -169.98299999997835
+    },
+    {
+      "atEpochMs": 1785745566550,
+      "mediaTimeSec": 198.82514,
+      "wallElapsedMs": 199004,
+      "phaseErrorMs": -178.85999999998603
+    },
+    {
+      "atEpochMs": 1785745567549,
+      "mediaTimeSec": 199.827796,
+      "wallElapsedMs": 200003,
+      "phaseErrorMs": -175.2039999999979
+    },
+    {
+      "atEpochMs": 1785745568549,
+      "mediaTimeSec": 200.830092,
+      "wallElapsedMs": 201003,
+      "phaseErrorMs": -172.9079999999958
+    },
+    {
+      "atEpochMs": 1785745569550,
+      "mediaTimeSec": 201.832477,
+      "wallElapsedMs": 202004,
+      "phaseErrorMs": -171.5229999999865
+    },
+    {
+      "atEpochMs": 1785745570546,
+      "mediaTimeSec": 202.821338,
+      "wallElapsedMs": 203000,
+      "phaseErrorMs": -178.66200000001118
+    },
+    {
+      "atEpochMs": 1785745571546,
+      "mediaTimeSec": 203.822773,
+      "wallElapsedMs": 204000,
+      "phaseErrorMs": -177.2269999999844
+    },
+    {
+      "atEpochMs": 1785745572550,
+      "mediaTimeSec": 204.829611,
+      "wallElapsedMs": 205004,
+      "phaseErrorMs": -174.38899999999558
+    },
+    {
+      "atEpochMs": 1785745573550,
+      "mediaTimeSec": 205.831431,
+      "wallElapsedMs": 206004,
+      "phaseErrorMs": -172.5689999999886
+    },
+    {
+      "atEpochMs": 1785745574550,
+      "mediaTimeSec": 206.824081,
+      "wallElapsedMs": 207004,
+      "phaseErrorMs": -179.9189999999944
+    },
+    {
+      "atEpochMs": 1785745575546,
+      "mediaTimeSec": 207.822416,
+      "wallElapsedMs": 208000,
+      "phaseErrorMs": -177.58400000000256
+    },
+    {
+      "atEpochMs": 1785745576549,
+      "mediaTimeSec": 208.828357,
+      "wallElapsedMs": 209003,
+      "phaseErrorMs": -174.64299999998184
+    },
+    {
+      "atEpochMs": 1785745577546,
+      "mediaTimeSec": 209.827617,
+      "wallElapsedMs": 210000,
+      "phaseErrorMs": -172.38300000000163
+    },
+    {
+      "atEpochMs": 1785745578546,
+      "mediaTimeSec": 210.82822,
+      "wallElapsedMs": 211000,
+      "phaseErrorMs": -171.77999999999884
+    },
+    {
+      "atEpochMs": 1785745579546,
+      "mediaTimeSec": 211.820094,
+      "wallElapsedMs": 212000,
+      "phaseErrorMs": -179.90599999998813
+    },
+    {
+      "atEpochMs": 1785745580546,
+      "mediaTimeSec": 212.822854,
+      "wallElapsedMs": 213000,
+      "phaseErrorMs": -177.14600000000792
+    },
+    {
+      "atEpochMs": 1785745581546,
+      "mediaTimeSec": 213.824686,
+      "wallElapsedMs": 214000,
+      "phaseErrorMs": -175.31399999998393
+    },
+    {
+      "atEpochMs": 1785745582546,
+      "mediaTimeSec": 214.827813,
+      "wallElapsedMs": 215000,
+      "phaseErrorMs": -172.18700000000536
+    },
+    {
+      "atEpochMs": 1785745583546,
+      "mediaTimeSec": 215.819602,
+      "wallElapsedMs": 216000,
+      "phaseErrorMs": -180.3979999999865
+    },
+    {
+      "atEpochMs": 1785745584546,
+      "mediaTimeSec": 216.82163,
+      "wallElapsedMs": 217000,
+      "phaseErrorMs": -178.36999999999534
+    },
+    {
+      "atEpochMs": 1785745585546,
+      "mediaTimeSec": 217.824318,
+      "wallElapsedMs": 218000,
+      "phaseErrorMs": -175.6820000000007
+    },
+    {
+      "atEpochMs": 1785745586546,
+      "mediaTimeSec": 218.826934,
+      "wallElapsedMs": 219000,
+      "phaseErrorMs": -173.06599999999162
+    },
+    {
+      "atEpochMs": 1785745587546,
+      "mediaTimeSec": 219.818959,
+      "wallElapsedMs": 220000,
+      "phaseErrorMs": -181.04099999999744
+    },
+    {
+      "atEpochMs": 1785745588546,
+      "mediaTimeSec": 220.82105,
+      "wallElapsedMs": 221000,
+      "phaseErrorMs": -178.94999999998254
+    },
+    {
+      "atEpochMs": 1785745589546,
+      "mediaTimeSec": 221.82362,
+      "wallElapsedMs": 222000,
+      "phaseErrorMs": -176.38000000000466
+    },
+    {
+      "atEpochMs": 1785745590546,
+      "mediaTimeSec": 222.826073,
+      "wallElapsedMs": 223000,
+      "phaseErrorMs": -173.92699999999604
+    },
+    {
+      "atEpochMs": 1785745591546,
+      "mediaTimeSec": 223.818761,
+      "wallElapsedMs": 224000,
+      "phaseErrorMs": -181.2390000000014
+    },
+    {
+      "atEpochMs": 1785745592546,
+      "mediaTimeSec": 224.820432,
+      "wallElapsedMs": 225000,
+      "phaseErrorMs": -179.5679999999993
+    },
+    {
+      "atEpochMs": 1785745593546,
+      "mediaTimeSec": 225.823261,
+      "wallElapsedMs": 226000,
+      "phaseErrorMs": -176.7390000000014
+    },
+    {
+      "atEpochMs": 1785745594546,
+      "mediaTimeSec": 226.825396,
+      "wallElapsedMs": 227000,
+      "phaseErrorMs": -174.60399999999208
+    },
+    {
+      "atEpochMs": 1785745595547,
+      "mediaTimeSec": 227.818073,
+      "wallElapsedMs": 228000,
+      "phaseErrorMs": -181.92699999999604
+    },
+    {
+      "atEpochMs": 1785745596547,
+      "mediaTimeSec": 228.820359,
+      "wallElapsedMs": 229001,
+      "phaseErrorMs": -180.64100000000326
+    },
+    {
+      "atEpochMs": 1785745597546,
+      "mediaTimeSec": 229.821824,
+      "wallElapsedMs": 230000,
+      "phaseErrorMs": -178.17600000000675
+    },
+    {
+      "atEpochMs": 1785745598547,
+      "mediaTimeSec": 230.825047,
+      "wallElapsedMs": 231001,
+      "phaseErrorMs": -175.9529999999795
+    },
+    {
+      "atEpochMs": 1785745599546,
+      "mediaTimeSec": 231.815697,
+      "wallElapsedMs": 232000,
+      "phaseErrorMs": -184.30300000001444
+    },
+    {
+      "atEpochMs": 1785745600547,
+      "mediaTimeSec": 232.819036,
+      "wallElapsedMs": 233001,
+      "phaseErrorMs": -181.9639999999781
+    },
+    {
+      "atEpochMs": 1785745601547,
+      "mediaTimeSec": 233.822206,
+      "wallElapsedMs": 234001,
+      "phaseErrorMs": -178.7939999999944
+    },
+    {
+      "atEpochMs": 1785745602547,
+      "mediaTimeSec": 234.824358,
+      "wallElapsedMs": 235001,
+      "phaseErrorMs": -176.64200000002165
+    },
+    {
+      "atEpochMs": 1785745603547,
+      "mediaTimeSec": 235.816714,
+      "wallElapsedMs": 236001,
+      "phaseErrorMs": -184.2860000000219
+    },
+    {
+      "atEpochMs": 1785745604546,
+      "mediaTimeSec": 236.818647,
+      "wallElapsedMs": 237000,
+      "phaseErrorMs": -181.3530000000028
+    },
+    {
+      "atEpochMs": 1785745605547,
+      "mediaTimeSec": 237.820781,
+      "wallElapsedMs": 238001,
+      "phaseErrorMs": -180.21899999998277
+    },
+    {
+      "atEpochMs": 1785745606547,
+      "mediaTimeSec": 238.8237,
+      "wallElapsedMs": 239001,
+      "phaseErrorMs": -177.29999999998836
+    },
+    {
+      "atEpochMs": 1785745607547,
+      "mediaTimeSec": 239.816479,
+      "wallElapsedMs": 240001,
+      "phaseErrorMs": -184.52100000000792
+    },
+    {
+      "atEpochMs": 1785745608547,
+      "mediaTimeSec": 240.819555,
+      "wallElapsedMs": 241001,
+      "phaseErrorMs": -181.44499999997788
+    },
+    {
+      "atEpochMs": 1785745609547,
+      "mediaTimeSec": 241.821646,
+      "wallElapsedMs": 242001,
+      "phaseErrorMs": -179.3540000000212
+    },
+    {
+      "atEpochMs": 1785745610546,
+      "mediaTimeSec": 242.812965,
+      "wallElapsedMs": 243000,
+      "phaseErrorMs": -187.0350000000035
+    },
+    {
+      "atEpochMs": 1785745611547,
+      "mediaTimeSec": 243.816082,
+      "wallElapsedMs": 244001,
+      "phaseErrorMs": -184.91800000000512
+    },
+    {
+      "atEpochMs": 1785745612547,
+      "mediaTimeSec": 244.818795,
+      "wallElapsedMs": 245001,
+      "phaseErrorMs": -182.2050000000163
+    },
+    {
+      "atEpochMs": 1785745613547,
+      "mediaTimeSec": 245.821809,
+      "wallElapsedMs": 246001,
+      "phaseErrorMs": -179.19099999999162
+    },
+    {
+      "atEpochMs": 1785745614547,
+      "mediaTimeSec": 246.812618,
+      "wallElapsedMs": 247001,
+      "phaseErrorMs": -188.38200000001234
+    },
+    {
+      "atEpochMs": 1785745615546,
+      "mediaTimeSec": 247.814434,
+      "wallElapsedMs": 248000,
+      "phaseErrorMs": -185.56599999999162
+    },
+    {
+      "atEpochMs": 1785745616548,
+      "mediaTimeSec": 248.817796,
+      "wallElapsedMs": 249001,
+      "phaseErrorMs": -183.204000000027
+    },
+    {
+      "atEpochMs": 1785745617547,
+      "mediaTimeSec": 249.820223,
+      "wallElapsedMs": 250001,
+      "phaseErrorMs": -180.77700000000186
+    },
+    {
+      "atEpochMs": 1785745618548,
+      "mediaTimeSec": 250.812844,
+      "wallElapsedMs": 251002,
+      "phaseErrorMs": -189.15599999998813
+    },
+    {
+      "atEpochMs": 1785745619548,
+      "mediaTimeSec": 251.815108,
+      "wallElapsedMs": 252001,
+      "phaseErrorMs": -185.89199999999255
+    },
+    {
+      "atEpochMs": 1785745620548,
+      "mediaTimeSec": 252.816948,
+      "wallElapsedMs": 253002,
+      "phaseErrorMs": -185.05199999999604
+    },
+    {
+      "atEpochMs": 1785745621548,
+      "mediaTimeSec": 253.818886,
+      "wallElapsedMs": 254002,
+      "phaseErrorMs": -183.1140000000014
+    },
+    {
+      "atEpochMs": 1785745622548,
+      "mediaTimeSec": 254.821431,
+      "wallElapsedMs": 255002,
+      "phaseErrorMs": -180.5690000000177
+    },
+    {
+      "atEpochMs": 1785745623546,
+      "mediaTimeSec": 255.811541,
+      "wallElapsedMs": 256000,
+      "phaseErrorMs": -188.45900000000256
+    },
+    {
+      "atEpochMs": 1785745624548,
+      "mediaTimeSec": 256.816001,
+      "wallElapsedMs": 257002,
+      "phaseErrorMs": -185.9989999999816
+    },
+    {
+      "atEpochMs": 1785745625546,
+      "mediaTimeSec": 257.816273,
+      "wallElapsedMs": 258000,
+      "phaseErrorMs": -183.7269999999844
+    },
+    {
+      "atEpochMs": 1785745626546,
+      "mediaTimeSec": 258.818976,
+      "wallElapsedMs": 259000,
+      "phaseErrorMs": -181.02399999997579
+    },
+    {
+      "atEpochMs": 1785745627547,
+      "mediaTimeSec": 259.811817,
+      "wallElapsedMs": 260001,
+      "phaseErrorMs": -189.18299999999
+    },
+    {
+      "atEpochMs": 1785745628547,
+      "mediaTimeSec": 260.813133,
+      "wallElapsedMs": 261001,
+      "phaseErrorMs": -187.86699999999837
+    },
+    {
+      "atEpochMs": 1785745629547,
+      "mediaTimeSec": 261.815699,
+      "wallElapsedMs": 262001,
+      "phaseErrorMs": -185.30100000000675
+    },
+    {
+      "atEpochMs": 1785745630548,
+      "mediaTimeSec": 262.820057,
+      "wallElapsedMs": 263002,
+      "phaseErrorMs": -181.9429999999702
+    },
+    {
+      "atEpochMs": 1785745631548,
+      "mediaTimeSec": 263.811594,
+      "wallElapsedMs": 264002,
+      "phaseErrorMs": -190.40599999995902
+    },
+    {
+      "atEpochMs": 1785745632548,
+      "mediaTimeSec": 264.813654,
+      "wallElapsedMs": 265002,
+      "phaseErrorMs": -188.34600000001956
+    },
+    {
+      "atEpochMs": 1785745633547,
+      "mediaTimeSec": 265.815787,
+      "wallElapsedMs": 266001,
+      "phaseErrorMs": -185.21299999998882
+    },
+    {
+      "atEpochMs": 1785745634548,
+      "mediaTimeSec": 266.819404,
+      "wallElapsedMs": 267002,
+      "phaseErrorMs": -182.59599999996135
+    },
+    {
+      "atEpochMs": 1785745635548,
+      "mediaTimeSec": 267.811029,
+      "wallElapsedMs": 268002,
+      "phaseErrorMs": -190.97099999996135
+    },
+    {
+      "atEpochMs": 1785745636548,
+      "mediaTimeSec": 268.81322,
+      "wallElapsedMs": 269002,
+      "phaseErrorMs": -188.78000000002794
+    },
+    {
+      "atEpochMs": 1785745637546,
+      "mediaTimeSec": 269.813725,
+      "wallElapsedMs": 270000,
+      "phaseErrorMs": -186.27500000002328
+    },
+    {
+      "atEpochMs": 1785745638548,
+      "mediaTimeSec": 270.818158,
+      "wallElapsedMs": 271002,
+      "phaseErrorMs": -183.8420000000042
+    },
+    {
+      "atEpochMs": 1785745639548,
+      "mediaTimeSec": 271.81027,
+      "wallElapsedMs": 272002,
+      "phaseErrorMs": -191.72999999998137
+    },
+    {
+      "atEpochMs": 1785745640548,
+      "mediaTimeSec": 272.813279,
+      "wallElapsedMs": 273002,
+      "phaseErrorMs": -188.72099999996135
+    },
+    {
+      "atEpochMs": 1785745641549,
+      "mediaTimeSec": 273.814915,
+      "wallElapsedMs": 274003,
+      "phaseErrorMs": -188.08500000002095
+    },
+    {
+      "atEpochMs": 1785745642549,
+      "mediaTimeSec": 274.817551,
+      "wallElapsedMs": 275003,
+      "phaseErrorMs": -185.44900000002235
+    },
+    {
+      "atEpochMs": 1785745643549,
+      "mediaTimeSec": 275.809957,
+      "wallElapsedMs": 276003,
+      "phaseErrorMs": -193.04300000000512
+    },
+    {
+      "atEpochMs": 1785745644549,
+      "mediaTimeSec": 276.812535,
+      "wallElapsedMs": 277003,
+      "phaseErrorMs": -190.4649999999674
+    },
+    {
+      "atEpochMs": 1785745645549,
+      "mediaTimeSec": 277.814823,
+      "wallElapsedMs": 278003,
+      "phaseErrorMs": -188.17700000002515
+    },
+    {
+      "atEpochMs": 1785745646549,
+      "mediaTimeSec": 278.817498,
+      "wallElapsedMs": 279003,
+      "phaseErrorMs": -185.50199999997858
+    },
+    {
+      "atEpochMs": 1785745647549,
+      "mediaTimeSec": 279.809231,
+      "wallElapsedMs": 280003,
+      "phaseErrorMs": -193.76899999997113
+    },
+    {
+      "atEpochMs": 1785745648549,
+      "mediaTimeSec": 280.811842,
+      "wallElapsedMs": 281003,
+      "phaseErrorMs": -191.1579999999958
+    },
+    {
+      "atEpochMs": 1785745649549,
+      "mediaTimeSec": 281.814186,
+      "wallElapsedMs": 282003,
+      "phaseErrorMs": -188.81400000001304
+    },
+    {
+      "atEpochMs": 1785745650549,
+      "mediaTimeSec": 282.81648,
+      "wallElapsedMs": 283003,
+      "phaseErrorMs": -186.51999999996042
+    },
+    {
+      "atEpochMs": 1785745651549,
+      "mediaTimeSec": 283.808409,
+      "wallElapsedMs": 284003,
+      "phaseErrorMs": -194.5910000000149
+    },
+    {
+      "atEpochMs": 1785745652549,
+      "mediaTimeSec": 284.811047,
+      "wallElapsedMs": 285003,
+      "phaseErrorMs": -191.95300000003772
+    },
+    {
+      "atEpochMs": 1785745653546,
+      "mediaTimeSec": 285.81015,
+      "wallElapsedMs": 286000,
+      "phaseErrorMs": -189.84999999997672
+    },
+    {
+      "atEpochMs": 1785745654549,
+      "mediaTimeSec": 286.816301,
+      "wallElapsedMs": 287003,
+      "phaseErrorMs": -186.69899999996414
+    },
+    {
+      "atEpochMs": 1785745655547,
+      "mediaTimeSec": 287.806246,
+      "wallElapsedMs": 288001,
+      "phaseErrorMs": -194.75400000001537
+    },
+    {
+      "atEpochMs": 1785745656549,
+      "mediaTimeSec": 288.810139,
+      "wallElapsedMs": 289003,
+      "phaseErrorMs": -192.86100000003353
+    },
+    {
+      "atEpochMs": 1785745657549,
+      "mediaTimeSec": 289.812795,
+      "wallElapsedMs": 290003,
+      "phaseErrorMs": -190.2050000000163
+    },
+    {
+      "atEpochMs": 1785745658549,
+      "mediaTimeSec": 290.814935,
+      "wallElapsedMs": 291003,
+      "phaseErrorMs": -188.06500000000233
+    },
+    {
+      "atEpochMs": 1785745659549,
+      "mediaTimeSec": 291.807243,
+      "wallElapsedMs": 292003,
+      "phaseErrorMs": -195.75699999998324
+    },
+    {
+      "atEpochMs": 1785745660549,
+      "mediaTimeSec": 292.809642,
+      "wallElapsedMs": 293003,
+      "phaseErrorMs": -193.35800000000745
+    },
+    {
+      "atEpochMs": 1785745661550,
+      "mediaTimeSec": 293.812196,
+      "wallElapsedMs": 294004,
+      "phaseErrorMs": -191.80400000000373
+    },
+    {
+      "atEpochMs": 1785745662546,
+      "mediaTimeSec": 294.810486,
+      "wallElapsedMs": 295000,
+      "phaseErrorMs": -189.51399999996647
+    },
+    {
+      "atEpochMs": 1785745663550,
+      "mediaTimeSec": 295.805978,
+      "wallElapsedMs": 296004,
+      "phaseErrorMs": -198.0219999999972
+    },
+    {
+      "atEpochMs": 1785745664550,
+      "mediaTimeSec": 296.808782,
+      "wallElapsedMs": 297004,
+      "phaseErrorMs": -195.21799999999348
+    },
+    {
+      "atEpochMs": 1785745665548,
+      "mediaTimeSec": 297.809517,
+      "wallElapsedMs": 298002,
+      "phaseErrorMs": -192.48299999994924
+    },
+    {
+      "atEpochMs": 1785745666550,
+      "mediaTimeSec": 298.813752,
+      "wallElapsedMs": 299004,
+      "phaseErrorMs": -190.2479999999632
+    },
+    {
+      "atEpochMs": 1785745667550,
+      "mediaTimeSec": 299.806083,
+      "wallElapsedMs": 300004,
+      "phaseErrorMs": -197.91700000001583
+    },
+    {
+      "atEpochMs": 1785745668547,
+      "mediaTimeSec": 300.805365,
+      "wallElapsedMs": 301001,
+      "phaseErrorMs": -195.6350000000093
+    },
+    {
+      "atEpochMs": 1785745669550,
+      "mediaTimeSec": 301.810641,
+      "wallElapsedMs": 302004,
+      "phaseErrorMs": -193.35899999999674
+    },
+    {
+      "atEpochMs": 1785745670546,
+      "mediaTimeSec": 302.809711,
+      "wallElapsedMs": 303000,
+      "phaseErrorMs": -190.28899999998976
+    },
+    {
+      "atEpochMs": 1785745671547,
+      "mediaTimeSec": 303.802545,
+      "wallElapsedMs": 304001,
+      "phaseErrorMs": -198.4550000000163
+    },
+    {
+      "atEpochMs": 1785745672546,
+      "mediaTimeSec": 304.803756,
+      "wallElapsedMs": 305000,
+      "phaseErrorMs": -196.24400000000605
+    },
+    {
+      "atEpochMs": 1785745673546,
+      "mediaTimeSec": 305.805491,
+      "wallElapsedMs": 306000,
+      "phaseErrorMs": -194.50899999996182
+    },
+    {
+      "atEpochMs": 1785745674546,
+      "mediaTimeSec": 306.807101,
+      "wallElapsedMs": 307000,
+      "phaseErrorMs": -192.899000000034
+    },
+    {
+      "atEpochMs": 1785745675546,
+      "mediaTimeSec": 307.798935,
+      "wallElapsedMs": 308000,
+      "phaseErrorMs": -201.06500000000233
+    },
+    {
+      "atEpochMs": 1785745676546,
+      "mediaTimeSec": 308.801145,
+      "wallElapsedMs": 309000,
+      "phaseErrorMs": -198.85499999998137
+    },
+    {
+      "atEpochMs": 1785745677546,
+      "mediaTimeSec": 309.804094,
+      "wallElapsedMs": 310000,
+      "phaseErrorMs": -195.90599999995902
+    },
+    {
+      "atEpochMs": 1785745678546,
+      "mediaTimeSec": 310.806187,
+      "wallElapsedMs": 311000,
+      "phaseErrorMs": -193.81299999996554
+    },
+    {
+      "atEpochMs": 1785745679546,
+      "mediaTimeSec": 311.798074,
+      "wallElapsedMs": 312000,
+      "phaseErrorMs": -201.92600000003586
+    },
+    {
+      "atEpochMs": 1785745680546,
+      "mediaTimeSec": 312.800153,
+      "wallElapsedMs": 313000,
+      "phaseErrorMs": -199.84699999995064
+    },
+    {
+      "atEpochMs": 1785745681546,
+      "mediaTimeSec": 313.803096,
+      "wallElapsedMs": 314000,
+      "phaseErrorMs": -196.90400000003865
+    },
+    {
+      "atEpochMs": 1785745682546,
+      "mediaTimeSec": 314.805437,
+      "wallElapsedMs": 315000,
+      "phaseErrorMs": -194.56300000002375
+    },
+    {
+      "atEpochMs": 1785745683546,
+      "mediaTimeSec": 315.798087,
+      "wallElapsedMs": 316000,
+      "phaseErrorMs": -201.91300000000047
+    },
+    {
+      "atEpochMs": 1785745684546,
+      "mediaTimeSec": 316.79999,
+      "wallElapsedMs": 317000,
+      "phaseErrorMs": -200.0100000000093
+    },
+    {
+      "atEpochMs": 1785745685546,
+      "mediaTimeSec": 317.802807,
+      "wallElapsedMs": 318000,
+      "phaseErrorMs": -197.1930000000284
+    },
+    {
+      "atEpochMs": 1785745686546,
+      "mediaTimeSec": 318.805485,
+      "wallElapsedMs": 319000,
+      "phaseErrorMs": -194.51500000001397
+    },
+    {
+      "atEpochMs": 1785745687547,
+      "mediaTimeSec": 319.796724,
+      "wallElapsedMs": 320001,
+      "phaseErrorMs": -204.27600000001257
+    },
+    {
+      "atEpochMs": 1785745688546,
+      "mediaTimeSec": 320.799048,
+      "wallElapsedMs": 321000,
+      "phaseErrorMs": -200.95199999999022
+    },
+    {
+      "atEpochMs": 1785745689546,
+      "mediaTimeSec": 321.80142,
+      "wallElapsedMs": 322000,
+      "phaseErrorMs": -198.5800000000163
+    },
+    {
+      "atEpochMs": 1785745690546,
+      "mediaTimeSec": 322.804368,
+      "wallElapsedMs": 323000,
+      "phaseErrorMs": -195.63199999998324
+    },
+    {
+      "atEpochMs": 1785745691546,
+      "mediaTimeSec": 323.79608,
+      "wallElapsedMs": 324000,
+      "phaseErrorMs": -203.9199999999837
+    },
+    {
+      "atEpochMs": 1785745692546,
+      "mediaTimeSec": 324.799049,
+      "wallElapsedMs": 325000,
+      "phaseErrorMs": -200.95100000000093
+    },
+    {
+      "atEpochMs": 1785745693546,
+      "mediaTimeSec": 325.800888,
+      "wallElapsedMs": 326000,
+      "phaseErrorMs": -199.11200000002282
+    },
+    {
+      "atEpochMs": 1785745694547,
+      "mediaTimeSec": 326.804284,
+      "wallElapsedMs": 327001,
+      "phaseErrorMs": -196.7160000000149
+    },
+    {
+      "atEpochMs": 1785745695547,
+      "mediaTimeSec": 327.795766,
+      "wallElapsedMs": 328001,
+      "phaseErrorMs": -205.23399999999674
+    },
+    {
+      "atEpochMs": 1785745696547,
+      "mediaTimeSec": 328.798087,
+      "wallElapsedMs": 329001,
+      "phaseErrorMs": -202.91300000000047
+    },
+    {
+      "atEpochMs": 1785745697547,
+      "mediaTimeSec": 329.80026,
+      "wallElapsedMs": 330001,
+      "phaseErrorMs": -200.7399999999907
+    },
+    {
+      "atEpochMs": 1785745698547,
+      "mediaTimeSec": 330.802545,
+      "wallElapsedMs": 331001,
+      "phaseErrorMs": -198.4550000000163
+    },
+    {
+      "atEpochMs": 1785745699547,
+      "mediaTimeSec": 331.794598,
+      "wallElapsedMs": 332001,
+      "phaseErrorMs": -206.40200000000186
+    },
+    {
+      "atEpochMs": 1785745700546,
+      "mediaTimeSec": 332.797079,
+      "wallElapsedMs": 333000,
+      "phaseErrorMs": -202.9210000000312
+    },
+    {
+      "atEpochMs": 1785745701547,
+      "mediaTimeSec": 333.800354,
+      "wallElapsedMs": 334001,
+      "phaseErrorMs": -200.6459999999497
+    },
+    {
+      "atEpochMs": 1785745702547,
+      "mediaTimeSec": 334.802048,
+      "wallElapsedMs": 335001,
+      "phaseErrorMs": -198.95199999999022
+    },
+    {
+      "atEpochMs": 1785745703547,
+      "mediaTimeSec": 335.794479,
+      "wallElapsedMs": 336001,
+      "phaseErrorMs": -206.5209999999497
+    },
+    {
+      "atEpochMs": 1785745704547,
+      "mediaTimeSec": 336.796985,
+      "wallElapsedMs": 337001,
+      "phaseErrorMs": -204.01500000001397
+    },
+    {
+      "atEpochMs": 1785745705547,
+      "mediaTimeSec": 337.798915,
+      "wallElapsedMs": 338001,
+      "phaseErrorMs": -202.08499999996275
+    },
+    {
+      "atEpochMs": 1785745706547,
+      "mediaTimeSec": 338.801511,
+      "wallElapsedMs": 339001,
+      "phaseErrorMs": -199.4890000000014
+    },
+    {
+      "atEpochMs": 1785745707547,
+      "mediaTimeSec": 339.793302,
+      "wallElapsedMs": 340001,
+      "phaseErrorMs": -207.69800000003306
+    },
+    {
+      "atEpochMs": 1785745708547,
+      "mediaTimeSec": 340.796122,
+      "wallElapsedMs": 341001,
+      "phaseErrorMs": -204.87799999996787
+    },
+    {
+      "atEpochMs": 1785745709547,
+      "mediaTimeSec": 341.798115,
+      "wallElapsedMs": 342001,
+      "phaseErrorMs": -202.8850000000093
+    },
+    {
+      "atEpochMs": 1785745710547,
+      "mediaTimeSec": 342.800839,
+      "wallElapsedMs": 343001,
+      "phaseErrorMs": -200.1610000000219
+    },
+    {
+      "atEpochMs": 1785745711548,
+      "mediaTimeSec": 343.793341,
+      "wallElapsedMs": 344002,
+      "phaseErrorMs": -208.6589999999851
+    },
+    {
+      "atEpochMs": 1785745712547,
+      "mediaTimeSec": 344.794732,
+      "wallElapsedMs": 345001,
+      "phaseErrorMs": -206.26799999998184
+    },
+    {
+      "atEpochMs": 1785745713546,
+      "mediaTimeSec": 345.796638,
+      "wallElapsedMs": 346000,
+      "phaseErrorMs": -203.36200000002282
+    },
+    {
+      "atEpochMs": 1785745714548,
+      "mediaTimeSec": 346.80082,
+      "wallElapsedMs": 347002,
+      "phaseErrorMs": -201.17999999999302
+    },
+    {
+      "atEpochMs": 1785745715546,
+      "mediaTimeSec": 347.790517,
+      "wallElapsedMs": 348000,
+      "phaseErrorMs": -209.48299999994924
+    },
+    {
+      "atEpochMs": 1785745716548,
+      "mediaTimeSec": 348.795077,
+      "wallElapsedMs": 349002,
+      "phaseErrorMs": -206.92300000000978
+    },
+    {
+      "atEpochMs": 1785745717546,
+      "mediaTimeSec": 349.79593,
+      "wallElapsedMs": 350000,
+      "phaseErrorMs": -204.07000000000698
+    },
+    {
+      "atEpochMs": 1785745718548,
+      "mediaTimeSec": 350.800346,
+      "wallElapsedMs": 351002,
+      "phaseErrorMs": -201.65399999998044
+    },
+    {
+      "atEpochMs": 1785745719548,
+      "mediaTimeSec": 351.791683,
+      "wallElapsedMs": 352002,
+      "phaseErrorMs": -210.31700000003912
+    },
+    {
+      "atEpochMs": 1785745720548,
+      "mediaTimeSec": 352.794645,
+      "wallElapsedMs": 353002,
+      "phaseErrorMs": -207.35499999998137
+    },
+    {
+      "atEpochMs": 1785745721548,
+      "mediaTimeSec": 353.796557,
+      "wallElapsedMs": 354002,
+      "phaseErrorMs": -205.4429999999702
+    },
+    {
+      "atEpochMs": 1785745722548,
+      "mediaTimeSec": 354.79912,
+      "wallElapsedMs": 355002,
+      "phaseErrorMs": -202.88000000000466
+    },
+    {
+      "atEpochMs": 1785745723546,
+      "mediaTimeSec": 355.78965,
+      "wallElapsedMs": 356000,
+      "phaseErrorMs": -210.34999999997672
+    },
+    {
+      "atEpochMs": 1785745724548,
+      "mediaTimeSec": 356.793003,
+      "wallElapsedMs": 357002,
+      "phaseErrorMs": -208.99699999997392
+    },
+    {
+      "atEpochMs": 1785745725548,
+      "mediaTimeSec": 357.79577,
+      "wallElapsedMs": 358002,
+      "phaseErrorMs": -206.22999999998137
+    },
+    {
+      "atEpochMs": 1785745726548,
+      "mediaTimeSec": 358.798809,
+      "wallElapsedMs": 359002,
+      "phaseErrorMs": -203.19099999999162
+    },
+    {
+      "atEpochMs": 1785745727546,
+      "mediaTimeSec": 359.78779,
+      "wallElapsedMs": 360000,
+      "phaseErrorMs": -212.21000000002095
+    },
+    {
+      "atEpochMs": 1785745728548,
+      "mediaTimeSec": 360.793115,
+      "wallElapsedMs": 361002,
+      "phaseErrorMs": -208.8850000000093
+    },
+    {
+      "atEpochMs": 1785745729548,
+      "mediaTimeSec": 361.79515,
+      "wallElapsedMs": 362002,
+      "phaseErrorMs": -206.85000000003492
+    },
+    {
+      "atEpochMs": 1785745730546,
+      "mediaTimeSec": 362.795633,
+      "wallElapsedMs": 363000,
+      "phaseErrorMs": -204.36699999996927
+    },
+    {
+      "atEpochMs": 1785745731548,
+      "mediaTimeSec": 363.790295,
+      "wallElapsedMs": 364002,
+      "phaseErrorMs": -211.7049999999581
+    },
+    {
+      "atEpochMs": 1785745732548,
+      "mediaTimeSec": 364.792127,
+      "wallElapsedMs": 365002,
+      "phaseErrorMs": -209.87300000002142
+    },
+    {
+      "atEpochMs": 1785745733548,
+      "mediaTimeSec": 365.795054,
+      "wallElapsedMs": 366002,
+      "phaseErrorMs": -206.94599999999627
+    },
+    {
+      "atEpochMs": 1785745734548,
+      "mediaTimeSec": 366.797336,
+      "wallElapsedMs": 367002,
+      "phaseErrorMs": -204.66400000004796
+    },
+    {
+      "atEpochMs": 1785745735548,
+      "mediaTimeSec": 367.788726,
+      "wallElapsedMs": 368002,
+      "phaseErrorMs": -213.27399999997579
+    },
+    {
+      "atEpochMs": 1785745736547,
+      "mediaTimeSec": 368.790003,
+      "wallElapsedMs": 369001,
+      "phaseErrorMs": -210.99699999997392
+    },
+    {
+      "atEpochMs": 1785745737546,
+      "mediaTimeSec": 369.791969,
+      "wallElapsedMs": 370000,
+      "phaseErrorMs": -208.03100000001723
+    },
+    {
+      "atEpochMs": 1785745738549,
+      "mediaTimeSec": 370.79747,
+      "wallElapsedMs": 371003,
+      "phaseErrorMs": -205.53000000002794
+    },
+    {
+      "atEpochMs": 1785745739546,
+      "mediaTimeSec": 371.785572,
+      "wallElapsedMs": 372000,
+      "phaseErrorMs": -214.42800000001444
+    },
+    {
+      "atEpochMs": 1785745740550,
+      "mediaTimeSec": 372.791873,
+      "wallElapsedMs": 373004,
+      "phaseErrorMs": -212.12699999997858
+    },
+    {
+      "atEpochMs": 1785745741549,
+      "mediaTimeSec": 373.793531,
+      "wallElapsedMs": 374003,
+      "phaseErrorMs": -209.46900000004098
+    },
+    {
+      "atEpochMs": 1785745742546,
+      "mediaTimeSec": 374.792942,
+      "wallElapsedMs": 375000,
+      "phaseErrorMs": -207.0580000000191
+    },
+    {
+      "atEpochMs": 1785745743549,
+      "mediaTimeSec": 375.787951,
+      "wallElapsedMs": 376003,
+      "phaseErrorMs": -215.04899999999907
+    },
+    {
+      "atEpochMs": 1785745744549,
+      "mediaTimeSec": 376.790482,
+      "wallElapsedMs": 377003,
+      "phaseErrorMs": -212.51799999998184
+    },
+    {
+      "atEpochMs": 1785745745549,
+      "mediaTimeSec": 377.792346,
+      "wallElapsedMs": 378003,
+      "phaseErrorMs": -210.65399999998044
+    },
+    {
+      "atEpochMs": 1785745746547,
+      "mediaTimeSec": 378.793747,
+      "wallElapsedMs": 379001,
+      "phaseErrorMs": -207.25300000002608
+    },
+    {
+      "atEpochMs": 1785745747549,
+      "mediaTimeSec": 379.787298,
+      "wallElapsedMs": 380003,
+      "phaseErrorMs": -215.70199999999022
+    },
+    {
+      "atEpochMs": 1785745748549,
+      "mediaTimeSec": 380.789018,
+      "wallElapsedMs": 381003,
+      "phaseErrorMs": -213.98200000001816
+    },
+    {
+      "atEpochMs": 1785745749546,
+      "mediaTimeSec": 381.788384,
+      "wallElapsedMs": 382000,
+      "phaseErrorMs": -211.61599999997998
+    },
+    {
+      "atEpochMs": 1785745750546,
+      "mediaTimeSec": 382.791711,
+      "wallElapsedMs": 383000,
+      "phaseErrorMs": -208.28899999998976
+    },
+    {
+      "atEpochMs": 1785745751547,
+      "mediaTimeSec": 383.783787,
+      "wallElapsedMs": 384001,
+      "phaseErrorMs": -217.21299999998882
+    },
+    {
+      "atEpochMs": 1785745752549,
+      "mediaTimeSec": 384.788933,
+      "wallElapsedMs": 385003,
+      "phaseErrorMs": -214.06700000003912
+    },
+    {
+      "atEpochMs": 1785745753546,
+      "mediaTimeSec": 385.788489,
+      "wallElapsedMs": 386000,
+      "phaseErrorMs": -211.5109999999986
+    },
+    {
+      "atEpochMs": 1785745754549,
+      "mediaTimeSec": 386.793594,
+      "wallElapsedMs": 387003,
+      "phaseErrorMs": -209.40600000001723
+    },
+    {
+      "atEpochMs": 1785745755549,
+      "mediaTimeSec": 387.785255,
+      "wallElapsedMs": 388003,
+      "phaseErrorMs": -217.74499999999534
+    },
+    {
+      "atEpochMs": 1785745756549,
+      "mediaTimeSec": 388.788271,
+      "wallElapsedMs": 389003,
+      "phaseErrorMs": -214.72899999999208
+    },
+    {
+      "atEpochMs": 1785745757549,
+      "mediaTimeSec": 389.790952,
+      "wallElapsedMs": 390003,
+      "phaseErrorMs": -212.04800000000978
+    },
+    {
+      "atEpochMs": 1785745758549,
+      "mediaTimeSec": 390.793092,
+      "wallElapsedMs": 391003,
+      "phaseErrorMs": -209.9079999999958
+    },
+    {
+      "atEpochMs": 1785745759549,
+      "mediaTimeSec": 391.784572,
+      "wallElapsedMs": 392003,
+      "phaseErrorMs": -218.42799999995623
+    },
+    {
+      "atEpochMs": 1785745760549,
+      "mediaTimeSec": 392.78706,
+      "wallElapsedMs": 393003,
+      "phaseErrorMs": -215.94000000000233
+    },
+    {
+      "atEpochMs": 1785745761546,
+      "mediaTimeSec": 393.786399,
+      "wallElapsedMs": 394000,
+      "phaseErrorMs": -213.600999999966
+    },
+    {
+      "atEpochMs": 1785745762549,
+      "mediaTimeSec": 394.792533,
+      "wallElapsedMs": 395003,
+      "phaseErrorMs": -210.4670000000042
+    },
+    {
+      "atEpochMs": 1785745763549,
+      "mediaTimeSec": 395.784007,
+      "wallElapsedMs": 396003,
+      "phaseErrorMs": -218.99300000001676
+    },
+    {
+      "atEpochMs": 1785745764550,
+      "mediaTimeSec": 396.787316,
+      "wallElapsedMs": 397004,
+      "phaseErrorMs": -216.68400000000838
+    },
+    {
+      "atEpochMs": 1785745765550,
+      "mediaTimeSec": 397.788054,
+      "wallElapsedMs": 398004,
+      "phaseErrorMs": -215.94599999999627
+    },
+    {
+      "atEpochMs": 1785745766550,
+      "mediaTimeSec": 398.791814,
+      "wallElapsedMs": 399004,
+      "phaseErrorMs": -212.18599999998696
+    },
+    {
+      "atEpochMs": 1785745767550,
+      "mediaTimeSec": 399.783569,
+      "wallElapsedMs": 400004,
+      "phaseErrorMs": -220.4309999999823
+    },
+    {
+      "atEpochMs": 1785745768546,
+      "mediaTimeSec": 400.782085,
+      "wallElapsedMs": 401000,
+      "phaseErrorMs": -217.91499999997905
+    },
+    {
+      "atEpochMs": 1785745769549,
+      "mediaTimeSec": 401.787672,
+      "wallElapsedMs": 402003,
+      "phaseErrorMs": -215.32800000003772
+    },
+    {
+      "atEpochMs": 1785745770550,
+      "mediaTimeSec": 402.790161,
+      "wallElapsedMs": 403004,
+      "phaseErrorMs": -213.8389999999781
+    },
+    {
+      "atEpochMs": 1785745771546,
+      "mediaTimeSec": 403.787731,
+      "wallElapsedMs": 404000,
+      "phaseErrorMs": -212.26899999997113
+    },
+    {
+      "atEpochMs": 1785745772546,
+      "mediaTimeSec": 404.780163,
+      "wallElapsedMs": 405000,
+      "phaseErrorMs": -219.83699999999953
+    },
+    {
+      "atEpochMs": 1785745773546,
+      "mediaTimeSec": 405.782162,
+      "wallElapsedMs": 406000,
+      "phaseErrorMs": -217.83799999998882
+    },
+    {
+      "atEpochMs": 1785745774546,
+      "mediaTimeSec": 406.78516,
+      "wallElapsedMs": 407000,
+      "phaseErrorMs": -214.8399999999674
+    },
+    {
+      "atEpochMs": 1785745775546,
+      "mediaTimeSec": 407.787453,
+      "wallElapsedMs": 408000,
+      "phaseErrorMs": -212.54699999996228
+    },
+    {
+      "atEpochMs": 1785745776546,
+      "mediaTimeSec": 408.779307,
+      "wallElapsedMs": 409000,
+      "phaseErrorMs": -220.6929999999702
+    },
+    {
+      "atEpochMs": 1785745777546,
+      "mediaTimeSec": 409.781709,
+      "wallElapsedMs": 410000,
+      "phaseErrorMs": -218.29100000002654
+    },
+    {
+      "atEpochMs": 1785745778546,
+      "mediaTimeSec": 410.78425,
+      "wallElapsedMs": 411000,
+      "phaseErrorMs": -215.75
+    },
+    {
+      "atEpochMs": 1785745779546,
+      "mediaTimeSec": 411.787252,
+      "wallElapsedMs": 412000,
+      "phaseErrorMs": -212.7479999999632
+    },
+    {
+      "atEpochMs": 1785745780546,
+      "mediaTimeSec": 412.778578,
+      "wallElapsedMs": 413000,
+      "phaseErrorMs": -221.4220000000205
+    },
+    {
+      "atEpochMs": 1785745781546,
+      "mediaTimeSec": 413.780957,
+      "wallElapsedMs": 414000,
+      "phaseErrorMs": -219.04300000000512
+    },
+    {
+      "atEpochMs": 1785745782546,
+      "mediaTimeSec": 414.78359,
+      "wallElapsedMs": 415000,
+      "phaseErrorMs": -216.4099999999744
+    },
+    {
+      "atEpochMs": 1785745783546,
+      "mediaTimeSec": 415.786119,
+      "wallElapsedMs": 416000,
+      "phaseErrorMs": -213.88099999999395
+    },
+    {
+      "atEpochMs": 1785745784546,
+      "mediaTimeSec": 416.77747,
+      "wallElapsedMs": 417000,
+      "phaseErrorMs": -222.53000000002794
+    },
+    {
+      "atEpochMs": 1785745785546,
+      "mediaTimeSec": 417.779949,
+      "wallElapsedMs": 418000,
+      "phaseErrorMs": -220.05100000003586
+    },
+    {
+      "atEpochMs": 1785745786547,
+      "mediaTimeSec": 418.783278,
+      "wallElapsedMs": 419001,
+      "phaseErrorMs": -217.72200000000885
+    },
+    {
+      "atEpochMs": 1785745787546,
+      "mediaTimeSec": 419.785747,
+      "wallElapsedMs": 420000,
+      "phaseErrorMs": -214.25299999996787
+    },
+    {
+      "atEpochMs": 1785745788547,
+      "mediaTimeSec": 420.777795,
+      "wallElapsedMs": 421001,
+      "phaseErrorMs": -223.2049999999581
+    },
+    {
+      "atEpochMs": 1785745789547,
+      "mediaTimeSec": 421.699933,
+      "wallElapsedMs": 422001,
+      "phaseErrorMs": -301.0670000000391
+    },
+    {
+      "atEpochMs": 1785745790547,
+      "mediaTimeSec": 422.680248,
+      "wallElapsedMs": 423000,
+      "phaseErrorMs": -319.7519999999786
+    },
+    {
+      "atEpochMs": 1785745791547,
+      "mediaTimeSec": 423.672266,
+      "wallElapsedMs": 424001,
+      "phaseErrorMs": -328.73399999999674
+    },
+    {
+      "atEpochMs": 1785745792547,
+      "mediaTimeSec": 424.675156,
+      "wallElapsedMs": 425001,
+      "phaseErrorMs": -325.84399999998277
+    },
+    {
+      "atEpochMs": 1785745793546,
+      "mediaTimeSec": 425.67707,
+      "wallElapsedMs": 426000,
+      "phaseErrorMs": -322.929999999993
+    },
+    {
+      "atEpochMs": 1785745794547,
+      "mediaTimeSec": 426.680423,
+      "wallElapsedMs": 427001,
+      "phaseErrorMs": -320.5769999999902
+    },
+    {
+      "atEpochMs": 1785745795547,
+      "mediaTimeSec": 427.672428,
+      "wallElapsedMs": 428001,
+      "phaseErrorMs": -328.57199999998556
+    },
+    {
+      "atEpochMs": 1785745796547,
+      "mediaTimeSec": 428.675198,
+      "wallElapsedMs": 429001,
+      "phaseErrorMs": -325.80199999996694
+    },
+    {
+      "atEpochMs": 1785745797546,
+      "mediaTimeSec": 429.677593,
+      "wallElapsedMs": 430000,
+      "phaseErrorMs": -322.4070000000065
+    },
+    {
+      "atEpochMs": 1785745798547,
+      "mediaTimeSec": 430.680561,
+      "wallElapsedMs": 431001,
+      "phaseErrorMs": -320.43900000001304
+    },
+    {
+      "atEpochMs": 1785745799547,
+      "mediaTimeSec": 431.672768,
+      "wallElapsedMs": 432001,
+      "phaseErrorMs": -328.23199999995995
+    },
+    {
+      "atEpochMs": 1785745800547,
+      "mediaTimeSec": 432.675529,
+      "wallElapsedMs": 433001,
+      "phaseErrorMs": -325.47100000001956
+    },
+    {
+      "atEpochMs": 1785745801546,
+      "mediaTimeSec": 433.677318,
+      "wallElapsedMs": 434000,
+      "phaseErrorMs": -322.6819999999716
+    },
+    {
+      "atEpochMs": 1785745802547,
+      "mediaTimeSec": 434.680747,
+      "wallElapsedMs": 435001,
+      "phaseErrorMs": -320.2530000000261
+    },
+    {
+      "atEpochMs": 1785745803546,
+      "mediaTimeSec": 435.672113,
+      "wallElapsedMs": 436000,
+      "phaseErrorMs": -327.8869999999879
+    },
+    {
+      "atEpochMs": 1785745804547,
+      "mediaTimeSec": 436.675491,
+      "wallElapsedMs": 437001,
+      "phaseErrorMs": -325.5089999999618
+    },
+    {
+      "atEpochMs": 1785745805546,
+      "mediaTimeSec": 437.677337,
+      "wallElapsedMs": 438000,
+      "phaseErrorMs": -322.66300000000047
+    },
+    {
+      "atEpochMs": 1785745806546,
+      "mediaTimeSec": 438.680014,
+      "wallElapsedMs": 439000,
+      "phaseErrorMs": -319.9859999999753
+    },
+    {
+      "atEpochMs": 1785745807547,
+      "mediaTimeSec": 439.673084,
+      "wallElapsedMs": 440001,
+      "phaseErrorMs": -327.91599999996834
+    },
+    {
+      "atEpochMs": 1785745808547,
+      "mediaTimeSec": 440.675647,
+      "wallElapsedMs": 441001,
+      "phaseErrorMs": -325.3530000000028
+    },
+    {
+      "atEpochMs": 1785745809547,
+      "mediaTimeSec": 441.678437,
+      "wallElapsedMs": 442001,
+      "phaseErrorMs": -322.56300000002375
+    },
+    {
+      "atEpochMs": 1785745810546,
+      "mediaTimeSec": 442.679507,
+      "wallElapsedMs": 443000,
+      "phaseErrorMs": -320.49300000001676
+    },
+    {
+      "atEpochMs": 1785745811547,
+      "mediaTimeSec": 443.672714,
+      "wallElapsedMs": 444001,
+      "phaseErrorMs": -328.2860000000219
+    },
+    {
+      "atEpochMs": 1785745812548,
+      "mediaTimeSec": 444.676035,
+      "wallElapsedMs": 445002,
+      "phaseErrorMs": -325.9649999999674
+    },
+    {
+      "atEpochMs": 1785745813547,
+      "mediaTimeSec": 445.678549,
+      "wallElapsedMs": 446001,
+      "phaseErrorMs": -322.45100000000093
+    },
+    {
+      "atEpochMs": 1785745814548,
+      "mediaTimeSec": 446.681448,
+      "wallElapsedMs": 447002,
+      "phaseErrorMs": -320.55200000002515
+    },
+    {
+      "atEpochMs": 1785745815548,
+      "mediaTimeSec": 447.673303,
+      "wallElapsedMs": 448002,
+      "phaseErrorMs": -328.6970000000438
+    },
+    {
+      "atEpochMs": 1785745816548,
+      "mediaTimeSec": 448.676143,
+      "wallElapsedMs": 449002,
+      "phaseErrorMs": -325.85699999995995
+    },
+    {
+      "atEpochMs": 1785745817547,
+      "mediaTimeSec": 449.677716,
+      "wallElapsedMs": 450001,
+      "phaseErrorMs": -323.2840000000433
+    },
+    {
+      "atEpochMs": 1785745818548,
+      "mediaTimeSec": 450.681452,
+      "wallElapsedMs": 451002,
+      "phaseErrorMs": -320.5480000000098
+    },
+    {
+      "atEpochMs": 1785745819548,
+      "mediaTimeSec": 451.673661,
+      "wallElapsedMs": 452002,
+      "phaseErrorMs": -328.3390000000363
+    },
+    {
+      "atEpochMs": 1785745820548,
+      "mediaTimeSec": 452.676297,
+      "wallElapsedMs": 453002,
+      "phaseErrorMs": -325.7030000000377
+    },
+    {
+      "atEpochMs": 1785745821548,
+      "mediaTimeSec": 453.678938,
+      "wallElapsedMs": 454002,
+      "phaseErrorMs": -323.06199999997625
+    },
+    {
+      "atEpochMs": 1785745822547,
+      "mediaTimeSec": 454.680624,
+      "wallElapsedMs": 455001,
+      "phaseErrorMs": -320.3759999999893
+    },
+    {
+      "atEpochMs": 1785745823548,
+      "mediaTimeSec": 455.673644,
+      "wallElapsedMs": 456002,
+      "phaseErrorMs": -328.35599999997066
+    },
+    {
+      "atEpochMs": 1785745824547,
+      "mediaTimeSec": 456.674959,
+      "wallElapsedMs": 457001,
+      "phaseErrorMs": -326.04100000002654
+    },
+    {
+      "atEpochMs": 1785745825548,
+      "mediaTimeSec": 457.679081,
+      "wallElapsedMs": 458002,
+      "phaseErrorMs": -322.9189999999944
+    },
+    {
+      "atEpochMs": 1785745826548,
+      "mediaTimeSec": 458.681804,
+      "wallElapsedMs": 459002,
+      "phaseErrorMs": -320.1959999999963
+    },
+    {
+      "atEpochMs": 1785745827548,
+      "mediaTimeSec": 459.674148,
+      "wallElapsedMs": 460002,
+      "phaseErrorMs": -327.8520000000135
+    },
+    {
+      "atEpochMs": 1785745828548,
+      "mediaTimeSec": 460.676662,
+      "wallElapsedMs": 461002,
+      "phaseErrorMs": -325.3379999999888
+    },
+    {
+      "atEpochMs": 1785745829548,
+      "mediaTimeSec": 461.679314,
+      "wallElapsedMs": 462002,
+      "phaseErrorMs": -322.68600000004517
+    },
+    {
+      "atEpochMs": 1785745830548,
+      "mediaTimeSec": 462.682036,
+      "wallElapsedMs": 463002,
+      "phaseErrorMs": -319.9640000000363
+    },
+    {
+      "atEpochMs": 1785745831548,
+      "mediaTimeSec": 463.674183,
+      "wallElapsedMs": 464002,
+      "phaseErrorMs": -327.8169999999809
+    },
+    {
+      "atEpochMs": 1785745832546,
+      "mediaTimeSec": 464.674879,
+      "wallElapsedMs": 465000,
+      "phaseErrorMs": -325.12100000004284
+    },
+    {
+      "atEpochMs": 1785745833546,
+      "mediaTimeSec": 465.677285,
+      "wallElapsedMs": 466000,
+      "phaseErrorMs": -322.7150000000256
+    },
+    {
+      "atEpochMs": 1785745834548,
+      "mediaTimeSec": 466.682167,
+      "wallElapsedMs": 467002,
+      "phaseErrorMs": -319.83299999998417
+    },
+    {
+      "atEpochMs": 1785745835548,
+      "mediaTimeSec": 467.146667,
+      "wallElapsedMs": 468002,
+      "phaseErrorMs": -855.3330000000424
+    },
+    {
+      "atEpochMs": 1785745836548,
+      "mediaTimeSec": 467.146667,
+      "wallElapsedMs": 469002,
+      "phaseErrorMs": -1855.3330000000424
+    },
+    {
+      "atEpochMs": 1785745837549,
+      "mediaTimeSec": 467.146667,
+      "wallElapsedMs": 470003,
+      "phaseErrorMs": -2856.3330000000424
+    },
+    {
+      "atEpochMs": 1785745838549,
+      "mediaTimeSec": 467.146667,
+      "wallElapsedMs": 471003,
+      "phaseErrorMs": -3856.3330000000424
+    },
+    {
+      "atEpochMs": 1785745839546,
+      "mediaTimeSec": 467.146667,
+      "wallElapsedMs": 472000,
+      "phaseErrorMs": -4853.333000000042
+    },
+    {
+      "atEpochMs": 1785745840549,
+      "mediaTimeSec": 467.146667,
+      "wallElapsedMs": 473003,
+      "phaseErrorMs": -5856.333000000042
+    },
+    {
+      "atEpochMs": 1785745841546,
+      "mediaTimeSec": 467.146667,
+      "wallElapsedMs": 474000,
+      "phaseErrorMs": -6853.333000000042
+    },
+    {
+      "atEpochMs": 1785745842549,
+      "mediaTimeSec": 467.246053,
+      "wallElapsedMs": 475003,
+      "phaseErrorMs": -7756.946999999986
+    },
+    {
+      "atEpochMs": 1785745843549,
+      "mediaTimeSec": 468.220146,
+      "wallElapsedMs": 476003,
+      "phaseErrorMs": -7782.853999999992
+    },
+    {
+      "atEpochMs": 1785745844547,
+      "mediaTimeSec": 469.221233,
+      "wallElapsedMs": 477001,
+      "phaseErrorMs": -7779.766999999993
+    },
+    {
+      "atEpochMs": 1785745845546,
+      "mediaTimeSec": 470.211755,
+      "wallElapsedMs": 478000,
+      "phaseErrorMs": -7788.244999999995
+    },
+    {
+      "atEpochMs": 1785745846549,
+      "mediaTimeSec": 471.216572,
+      "wallElapsedMs": 479003,
+      "phaseErrorMs": -7786.428000000014
+    },
+    {
+      "atEpochMs": 1785745847549,
+      "mediaTimeSec": 472.219795,
+      "wallElapsedMs": 480003,
+      "phaseErrorMs": -7783.205000000016
+    },
+    {
+      "atEpochMs": 1785745848549,
+      "mediaTimeSec": 473.221907,
+      "wallElapsedMs": 481003,
+      "phaseErrorMs": -7781.0929999999935
+    },
+    {
+      "atEpochMs": 1785745849549,
+      "mediaTimeSec": 474.214135,
+      "wallElapsedMs": 482003,
+      "phaseErrorMs": -7788.864999999991
+    },
+    {
+      "atEpochMs": 1785745850549,
+      "mediaTimeSec": 475.216104,
+      "wallElapsedMs": 483003,
+      "phaseErrorMs": -7786.896000000008
+    },
+    {
+      "atEpochMs": 1785745851546,
+      "mediaTimeSec": 476.216273,
+      "wallElapsedMs": 484000,
+      "phaseErrorMs": -7783.7270000000135
+    },
+    {
+      "atEpochMs": 1785745852549,
+      "mediaTimeSec": 477.221449,
+      "wallElapsedMs": 485003,
+      "phaseErrorMs": -7781.550999999978
+    },
+    {
+      "atEpochMs": 1785745853547,
+      "mediaTimeSec": 478.210646,
+      "wallElapsedMs": 486001,
+      "phaseErrorMs": -7790.353999999992
+    },
+    {
+      "atEpochMs": 1785745854548,
+      "mediaTimeSec": 479.21453,
+      "wallElapsedMs": 487002,
+      "phaseErrorMs": -7787.469999999972
+    },
+    {
+      "atEpochMs": 1785745855547,
+      "mediaTimeSec": 480.215357,
+      "wallElapsedMs": 488001,
+      "phaseErrorMs": -7785.64300000004
+    },
+    {
+      "atEpochMs": 1785745856549,
+      "mediaTimeSec": 481.221192,
+      "wallElapsedMs": 489003,
+      "phaseErrorMs": -7781.808000000019
+    },
+    {
+      "atEpochMs": 1785745857549,
+      "mediaTimeSec": 482.212579,
+      "wallElapsedMs": 490003,
+      "phaseErrorMs": -7790.420999999973
+    },
+    {
+      "atEpochMs": 1785745858547,
+      "mediaTimeSec": 483.212816,
+      "wallElapsedMs": 491001,
+      "phaseErrorMs": -7788.184000000008
+    },
+    {
+      "atEpochMs": 1785745859549,
+      "mediaTimeSec": 484.217581,
+      "wallElapsedMs": 492003,
+      "phaseErrorMs": -7785.418999999994
+    },
+    {
+      "atEpochMs": 1785745860547,
+      "mediaTimeSec": 485.21764,
+      "wallElapsedMs": 493001,
+      "phaseErrorMs": -7783.359999999986
+    },
+    {
+      "atEpochMs": 1785745861547,
+      "mediaTimeSec": 486.209325,
+      "wallElapsedMs": 494001,
+      "phaseErrorMs": -7791.675000000047
+    },
+    {
+      "atEpochMs": 1785745862550,
+      "mediaTimeSec": 487.213468,
+      "wallElapsedMs": 495004,
+      "phaseErrorMs": -7790.5320000000065
+    },
+    {
+      "atEpochMs": 1785745863550,
+      "mediaTimeSec": 488.217436,
+      "wallElapsedMs": 496004,
+      "phaseErrorMs": -7786.563999999955
+    },
+    {
+      "atEpochMs": 1785745864546,
+      "mediaTimeSec": 489.21578,
+      "wallElapsedMs": 497000,
+      "phaseErrorMs": -7784.22000000003
+    },
+    {
+      "atEpochMs": 1785745865550,
+      "mediaTimeSec": 490.211261,
+      "wallElapsedMs": 498004,
+      "phaseErrorMs": -7792.739000000001
+    },
+    {
+      "atEpochMs": 1785745866550,
+      "mediaTimeSec": 491.21368,
+      "wallElapsedMs": 499004,
+      "phaseErrorMs": -7790.320000000007
+    },
+    {
+      "atEpochMs": 1785745867546,
+      "mediaTimeSec": 492.211959,
+      "wallElapsedMs": 500000,
+      "phaseErrorMs": -7788.0410000000265
+    },
+    {
+      "atEpochMs": 1785745868546,
+      "mediaTimeSec": 493.214204,
+      "wallElapsedMs": 501000,
+      "phaseErrorMs": -7785.796000000031
+    },
+    {
+      "atEpochMs": 1785745869550,
+      "mediaTimeSec": 494.21063,
+      "wallElapsedMs": 502004,
+      "phaseErrorMs": -7793.369999999995
+    },
+    {
+      "atEpochMs": 1785745870548,
+      "mediaTimeSec": 495.211227,
+      "wallElapsedMs": 503002,
+      "phaseErrorMs": -7790.7729999999865
+    },
+    {
+      "atEpochMs": 1785745871546,
+      "mediaTimeSec": 496.210839,
+      "wallElapsedMs": 504000,
+      "phaseErrorMs": -7789.160999999964
+    },
+    {
+      "atEpochMs": 1785745872546,
+      "mediaTimeSec": 497.214208,
+      "wallElapsedMs": 505000,
+      "phaseErrorMs": -7785.792000000016
+    },
+    {
+      "atEpochMs": 1785745873546,
+      "mediaTimeSec": 498.205547,
+      "wallElapsedMs": 506000,
+      "phaseErrorMs": -7794.4529999999795
+    },
+    {
+      "atEpochMs": 1785745874546,
+      "mediaTimeSec": 499.208319,
+      "wallElapsedMs": 507000,
+      "phaseErrorMs": -7791.680999999982
+    },
+    {
+      "atEpochMs": 1785745875546,
+      "mediaTimeSec": 500.108595,
+      "wallElapsedMs": 508000,
+      "phaseErrorMs": -7891.405000000028
+    },
+    {
+      "atEpochMs": 1785745876546,
+      "mediaTimeSec": 501.100783,
+      "wallElapsedMs": 509000,
+      "phaseErrorMs": -7899.217000000004
+    },
+    {
+      "atEpochMs": 1785745877546,
+      "mediaTimeSec": 502.103452,
+      "wallElapsedMs": 510000,
+      "phaseErrorMs": -7896.54800000001
+    },
+    {
+      "atEpochMs": 1785745878546,
+      "mediaTimeSec": 503.106376,
+      "wallElapsedMs": 511000,
+      "phaseErrorMs": -7893.624000000011
+    },
+    {
+      "atEpochMs": 1785745879546,
+      "mediaTimeSec": 504.109003,
+      "wallElapsedMs": 512000,
+      "phaseErrorMs": -7890.997000000032
+    },
+    {
+      "atEpochMs": 1785745880546,
+      "mediaTimeSec": 505.100859,
+      "wallElapsedMs": 513000,
+      "phaseErrorMs": -7899.141000000003
+    },
+    {
+      "atEpochMs": 1785745881551,
+      "mediaTimeSec": 506.108395,
+      "wallElapsedMs": 514005,
+      "phaseErrorMs": -7896.60500000004
+    },
+    {
+      "atEpochMs": 1785745882546,
+      "mediaTimeSec": 507.106389,
+      "wallElapsedMs": 515000,
+      "phaseErrorMs": -7893.6110000000335
+    },
+    {
+      "atEpochMs": 1785745883546,
+      "mediaTimeSec": 508.109084,
+      "wallElapsedMs": 516000,
+      "phaseErrorMs": -7890.9160000000265
+    },
+    {
+      "atEpochMs": 1785745884546,
+      "mediaTimeSec": 509.10106,
+      "wallElapsedMs": 517000,
+      "phaseErrorMs": -7898.940000000002
+    },
+    {
+      "atEpochMs": 1785745885546,
+      "mediaTimeSec": 510.103724,
+      "wallElapsedMs": 518000,
+      "phaseErrorMs": -7896.276000000013
+    },
+    {
+      "atEpochMs": 1785745886546,
+      "mediaTimeSec": 511.106399,
+      "wallElapsedMs": 519000,
+      "phaseErrorMs": -7893.600999999966
+    },
+    {
+      "atEpochMs": 1785745887546,
+      "mediaTimeSec": 512.109114,
+      "wallElapsedMs": 520000,
+      "phaseErrorMs": -7890.885999999999
+    },
+    {
+      "atEpochMs": 1785745888546,
+      "mediaTimeSec": 513.101101,
+      "wallElapsedMs": 521000,
+      "phaseErrorMs": -7898.899000000034
+    },
+    {
+      "atEpochMs": 1785745889546,
+      "mediaTimeSec": 514.103807,
+      "wallElapsedMs": 522000,
+      "phaseErrorMs": -7896.193000000028
+    },
+    {
+      "atEpochMs": 1785745890547,
+      "mediaTimeSec": 515.106807,
+      "wallElapsedMs": 523001,
+      "phaseErrorMs": -7894.19299999997
+    },
+    {
+      "atEpochMs": 1785745891547,
+      "mediaTimeSec": 516.109364,
+      "wallElapsedMs": 524001,
+      "phaseErrorMs": -7891.635999999999
+    },
+    {
+      "atEpochMs": 1785745892547,
+      "mediaTimeSec": 517.101335,
+      "wallElapsedMs": 525001,
+      "phaseErrorMs": -7899.665000000037
+    },
+    {
+      "atEpochMs": 1785745893547,
+      "mediaTimeSec": 518.104028,
+      "wallElapsedMs": 526001,
+      "phaseErrorMs": -7896.972000000009
+    },
+    {
+      "atEpochMs": 1785745894546,
+      "mediaTimeSec": 519.10629,
+      "wallElapsedMs": 527000,
+      "phaseErrorMs": -7893.710000000079
+    },
+    {
+      "atEpochMs": 1785745895546,
+      "mediaTimeSec": 520.108961,
+      "wallElapsedMs": 528000,
+      "phaseErrorMs": -7891.03899999999
+    },
+    {
+      "atEpochMs": 1785745896547,
+      "mediaTimeSec": 521.10166,
+      "wallElapsedMs": 529001,
+      "phaseErrorMs": -7899.339999999967
+    },
+    {
+      "atEpochMs": 1785745897547,
+      "mediaTimeSec": 522.104298,
+      "wallElapsedMs": 530001,
+      "phaseErrorMs": -7896.702000000048
+    },
+    {
+      "atEpochMs": 1785745898547,
+      "mediaTimeSec": 523.106973,
+      "wallElapsedMs": 531001,
+      "phaseErrorMs": -7894.026999999944
+    },
+    {
+      "atEpochMs": 1785745899556,
+      "mediaTimeSec": 524.118249,
+      "wallElapsedMs": 532010,
+      "phaseErrorMs": -7891.750999999989
+    },
+    {
+      "atEpochMs": 1785745900547,
+      "mediaTimeSec": 525.101637,
+      "wallElapsedMs": 533001,
+      "phaseErrorMs": -7899.363000000012
+    },
+    {
+      "atEpochMs": 1785745901546,
+      "mediaTimeSec": 526.103568,
+      "wallElapsedMs": 534000,
+      "phaseErrorMs": -7896.43200000003
+    },
+    {
+      "atEpochMs": 1785745902547,
+      "mediaTimeSec": 527.107172,
+      "wallElapsedMs": 535001,
+      "phaseErrorMs": -7893.8279999999795
+    },
+    {
+      "atEpochMs": 1785745903547,
+      "mediaTimeSec": 528.10996,
+      "wallElapsedMs": 536001,
+      "phaseErrorMs": -7891.040000000037
+    },
+    {
+      "atEpochMs": 1785745904547,
+      "mediaTimeSec": 529.101934,
+      "wallElapsedMs": 537001,
+      "phaseErrorMs": -7899.065999999992
+    },
+    {
+      "atEpochMs": 1785745905547,
+      "mediaTimeSec": 530.104671,
+      "wallElapsedMs": 538001,
+      "phaseErrorMs": -7896.328999999911
+    },
+    {
+      "atEpochMs": 1785745906547,
+      "mediaTimeSec": 531.107272,
+      "wallElapsedMs": 539001,
+      "phaseErrorMs": -7893.728000000003
+    },
+    {
+      "atEpochMs": 1785745907547,
+      "mediaTimeSec": 532.109967,
+      "wallElapsedMs": 540001,
+      "phaseErrorMs": -7891.033000000054
+    },
+    {
+      "atEpochMs": 1785745908546,
+      "mediaTimeSec": 533.099071,
+      "wallElapsedMs": 541000,
+      "phaseErrorMs": -7900.929000000004
+    },
+    {
+      "atEpochMs": 1785745909547,
+      "mediaTimeSec": 534.104662,
+      "wallElapsedMs": 542001,
+      "phaseErrorMs": -7896.337999999989
+    },
+    {
+      "atEpochMs": 1785745910547,
+      "mediaTimeSec": 535.107446,
+      "wallElapsedMs": 543001,
+      "phaseErrorMs": -7893.554000000004
+    },
+    {
+      "atEpochMs": 1785745911547,
+      "mediaTimeSec": 536.11005,
+      "wallElapsedMs": 544001,
+      "phaseErrorMs": -7890.949999999953
+    },
+    {
+      "atEpochMs": 1785745912547,
+      "mediaTimeSec": 537.101581,
+      "wallElapsedMs": 545001,
+      "phaseErrorMs": -7899.418999999994
+    },
+    {
+      "atEpochMs": 1785745913546,
+      "mediaTimeSec": 538.103616,
+      "wallElapsedMs": 546000,
+      "phaseErrorMs": -7896.383999999962
+    },
+    {
+      "atEpochMs": 1785745914548,
+      "mediaTimeSec": 539.107978,
+      "wallElapsedMs": 547002,
+      "phaseErrorMs": -7894.021999999997
+    },
+    {
+      "atEpochMs": 1785745915546,
+      "mediaTimeSec": 540.109051,
+      "wallElapsedMs": 548000,
+      "phaseErrorMs": -7890.949000000022
+    },
+    {
+      "atEpochMs": 1785745916548,
+      "mediaTimeSec": 541.102412,
+      "wallElapsedMs": 549002,
+      "phaseErrorMs": -7899.587999999989
+    },
+    {
+      "atEpochMs": 1785745917548,
+      "mediaTimeSec": 542.105076,
+      "wallElapsedMs": 550002,
+      "phaseErrorMs": -7896.923999999999
+    },
+    {
+      "atEpochMs": 1785745918548,
+      "mediaTimeSec": 543.107719,
+      "wallElapsedMs": 551002,
+      "phaseErrorMs": -7894.281000000075
+    },
+    {
+      "atEpochMs": 1785745919548,
+      "mediaTimeSec": 544.110576,
+      "wallElapsedMs": 552002,
+      "phaseErrorMs": -7891.423999999999
+    },
+    {
+      "atEpochMs": 1785745920548,
+      "mediaTimeSec": 545.102548,
+      "wallElapsedMs": 553002,
+      "phaseErrorMs": -7899.452000000048
+    },
+    {
+      "atEpochMs": 1785745921547,
+      "mediaTimeSec": 546.104781,
+      "wallElapsedMs": 554001,
+      "phaseErrorMs": -7896.219000000041
+    },
+    {
+      "atEpochMs": 1785745922548,
+      "mediaTimeSec": 547.108024,
+      "wallElapsedMs": 555002,
+      "phaseErrorMs": -7893.976000000024
+    },
+    {
+      "atEpochMs": 1785745923548,
+      "mediaTimeSec": 548.111062,
+      "wallElapsedMs": 556002,
+      "phaseErrorMs": -7890.938000000082
+    },
+    {
+      "atEpochMs": 1785745924548,
+      "mediaTimeSec": 549.102766,
+      "wallElapsedMs": 557002,
+      "phaseErrorMs": -7899.234000000055
+    },
+    {
+      "atEpochMs": 1785745925548,
+      "mediaTimeSec": 550.105365,
+      "wallElapsedMs": 558002,
+      "phaseErrorMs": -7896.635000000009
+    },
+    {
+      "atEpochMs": 1785745926548,
+      "mediaTimeSec": 551.108082,
+      "wallElapsedMs": 559002,
+      "phaseErrorMs": -7893.918000000063
+    },
+    {
+      "atEpochMs": 1785745927548,
+      "mediaTimeSec": 552.110416,
+      "wallElapsedMs": 560002,
+      "phaseErrorMs": -7891.584000000032
+    },
+    {
+      "atEpochMs": 1785745928547,
+      "mediaTimeSec": 553.101261,
+      "wallElapsedMs": 561001,
+      "phaseErrorMs": -7899.738999999943
+    },
+    {
+      "atEpochMs": 1785745929548,
+      "mediaTimeSec": 554.105497,
+      "wallElapsedMs": 562002,
+      "phaseErrorMs": -7896.503000000026
+    },
+    {
+      "atEpochMs": 1785745930548,
+      "mediaTimeSec": 555.108196,
+      "wallElapsedMs": 563002,
+      "phaseErrorMs": -7893.804000000004
+    },
+    {
+      "atEpochMs": 1785745931548,
+      "mediaTimeSec": 556.111018,
+      "wallElapsedMs": 564002,
+      "phaseErrorMs": -7890.982000000076
+    },
+    {
+      "atEpochMs": 1785745932548,
+      "mediaTimeSec": 557.103013,
+      "wallElapsedMs": 565002,
+      "phaseErrorMs": -7898.986999999965
+    },
+    {
+      "atEpochMs": 1785745933549,
+      "mediaTimeSec": 558.105854,
+      "wallElapsedMs": 566003,
+      "phaseErrorMs": -7897.14599999995
+    },
+    {
+      "atEpochMs": 1785745934547,
+      "mediaTimeSec": 559.107124,
+      "wallElapsedMs": 567001,
+      "phaseErrorMs": -7893.8760000000475
+    },
+    {
+      "atEpochMs": 1785745935549,
+      "mediaTimeSec": 560.111231,
+      "wallElapsedMs": 568003,
+      "phaseErrorMs": -7891.768999999971
+    },
+    {
+      "atEpochMs": 1785745936548,
+      "mediaTimeSec": 561.103136,
+      "wallElapsedMs": 569002,
+      "phaseErrorMs": -7898.86400000006
+    },
+    {
+      "atEpochMs": 1785745937549,
+      "mediaTimeSec": 562.105872,
+      "wallElapsedMs": 570003,
+      "phaseErrorMs": -7897.128000000026
+    },
+    {
+      "atEpochMs": 1785745938549,
+      "mediaTimeSec": 563.108579,
+      "wallElapsedMs": 571003,
+      "phaseErrorMs": -7894.421000000089
+    },
+    {
+      "atEpochMs": 1785745939548,
+      "mediaTimeSec": 564.11031,
+      "wallElapsedMs": 572002,
+      "phaseErrorMs": -7891.689999999944
+    },
+    {
+      "atEpochMs": 1785745940547,
+      "mediaTimeSec": 565.101389,
+      "wallElapsedMs": 573001,
+      "phaseErrorMs": -7899.610999999917
+    },
+    {
+      "atEpochMs": 1785745941549,
+      "mediaTimeSec": 566.106097,
+      "wallElapsedMs": 574003,
+      "phaseErrorMs": -7896.903000000049
+    },
+    {
+      "atEpochMs": 1785745942548,
+      "mediaTimeSec": 567.108,
+      "wallElapsedMs": 575002,
+      "phaseErrorMs": -7894
+    },
+    {
+      "atEpochMs": 1785745943549,
+      "mediaTimeSec": 568.111527,
+      "wallElapsedMs": 576003,
+      "phaseErrorMs": -7891.472999999998
+    },
+    {
+      "atEpochMs": 1785745944549,
+      "mediaTimeSec": 569.103579,
+      "wallElapsedMs": 577003,
+      "phaseErrorMs": -7899.421000000089
+    },
+    {
+      "atEpochMs": 1785745945546,
+      "mediaTimeSec": 570.103625,
+      "wallElapsedMs": 578000,
+      "phaseErrorMs": -7896.375
+    },
+    {
+      "atEpochMs": 1785745946547,
+      "mediaTimeSec": 571.106646,
+      "wallElapsedMs": 579001,
+      "phaseErrorMs": -7894.35400000005
+    },
+    {
+      "atEpochMs": 1785745947549,
+      "mediaTimeSec": 572.111606,
+      "wallElapsedMs": 580003,
+      "phaseErrorMs": -7891.393999999971
+    },
+    {
+      "atEpochMs": 1785745948549,
+      "mediaTimeSec": 573.103654,
+      "wallElapsedMs": 581003,
+      "phaseErrorMs": -7899.34600000002
+    },
+    {
+      "atEpochMs": 1785745949546,
+      "mediaTimeSec": 574.103236,
+      "wallElapsedMs": 582000,
+      "phaseErrorMs": -7896.7639999999665
+    },
+    {
+      "atEpochMs": 1785745950549,
+      "mediaTimeSec": 575.109086,
+      "wallElapsedMs": 583003,
+      "phaseErrorMs": -7893.91399999999
+    },
+    {
+      "atEpochMs": 1785745951549,
+      "mediaTimeSec": 576.111806,
+      "wallElapsedMs": 584003,
+      "phaseErrorMs": -7891.194000000018
+    },
+    {
+      "atEpochMs": 1785745952549,
+      "mediaTimeSec": 577.103329,
+      "wallElapsedMs": 585003,
+      "phaseErrorMs": -7899.670999999973
+    },
+    {
+      "atEpochMs": 1785745953549,
+      "mediaTimeSec": 578.106397,
+      "wallElapsedMs": 586003,
+      "phaseErrorMs": -7896.603000000003
+    },
+    {
+      "atEpochMs": 1785745954546,
+      "mediaTimeSec": 579.105978,
+      "wallElapsedMs": 587000,
+      "phaseErrorMs": -7894.021999999997
+    },
+    {
+      "atEpochMs": 1785745955549,
+      "mediaTimeSec": 580.112076,
+      "wallElapsedMs": 588003,
+      "phaseErrorMs": -7890.923999999999
+    },
+    {
+      "atEpochMs": 1785745956549,
+      "mediaTimeSec": 581.104048,
+      "wallElapsedMs": 589003,
+      "phaseErrorMs": -7898.951999999932
+    },
+    {
+      "atEpochMs": 1785745957547,
+      "mediaTimeSec": 582.103869,
+      "wallElapsedMs": 590001,
+      "phaseErrorMs": -7897.130999999936
+    },
+    {
+      "atEpochMs": 1785745958549,
+      "mediaTimeSec": 583.109384,
+      "wallElapsedMs": 591003,
+      "phaseErrorMs": -7893.616000000038
+    },
+    {
+      "atEpochMs": 1785745959549,
+      "mediaTimeSec": 584.112078,
+      "wallElapsedMs": 592003,
+      "phaseErrorMs": -7890.9220000000205
+    },
+    {
+      "atEpochMs": 1785745960549,
+      "mediaTimeSec": 585.104155,
+      "wallElapsedMs": 593003,
+      "phaseErrorMs": -7898.844999999972
+    },
+    {
+      "atEpochMs": 1785745961550,
+      "mediaTimeSec": 586.106853,
+      "wallElapsedMs": 594003,
+      "phaseErrorMs": -7896.146999999997
+    },
+    {
+      "atEpochMs": 1785745962550,
+      "mediaTimeSec": 587.109526,
+      "wallElapsedMs": 595004,
+      "phaseErrorMs": -7894.474000000046
+    },
+    {
+      "atEpochMs": 1785745963550,
+      "mediaTimeSec": 588.112233,
+      "wallElapsedMs": 596004,
+      "phaseErrorMs": -7891.767000000109
+    },
+    {
+      "atEpochMs": 1785745964547,
+      "mediaTimeSec": 589.101269,
+      "wallElapsedMs": 597001,
+      "phaseErrorMs": -7899.731000000029
+    },
+    {
+      "atEpochMs": 1785745965546,
+      "mediaTimeSec": 590.101686,
+      "wallElapsedMs": 598000,
+      "phaseErrorMs": -7898.314000000013
+    },
+    {
+      "atEpochMs": 1785745966546,
+      "mediaTimeSec": 591.104337,
+      "wallElapsedMs": 599000,
+      "phaseErrorMs": -7895.663000000059
+    },
+    {
+      "atEpochMs": 1785745967546,
+      "mediaTimeSec": 592.107102,
+      "wallElapsedMs": 600000,
+      "phaseErrorMs": -7892.897999999928
+    },
+    {
+      "atEpochMs": 1785745968546,
+      "mediaTimeSec": 593.100504,
+      "wallElapsedMs": 601000,
+      "phaseErrorMs": -7899.496000000043
+    },
+    {
+      "atEpochMs": 1785745969546,
+      "mediaTimeSec": 594.103092,
+      "wallElapsedMs": 602000,
+      "phaseErrorMs": -7896.908000000054
+    },
+    {
+      "atEpochMs": 1785745970546,
+      "mediaTimeSec": 595.105834,
+      "wallElapsedMs": 603000,
+      "phaseErrorMs": -7894.166000000085
+    },
+    {
+      "atEpochMs": 1785745971546,
+      "mediaTimeSec": 596.108557,
+      "wallElapsedMs": 604000,
+      "phaseErrorMs": -7891.44299999997
+    },
+    {
+      "atEpochMs": 1785745972546,
+      "mediaTimeSec": 597.10061,
+      "wallElapsedMs": 605000,
+      "phaseErrorMs": -7899.390000000014
+    },
+    {
+      "atEpochMs": 1785745973546,
+      "mediaTimeSec": 598.103226,
+      "wallElapsedMs": 606000,
+      "phaseErrorMs": -7896.774000000092
+    },
+    {
+      "atEpochMs": 1785745974546,
+      "mediaTimeSec": 599.105939,
+      "wallElapsedMs": 607000,
+      "phaseErrorMs": -7894.060999999987
+    }
+  ],
+  "cueDisplays": [
+    {
+      "cueId": "1",
+      "targetMediaTimeSec": 1,
+      "displayedMediaTimeSec": 1,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745368662
+    },
+    {
+      "cueId": "6",
+      "targetMediaTimeSec": 6,
+      "displayedMediaTimeSec": 6,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745373662
+    },
+    {
+      "cueId": "11",
+      "targetMediaTimeSec": 11,
+      "displayedMediaTimeSec": 11,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745378674
+    },
+    {
+      "cueId": "16",
+      "targetMediaTimeSec": 16,
+      "displayedMediaTimeSec": 16,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745383675
+    },
+    {
+      "cueId": "21",
+      "targetMediaTimeSec": 21,
+      "displayedMediaTimeSec": 21,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745388675
+    },
+    {
+      "cueId": "26",
+      "targetMediaTimeSec": 26,
+      "displayedMediaTimeSec": 26,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745393671
+    },
+    {
+      "cueId": "31",
+      "targetMediaTimeSec": 31,
+      "displayedMediaTimeSec": 31,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745398675
+    },
+    {
+      "cueId": "36",
+      "targetMediaTimeSec": 36,
+      "displayedMediaTimeSec": 36,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745403676
+    },
+    {
+      "cueId": "41",
+      "targetMediaTimeSec": 41,
+      "displayedMediaTimeSec": 41,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745408701
+    },
+    {
+      "cueId": "46",
+      "targetMediaTimeSec": 46,
+      "displayedMediaTimeSec": 46,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745413672
+    },
+    {
+      "cueId": "51",
+      "targetMediaTimeSec": 51,
+      "displayedMediaTimeSec": 51,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745418672
+    },
+    {
+      "cueId": "56",
+      "targetMediaTimeSec": 56,
+      "displayedMediaTimeSec": 56,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745423672
+    },
+    {
+      "cueId": "61",
+      "targetMediaTimeSec": 61,
+      "displayedMediaTimeSec": 61,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745428677
+    },
+    {
+      "cueId": "66",
+      "targetMediaTimeSec": 66,
+      "displayedMediaTimeSec": 66,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745433677
+    },
+    {
+      "cueId": "71",
+      "targetMediaTimeSec": 71,
+      "displayedMediaTimeSec": 71,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745438673
+    },
+    {
+      "cueId": "76",
+      "targetMediaTimeSec": 76,
+      "displayedMediaTimeSec": 76,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745443678
+    },
+    {
+      "cueId": "81",
+      "targetMediaTimeSec": 81,
+      "displayedMediaTimeSec": 81,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745448678
+    },
+    {
+      "cueId": "86",
+      "targetMediaTimeSec": 86,
+      "displayedMediaTimeSec": 86,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745453678
+    },
+    {
+      "cueId": "91",
+      "targetMediaTimeSec": 91,
+      "displayedMediaTimeSec": 91,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745458678
+    },
+    {
+      "cueId": "96",
+      "targetMediaTimeSec": 96,
+      "displayedMediaTimeSec": 96,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745463674
+    },
+    {
+      "cueId": "101",
+      "targetMediaTimeSec": 101,
+      "displayedMediaTimeSec": 101,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745468678
+    },
+    {
+      "cueId": "106",
+      "targetMediaTimeSec": 106,
+      "displayedMediaTimeSec": 106,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745473679
+    },
+    {
+      "cueId": "111",
+      "targetMediaTimeSec": 111,
+      "displayedMediaTimeSec": 111,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745478679
+    },
+    {
+      "cueId": "116",
+      "targetMediaTimeSec": 116,
+      "displayedMediaTimeSec": 116,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745483675
+    },
+    {
+      "cueId": "121",
+      "targetMediaTimeSec": 121,
+      "displayedMediaTimeSec": 121,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745488679
+    },
+    {
+      "cueId": "126",
+      "targetMediaTimeSec": 126,
+      "displayedMediaTimeSec": 126,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745493679
+    },
+    {
+      "cueId": "131",
+      "targetMediaTimeSec": 131,
+      "displayedMediaTimeSec": 131,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745498680
+    },
+    {
+      "cueId": "136",
+      "targetMediaTimeSec": 136,
+      "displayedMediaTimeSec": 136,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745503676
+    },
+    {
+      "cueId": "141",
+      "targetMediaTimeSec": 141,
+      "displayedMediaTimeSec": 141,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745508680
+    },
+    {
+      "cueId": "146",
+      "targetMediaTimeSec": 146,
+      "displayedMediaTimeSec": 146,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745513676
+    },
+    {
+      "cueId": "151",
+      "targetMediaTimeSec": 151,
+      "displayedMediaTimeSec": 151,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745518681
+    },
+    {
+      "cueId": "156",
+      "targetMediaTimeSec": 156,
+      "displayedMediaTimeSec": 156,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745523681
+    },
+    {
+      "cueId": "161",
+      "targetMediaTimeSec": 161,
+      "displayedMediaTimeSec": 161,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745528677
+    },
+    {
+      "cueId": "166",
+      "targetMediaTimeSec": 166,
+      "displayedMediaTimeSec": 166,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745533681
+    },
+    {
+      "cueId": "171",
+      "targetMediaTimeSec": 171,
+      "displayedMediaTimeSec": 171,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745538677
+    },
+    {
+      "cueId": "176",
+      "targetMediaTimeSec": 176,
+      "displayedMediaTimeSec": 176,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745543682
+    },
+    {
+      "cueId": "181",
+      "targetMediaTimeSec": 181,
+      "displayedMediaTimeSec": 181,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745548682
+    },
+    {
+      "cueId": "186",
+      "targetMediaTimeSec": 186,
+      "displayedMediaTimeSec": 186,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745553711
+    },
+    {
+      "cueId": "191",
+      "targetMediaTimeSec": 191,
+      "displayedMediaTimeSec": 191,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745558712
+    },
+    {
+      "cueId": "196",
+      "targetMediaTimeSec": 196,
+      "displayedMediaTimeSec": 196,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745563716
+    },
+    {
+      "cueId": "201",
+      "targetMediaTimeSec": 201,
+      "displayedMediaTimeSec": 201,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745568712
+    },
+    {
+      "cueId": "206",
+      "targetMediaTimeSec": 206,
+      "displayedMediaTimeSec": 206,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745573712
+    },
+    {
+      "cueId": "211",
+      "targetMediaTimeSec": 211,
+      "displayedMediaTimeSec": 211,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745578716
+    },
+    {
+      "cueId": "216",
+      "targetMediaTimeSec": 216,
+      "displayedMediaTimeSec": 216,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745583717
+    },
+    {
+      "cueId": "221",
+      "targetMediaTimeSec": 221,
+      "displayedMediaTimeSec": 221,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745588713
+    },
+    {
+      "cueId": "226",
+      "targetMediaTimeSec": 226,
+      "displayedMediaTimeSec": 226,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745593713
+    },
+    {
+      "cueId": "231",
+      "targetMediaTimeSec": 231,
+      "displayedMediaTimeSec": 231,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745598717
+    },
+    {
+      "cueId": "236",
+      "targetMediaTimeSec": 236,
+      "displayedMediaTimeSec": 236,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745603718
+    },
+    {
+      "cueId": "241",
+      "targetMediaTimeSec": 241,
+      "displayedMediaTimeSec": 241,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745608718
+    },
+    {
+      "cueId": "246",
+      "targetMediaTimeSec": 246,
+      "displayedMediaTimeSec": 246,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745613714
+    },
+    {
+      "cueId": "251",
+      "targetMediaTimeSec": 251,
+      "displayedMediaTimeSec": 251,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745618718
+    },
+    {
+      "cueId": "256",
+      "targetMediaTimeSec": 256,
+      "displayedMediaTimeSec": 256,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745623714
+    },
+    {
+      "cueId": "261",
+      "targetMediaTimeSec": 261,
+      "displayedMediaTimeSec": 261,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745628719
+    },
+    {
+      "cueId": "266",
+      "targetMediaTimeSec": 266,
+      "displayedMediaTimeSec": 266,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745633715
+    },
+    {
+      "cueId": "271",
+      "targetMediaTimeSec": 271,
+      "displayedMediaTimeSec": 271,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745638719
+    },
+    {
+      "cueId": "276",
+      "targetMediaTimeSec": 276,
+      "displayedMediaTimeSec": 276,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745643715
+    },
+    {
+      "cueId": "281",
+      "targetMediaTimeSec": 281,
+      "displayedMediaTimeSec": 281,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745648715
+    },
+    {
+      "cueId": "286",
+      "targetMediaTimeSec": 286,
+      "displayedMediaTimeSec": 286,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745653720
+    },
+    {
+      "cueId": "291",
+      "targetMediaTimeSec": 291,
+      "displayedMediaTimeSec": 291,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745658720
+    },
+    {
+      "cueId": "296",
+      "targetMediaTimeSec": 296,
+      "displayedMediaTimeSec": 296,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745663720
+    },
+    {
+      "cueId": "301",
+      "targetMediaTimeSec": 301,
+      "displayedMediaTimeSec": 301,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745668716
+    },
+    {
+      "cueId": "306",
+      "targetMediaTimeSec": 306,
+      "displayedMediaTimeSec": 306,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745673721
+    },
+    {
+      "cueId": "311",
+      "targetMediaTimeSec": 311,
+      "displayedMediaTimeSec": 311,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745678717
+    },
+    {
+      "cueId": "316",
+      "targetMediaTimeSec": 316,
+      "displayedMediaTimeSec": 316,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745683721
+    },
+    {
+      "cueId": "321",
+      "targetMediaTimeSec": 321,
+      "displayedMediaTimeSec": 321,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745688717
+    },
+    {
+      "cueId": "326",
+      "targetMediaTimeSec": 326,
+      "displayedMediaTimeSec": 326,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745693721
+    },
+    {
+      "cueId": "331",
+      "targetMediaTimeSec": 331,
+      "displayedMediaTimeSec": 331,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745698722
+    },
+    {
+      "cueId": "336",
+      "targetMediaTimeSec": 336,
+      "displayedMediaTimeSec": 336,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745703722
+    },
+    {
+      "cueId": "341",
+      "targetMediaTimeSec": 341,
+      "displayedMediaTimeSec": 341,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745708722
+    },
+    {
+      "cueId": "346",
+      "targetMediaTimeSec": 346,
+      "displayedMediaTimeSec": 346,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745713718
+    },
+    {
+      "cueId": "351",
+      "targetMediaTimeSec": 351,
+      "displayedMediaTimeSec": 351,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745718718
+    },
+    {
+      "cueId": "356",
+      "targetMediaTimeSec": 356,
+      "displayedMediaTimeSec": 356,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745723719
+    },
+    {
+      "cueId": "361",
+      "targetMediaTimeSec": 361,
+      "displayedMediaTimeSec": 361,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745728723
+    },
+    {
+      "cueId": "366",
+      "targetMediaTimeSec": 366,
+      "displayedMediaTimeSec": 366,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745733723
+    },
+    {
+      "cueId": "371",
+      "targetMediaTimeSec": 371,
+      "displayedMediaTimeSec": 371,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745738723
+    },
+    {
+      "cueId": "376",
+      "targetMediaTimeSec": 376,
+      "displayedMediaTimeSec": 376,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745743720
+    },
+    {
+      "cueId": "381",
+      "targetMediaTimeSec": 381,
+      "displayedMediaTimeSec": 381,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745748724
+    },
+    {
+      "cueId": "386",
+      "targetMediaTimeSec": 386,
+      "displayedMediaTimeSec": 386,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745753724
+    },
+    {
+      "cueId": "391",
+      "targetMediaTimeSec": 391,
+      "displayedMediaTimeSec": 391,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745758724
+    },
+    {
+      "cueId": "396",
+      "targetMediaTimeSec": 396,
+      "displayedMediaTimeSec": 396,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745763724
+    },
+    {
+      "cueId": "401",
+      "targetMediaTimeSec": 401,
+      "displayedMediaTimeSec": 401,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745768725
+    },
+    {
+      "cueId": "406",
+      "targetMediaTimeSec": 406,
+      "displayedMediaTimeSec": 406,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745773758
+    },
+    {
+      "cueId": "411",
+      "targetMediaTimeSec": 411,
+      "displayedMediaTimeSec": 411,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745778754
+    },
+    {
+      "cueId": "416",
+      "targetMediaTimeSec": 416,
+      "displayedMediaTimeSec": 416,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745783755
+    },
+    {
+      "cueId": "421",
+      "targetMediaTimeSec": 421,
+      "displayedMediaTimeSec": 421,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745788755
+    },
+    {
+      "cueId": "426",
+      "targetMediaTimeSec": 426,
+      "displayedMediaTimeSec": 426,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745793859
+    },
+    {
+      "cueId": "431",
+      "targetMediaTimeSec": 431,
+      "displayedMediaTimeSec": 431,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745798859
+    },
+    {
+      "cueId": "436",
+      "targetMediaTimeSec": 436,
+      "displayedMediaTimeSec": 436,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745803868
+    },
+    {
+      "cueId": "441",
+      "targetMediaTimeSec": 441,
+      "displayedMediaTimeSec": 441,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745808873
+    },
+    {
+      "cueId": "446",
+      "targetMediaTimeSec": 446,
+      "displayedMediaTimeSec": 446,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745813877
+    },
+    {
+      "cueId": "451",
+      "targetMediaTimeSec": 451,
+      "displayedMediaTimeSec": 451,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745818877
+    },
+    {
+      "cueId": "456",
+      "targetMediaTimeSec": 456,
+      "displayedMediaTimeSec": 456,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745823877
+    },
+    {
+      "cueId": "461",
+      "targetMediaTimeSec": 461,
+      "displayedMediaTimeSec": 461,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745828873
+    },
+    {
+      "cueId": "466",
+      "targetMediaTimeSec": 466,
+      "displayedMediaTimeSec": 466,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745833873
+    },
+    {
+      "cueId": "471",
+      "targetMediaTimeSec": 471,
+      "displayedMediaTimeSec": 471,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745838873
+    },
+    {
+      "cueId": "476",
+      "targetMediaTimeSec": 476,
+      "displayedMediaTimeSec": 476,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745851316
+    },
+    {
+      "cueId": "481",
+      "targetMediaTimeSec": 481,
+      "displayedMediaTimeSec": 481,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745856320
+    },
+    {
+      "cueId": "486",
+      "targetMediaTimeSec": 486,
+      "displayedMediaTimeSec": 486,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745861320
+    },
+    {
+      "cueId": "491",
+      "targetMediaTimeSec": 491,
+      "displayedMediaTimeSec": 491,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745866337
+    },
+    {
+      "cueId": "496",
+      "targetMediaTimeSec": 496,
+      "displayedMediaTimeSec": 496,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745871346
+    },
+    {
+      "cueId": "501",
+      "targetMediaTimeSec": 501,
+      "displayedMediaTimeSec": 501,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745876417
+    },
+    {
+      "cueId": "506",
+      "targetMediaTimeSec": 506,
+      "displayedMediaTimeSec": 506,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745881421
+    },
+    {
+      "cueId": "511",
+      "targetMediaTimeSec": 511,
+      "displayedMediaTimeSec": 511,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745886413
+    },
+    {
+      "cueId": "516",
+      "targetMediaTimeSec": 516,
+      "displayedMediaTimeSec": 516,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745891413
+    },
+    {
+      "cueId": "521",
+      "targetMediaTimeSec": 521,
+      "displayedMediaTimeSec": 521,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745896447
+    },
+    {
+      "cueId": "526",
+      "targetMediaTimeSec": 526,
+      "displayedMediaTimeSec": 526,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745901434
+    },
+    {
+      "cueId": "531",
+      "targetMediaTimeSec": 531,
+      "displayedMediaTimeSec": 531,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745906439
+    },
+    {
+      "cueId": "536",
+      "targetMediaTimeSec": 536,
+      "displayedMediaTimeSec": 536,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745911435
+    },
+    {
+      "cueId": "541",
+      "targetMediaTimeSec": 541,
+      "displayedMediaTimeSec": 541,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745916443
+    },
+    {
+      "cueId": "546",
+      "targetMediaTimeSec": 546,
+      "displayedMediaTimeSec": 546,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745921440
+    },
+    {
+      "cueId": "551",
+      "targetMediaTimeSec": 551,
+      "displayedMediaTimeSec": 551,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745926444
+    },
+    {
+      "cueId": "556",
+      "targetMediaTimeSec": 556,
+      "displayedMediaTimeSec": 556,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745931444
+    },
+    {
+      "cueId": "561",
+      "targetMediaTimeSec": 561,
+      "displayedMediaTimeSec": 561,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745936444
+    },
+    {
+      "cueId": "566",
+      "targetMediaTimeSec": 566,
+      "displayedMediaTimeSec": 566,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745941445
+    },
+    {
+      "cueId": "571",
+      "targetMediaTimeSec": 571,
+      "displayedMediaTimeSec": 571,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745946441
+    },
+    {
+      "cueId": "576",
+      "targetMediaTimeSec": 576,
+      "displayedMediaTimeSec": 576,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745951441
+    },
+    {
+      "cueId": "581",
+      "targetMediaTimeSec": 581,
+      "displayedMediaTimeSec": 581,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745956441
+    },
+    {
+      "cueId": "586",
+      "targetMediaTimeSec": 586,
+      "displayedMediaTimeSec": 586,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745961445
+    },
+    {
+      "cueId": "591",
+      "targetMediaTimeSec": 591,
+      "displayedMediaTimeSec": 591,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745966446
+    },
+    {
+      "cueId": "596",
+      "targetMediaTimeSec": 596,
+      "displayedMediaTimeSec": 596,
+      "syncErrorMs": 0,
+      "atEpochMs": 1785745971446
+    }
+  ]
+}

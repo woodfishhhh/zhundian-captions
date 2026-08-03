@@ -1,0 +1,6917 @@
+{
+  "generatedAt": "2026-08-03T09:07:21.150Z",
+  "experiment": "true-sync-vod-minimum",
+  "productClaim": "The audio/ASR/translation pipeline runs ahead, while the user A/V player waits and captions are scheduled only by media time.",
+  "fixture": {
+    "generatedAt": "2026-08-03T07:34:14.291Z",
+    "durationSec": 32.8,
+    "leadSilenceSec": 0.8,
+    "gapSec": 2.3,
+    "phrases": [
+      {
+        "index": 1,
+        "text": "Welcome to the true sync subtitle experiment.",
+        "expectedStartSec": 0.8,
+        "expectedEndSec": 5,
+        "durationSec": 4.2,
+        "acousticStartSec": 1.11
+      },
+      {
+        "index": 2,
+        "text": "The audio pipeline stays ahead while the visible video waits.",
+        "expectedStartSec": 7.3,
+        "expectedEndSec": 12.14,
+        "durationSec": 4.84,
+        "acousticStartSec": 7.49
+      },
+      {
+        "index": 3,
+        "text": "Each stable English phrase is translated before its playback deadline.",
+        "expectedStartSec": 14.44,
+        "expectedEndSec": 20.8,
+        "durationSec": 6.36,
+        "acousticStartSec": 14.75
+      },
+      {
+        "index": 4,
+        "text": "Pause, seek, speed changes, and reconnects still follow the media clock.",
+        "expectedStartSec": 23.1,
+        "expectedEndSec": 29.3,
+        "durationSec": 6.2,
+        "acousticStartSec": 23.4
+      }
+    ],
+    "acousticOnsetDetection": {
+      "sampleRate": 16000,
+      "frameMs": 10,
+      "thresholdRms": 0.01,
+      "requiredConsecutiveFrames": 2
+    },
+    "path": "work/true-sync-vod/fixture-no-subtitles.mp4",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "duration": "32.800000"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "duration": "31.600000"
+        }
+      ],
+      "format": {
+        "duration": "32.800000"
+      }
+    },
+    "hasSubtitleTrack": false
+  },
+  "configuration": {
+    "targetDelaySec": 5.5,
+    "minDelaySec": 3,
+    "captionGuardSec": 0.35,
+    "asrModel": "stepaudio-2.5-asr-stream",
+    "asrLanguage": "en",
+    "translationModel": "stepaudio-2.5-chat",
+    "translationContext": "Technical narration about a video player and synchronized captions. In this context, seek means moving or scrubbing the playback position, not searching.",
+    "translationGranularity": "punctuated VAD phrase after 600 ms of case-insensitive local agreement; provider-final fallback; one immutable translation per cue",
+    "cueMode": "agreement",
+    "playbackControls": [
+      "pause/resume",
+      "seek backward",
+      "1.25x then 1.0x"
+    ],
+    "forcedAsrReconnect": true
+  },
+  "pageSetup": {
+    "durationSec": 32.8,
+    "hasVideo": true,
+    "hasAudio": true
+  },
+  "playbackStart": {
+    "atEpochMs": 1785748004540,
+    "mediaTimeSec": 0,
+    "audioFrontierSec": 5.8,
+    "initialMediaDelaySec": 5.8
+  },
+  "connectionEvents": [
+    {
+      "event": "audio-stream-started",
+      "audioStartedAtEpochMs": 1785747998152,
+      "mediaOffsetSec": 0
+    },
+    {
+      "event": "asr-reconnected",
+      "atEpochMs": 1785748013730,
+      "mediaOffsetSec": 14.2,
+      "recoveryMs": 155
+    }
+  ],
+  "mediaClockAnchors": {
+    "localPcmVadCandidates": [
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 1.11,
+        "thresholdRms": 0.005
+      },
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 7.489999999999998,
+        "thresholdRms": 0.005
+      },
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 14.749999999999998,
+        "thresholdRms": 0.005
+      },
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 23.390000000000015,
+        "thresholdRms": 0.005
+      }
+    ],
+    "providerVadStartsSec": [
+      0.2,
+      1.08,
+      7.48,
+      14.399999999999999,
+      23.4
+    ],
+    "confirmedLocalPcmVad": [
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 1.11,
+        "providerVadStartSec": 1.08
+      },
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 7.489999999999998,
+        "providerVadStartSec": 7.48
+      },
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 14.749999999999998,
+        "providerVadStartSec": 14.399999999999999
+      },
+      {
+        "type": "speech-started",
+        "mediaTimeSec": 23.390000000000015,
+        "providerVadStartSec": 23.4
+      }
+    ]
+  },
+  "asr": {
+    "sessionCount": 2,
+    "deltaCount": 48,
+    "finalCount": 5,
+    "firstPartialAfterSessionStartMs": 733,
+    "partialAfterAudioMs": {
+      "count": 47,
+      "min": -457,
+      "median": 553,
+      "p95": 1271,
+      "p05": 82,
+      "max": 1469
+    },
+    "finalAfterAudioMs": {
+      "count": 4,
+      "min": 1495,
+      "median": 1581,
+      "p95": 2391,
+      "p05": 1495,
+      "max": 2391
+    },
+    "rawPartialRevisionMetrics": {
+      "timelines": 5,
+      "changedUpdates": 41,
+      "erasedTokens": 133,
+      "normalizedErasure": 3.5
+    },
+    "events": [
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_0",
+        "text": "",
+        "stash": "",
+        "words": [],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785747998885,
+        "contentEndSentAtEpochMs": null,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": null
+      },
+      {
+        "kind": "completed",
+        "type": "conversation.item.input_audio_transcription.completed",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_0",
+        "text": "",
+        "stash": "",
+        "words": [],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785747998918,
+        "contentEndSentAtEpochMs": null,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": null
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "我。",
+        "words": [
+          {
+            "word": "我。",
+            "start": 0.64,
+            "end": 1.16,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785747999421,
+        "contentEndSentAtEpochMs": 1785747999312,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 109
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome.",
+        "words": [
+          {
+            "word": "Welcome.",
+            "start": 0.64,
+            "end": 1.68,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785747999956,
+        "contentEndSentAtEpochMs": 1785747999832,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 124
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome to the.",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.472,
+            "final": false
+          },
+          {
+            "word": "to ",
+            "start": 1.472,
+            "end": 1.784,
+            "final": false
+          },
+          {
+            "word": "the.",
+            "start": 1.784,
+            "end": 2.2,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748000517,
+        "contentEndSentAtEpochMs": 1785748000352,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 165
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome to the truth.",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.432,
+            "final": false
+          },
+          {
+            "word": "to ",
+            "start": 1.432,
+            "end": 1.73,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 1.73,
+            "end": 2.126,
+            "final": false
+          },
+          {
+            "word": "truth.",
+            "start": 2.126,
+            "end": 2.72,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748001176,
+        "contentEndSentAtEpochMs": 1785748000872,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 304
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome to the True Sync.",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.472,
+            "final": false
+          },
+          {
+            "word": "to ",
+            "start": 1.472,
+            "end": 1.784,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 1.784,
+            "end": 2.2,
+            "final": false
+          },
+          {
+            "word": "True ",
+            "start": 2.2,
+            "end": 2.72,
+            "final": false
+          },
+          {
+            "word": "Sync.",
+            "start": 2.72,
+            "end": 3.24,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748001737,
+        "contentEndSentAtEpochMs": 1785748001392,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 345
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome to the True Sync subtitle.",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.374,
+            "final": false
+          },
+          {
+            "word": "to ",
+            "start": 1.374,
+            "end": 1.649,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 1.649,
+            "end": 2.016,
+            "final": false
+          },
+          {
+            "word": "True ",
+            "start": 2.016,
+            "end": 2.475,
+            "final": false
+          },
+          {
+            "word": "Sync ",
+            "start": 2.475,
+            "end": 2.934,
+            "final": false
+          },
+          {
+            "word": "subtitle.",
+            "start": 2.934,
+            "end": 3.76,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748002292,
+        "contentEndSentAtEpochMs": 1785748001912,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 380
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome to the True Sync Subtitle Experience.",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.287,
+            "final": false
+          },
+          {
+            "word": "to ",
+            "start": 1.287,
+            "end": 1.53,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 1.53,
+            "end": 1.853,
+            "final": false
+          },
+          {
+            "word": "True ",
+            "start": 1.853,
+            "end": 2.258,
+            "final": false
+          },
+          {
+            "word": "Sync ",
+            "start": 2.258,
+            "end": 2.662,
+            "final": false
+          },
+          {
+            "word": "Subtitle ",
+            "start": 2.662,
+            "end": 3.39,
+            "final": false
+          },
+          {
+            "word": "Experience.",
+            "start": 3.39,
+            "end": 4.28,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748002985,
+        "contentEndSentAtEpochMs": 1785748002432,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 553
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome to the True Sync Subtitle Experiment.",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.38,
+            "final": false
+          },
+          {
+            "word": "to ",
+            "start": 1.38,
+            "end": 1.657,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 1.657,
+            "end": 2.027,
+            "final": false
+          },
+          {
+            "word": "True ",
+            "start": 2.027,
+            "end": 2.489,
+            "final": false
+          },
+          {
+            "word": "Sync ",
+            "start": 2.489,
+            "end": 2.951,
+            "final": false
+          },
+          {
+            "word": "Subtitle ",
+            "start": 2.951,
+            "end": 3.783,
+            "final": false
+          },
+          {
+            "word": "Experiment.",
+            "start": 3.783,
+            "end": 4.8,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748003586,
+        "contentEndSentAtEpochMs": 1785748002952,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 634
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "",
+        "stash": "Welcome to the True Sync Subtitle Experiment.",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.472,
+            "final": false
+          },
+          {
+            "word": "to ",
+            "start": 1.472,
+            "end": 1.784,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 1.784,
+            "end": 2.2,
+            "final": false
+          },
+          {
+            "word": "True ",
+            "start": 2.2,
+            "end": 2.72,
+            "final": false
+          },
+          {
+            "word": "Sync ",
+            "start": 2.72,
+            "end": 3.24,
+            "final": false
+          },
+          {
+            "word": "Subtitle ",
+            "start": 3.24,
+            "end": 4.176,
+            "final": false
+          },
+          {
+            "word": "Experiment.",
+            "start": 4.176,
+            "end": 5.32,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748004187,
+        "contentEndSentAtEpochMs": 1785748003472,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 715
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "Welcome to the True Sync Subtitle Experiment.",
+        "stash": "",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 0.64,
+            "end": 1.479,
+            "final": true
+          },
+          {
+            "word": "to ",
+            "start": 1.479,
+            "end": 1.794,
+            "final": true
+          },
+          {
+            "word": "the ",
+            "start": 1.794,
+            "end": 2.213,
+            "final": true
+          },
+          {
+            "word": "True ",
+            "start": 2.213,
+            "end": 2.738,
+            "final": true
+          },
+          {
+            "word": "Sync ",
+            "start": 2.738,
+            "end": 3.262,
+            "final": true
+          },
+          {
+            "word": "Subtitle ",
+            "start": 3.262,
+            "end": 4.206,
+            "final": true
+          },
+          {
+            "word": "Experiment.",
+            "start": 4.206,
+            "end": 5.36,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748004265,
+        "contentEndSentAtEpochMs": 1785748003512,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 753
+      },
+      {
+        "kind": "completed",
+        "type": "conversation.item.input_audio_transcription.completed",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "text": "Welcome to the True Sync Subtitle Experiment.",
+        "stash": "",
+        "words": [
+          {
+            "word": "Welcome ",
+            "start": 1.12,
+            "end": 1.76,
+            "final": true
+          },
+          {
+            "word": "to ",
+            "start": 1.84,
+            "end": 2,
+            "final": true
+          },
+          {
+            "word": "the ",
+            "start": 2,
+            "end": 2.08,
+            "final": true
+          },
+          {
+            "word": "True ",
+            "start": 2.08,
+            "end": 2.56,
+            "final": true
+          },
+          {
+            "word": "Sync ",
+            "start": 2.56,
+            "end": 3.04,
+            "final": true
+          },
+          {
+            "word": "Subtitle ",
+            "start": 3.04,
+            "end": 3.84,
+            "final": true
+          },
+          {
+            "word": "Experiment.",
+            "start": 3.84,
+            "end": 4.72,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748004453,
+        "contentEndSentAtEpochMs": 1785748002872,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 1581
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "",
+        "stash": "The audio.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 6.4,
+            "final": false
+          },
+          {
+            "word": "audio.",
+            "start": 6.4,
+            "end": 7.96,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748006953,
+        "contentEndSentAtEpochMs": 1785748006112,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 841
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "",
+        "stash": "The audio pipeline.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 6.017,
+            "final": false
+          },
+          {
+            "word": "audio ",
+            "start": 6.017,
+            "end": 7.002,
+            "final": false
+          },
+          {
+            "word": "pipeline.",
+            "start": 7.002,
+            "end": 8.48,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748007540,
+        "contentEndSentAtEpochMs": 1785748006632,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 908
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "",
+        "stash": "The audio pipeline stage.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 5.942,
+            "final": false
+          },
+          {
+            "word": "audio ",
+            "start": 5.942,
+            "end": 6.816,
+            "final": false
+          },
+          {
+            "word": "pipeline ",
+            "start": 6.816,
+            "end": 8.126,
+            "final": false
+          },
+          {
+            "word": "stage.",
+            "start": 8.126,
+            "end": 9,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748008098,
+        "contentEndSentAtEpochMs": 1785748007152,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 946
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "",
+        "stash": "The audio pipeline stays ahead.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 5.897,
+            "final": false
+          },
+          {
+            "word": "audio ",
+            "start": 5.897,
+            "end": 6.702,
+            "final": false
+          },
+          {
+            "word": "pipeline ",
+            "start": 6.702,
+            "end": 7.91,
+            "final": false
+          },
+          {
+            "word": "stays ",
+            "start": 7.91,
+            "end": 8.715,
+            "final": false
+          },
+          {
+            "word": "ahead.",
+            "start": 8.715,
+            "end": 9.52,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748008740,
+        "contentEndSentAtEpochMs": 1785748007672,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 1068
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "",
+        "stash": "The audio pipeline stays ahead.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 5.964,
+            "final": false
+          },
+          {
+            "word": "audio ",
+            "start": 5.964,
+            "end": 6.87,
+            "final": false
+          },
+          {
+            "word": "pipeline ",
+            "start": 6.87,
+            "end": 8.228,
+            "final": false
+          },
+          {
+            "word": "stays ",
+            "start": 8.228,
+            "end": 9.134,
+            "final": false
+          },
+          {
+            "word": "ahead.",
+            "start": 9.134,
+            "end": 10.04,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748009270,
+        "contentEndSentAtEpochMs": 1785748008192,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 1078
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "",
+        "stash": "The audio pipeline stays ahead, while the visual.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 5.784,
+            "final": false
+          },
+          {
+            "word": "audio ",
+            "start": 5.784,
+            "end": 6.421,
+            "final": false
+          },
+          {
+            "word": "pipeline ",
+            "start": 6.421,
+            "end": 7.376,
+            "final": false
+          },
+          {
+            "word": "stays ",
+            "start": 7.376,
+            "end": 8.013,
+            "final": false
+          },
+          {
+            "word": "ahead, ",
+            "start": 8.013,
+            "end": 8.756,
+            "final": false
+          },
+          {
+            "word": "while ",
+            "start": 8.756,
+            "end": 9.393,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 9.393,
+            "end": 9.817,
+            "final": false
+          },
+          {
+            "word": "visual.",
+            "start": 9.817,
+            "end": 10.56,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748009831,
+        "contentEndSentAtEpochMs": 1785748008712,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 1119
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "The audio",
+        "stash": " pipeline stays ahead, while the visible video.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 7.902,
+            "final": true
+          },
+          {
+            "word": "audio",
+            "start": 7.902,
+            "end": 11.08,
+            "final": true
+          },
+          {
+            "word": " pipeline ",
+            "start": 11.08,
+            "end": 11.28,
+            "final": false
+          },
+          {
+            "word": "stays ",
+            "start": 11.28,
+            "end": 11.4,
+            "final": false
+          },
+          {
+            "word": "ahead, ",
+            "start": 11.4,
+            "end": 11.54,
+            "final": false
+          },
+          {
+            "word": "while ",
+            "start": 11.54,
+            "end": 11.66,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 11.66,
+            "end": 11.74,
+            "final": false
+          },
+          {
+            "word": "visible ",
+            "start": 11.74,
+            "end": 11.9,
+            "final": false
+          },
+          {
+            "word": "video.",
+            "start": 11.9,
+            "end": 12.02,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748010367,
+        "contentEndSentAtEpochMs": 1785748010172,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 195
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "The audio pipeline",
+        "stash": " stays ahead, while the visible video waits.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 7.902,
+            "final": true
+          },
+          {
+            "word": "audio",
+            "start": 7.902,
+            "end": 11.08,
+            "final": true
+          },
+          {
+            "word": " pipeline",
+            "start": 11.08,
+            "end": 11.6,
+            "final": true
+          },
+          {
+            "word": " stays ",
+            "start": 11.6,
+            "end": 11.74,
+            "final": false
+          },
+          {
+            "word": "ahead, ",
+            "start": 11.74,
+            "end": 11.88,
+            "final": false
+          },
+          {
+            "word": "while ",
+            "start": 11.88,
+            "end": 12,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 12,
+            "end": 12.08,
+            "final": false
+          },
+          {
+            "word": "visible ",
+            "start": 12.08,
+            "end": 12.24,
+            "final": false
+          },
+          {
+            "word": "video ",
+            "start": 12.24,
+            "end": 12.36,
+            "final": false
+          },
+          {
+            "word": "waits.",
+            "start": 12.36,
+            "end": 12.48,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748010922,
+        "contentEndSentAtEpochMs": 1785748010632,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 290
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "The audio pipeline",
+        "stash": " stays ahead, while the visible video waits.",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 7.902,
+            "final": true
+          },
+          {
+            "word": "audio",
+            "start": 7.902,
+            "end": 11.08,
+            "final": true
+          },
+          {
+            "word": " pipeline",
+            "start": 11.08,
+            "end": 11.6,
+            "final": true
+          },
+          {
+            "word": " stays ",
+            "start": 11.6,
+            "end": 11.74,
+            "final": false
+          },
+          {
+            "word": "ahead, ",
+            "start": 11.74,
+            "end": 11.88,
+            "final": false
+          },
+          {
+            "word": "while ",
+            "start": 11.88,
+            "end": 12,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 12,
+            "end": 12.08,
+            "final": false
+          },
+          {
+            "word": "visible ",
+            "start": 12.08,
+            "end": 12.24,
+            "final": false
+          },
+          {
+            "word": "video ",
+            "start": 12.24,
+            "end": 12.36,
+            "final": false
+          },
+          {
+            "word": "waits.",
+            "start": 12.36,
+            "end": 12.48,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748011531,
+        "contentEndSentAtEpochMs": 1785748010632,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 899
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "The audio pipeline stays ahead, while the visible video waits.",
+        "stash": "",
+        "words": [
+          {
+            "word": "The ",
+            "start": 5.36,
+            "end": 7.902,
+            "final": true
+          },
+          {
+            "word": "audio",
+            "start": 7.902,
+            "end": 11.08,
+            "final": true
+          },
+          {
+            "word": " pipeline",
+            "start": 11.08,
+            "end": 11.6,
+            "final": true
+          },
+          {
+            "word": " stays ",
+            "start": 11.6,
+            "end": 11.753,
+            "final": true
+          },
+          {
+            "word": "ahead, ",
+            "start": 11.753,
+            "end": 11.905,
+            "final": true
+          },
+          {
+            "word": "while ",
+            "start": 11.905,
+            "end": 12.036,
+            "final": true
+          },
+          {
+            "word": "the ",
+            "start": 12.036,
+            "end": 12.124,
+            "final": true
+          },
+          {
+            "word": "visible ",
+            "start": 12.124,
+            "end": 12.298,
+            "final": true
+          },
+          {
+            "word": "video ",
+            "start": 12.298,
+            "end": 12.429,
+            "final": true
+          },
+          {
+            "word": "waits.",
+            "start": 12.429,
+            "end": 12.56,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748011972,
+        "contentEndSentAtEpochMs": 1785748010712,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 1260
+      },
+      {
+        "kind": "completed",
+        "type": "conversation.item.input_audio_transcription.completed",
+        "sessionIndex": 1,
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "text": "The audio pipeline stays ahead, while the visible video waits.",
+        "stash": "",
+        "words": [
+          {
+            "word": "The ",
+            "start": 7.44,
+            "end": 7.68,
+            "final": true
+          },
+          {
+            "word": "audio ",
+            "start": 7.68,
+            "end": 8.08,
+            "final": true
+          },
+          {
+            "word": "pipeline ",
+            "start": 8.08,
+            "end": 8.72,
+            "final": true
+          },
+          {
+            "word": "stays ",
+            "start": 8.72,
+            "end": 9.12,
+            "final": true
+          },
+          {
+            "word": "ahead, ",
+            "start": 9.12,
+            "end": 9.68,
+            "final": true
+          },
+          {
+            "word": "while ",
+            "start": 9.92,
+            "end": 10.16,
+            "final": true
+          },
+          {
+            "word": "the ",
+            "start": 10.16,
+            "end": 10.32,
+            "final": true
+          },
+          {
+            "word": "visible ",
+            "start": 10.32,
+            "end": 10.8,
+            "final": true
+          },
+          {
+            "word": "video ",
+            "start": 10.8,
+            "end": 11.2,
+            "final": true
+          },
+          {
+            "word": "waits.",
+            "start": 11.28,
+            "end": 11.92,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748012206,
+        "contentEndSentAtEpochMs": 1785748010072,
+        "sessionInputStartedAtEpochMs": 1785747998152,
+        "sessionMediaOffsetSec": 0,
+        "recognitionAfterAudioMs": 2134
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "来。",
+        "words": [
+          {
+            "word": "来。",
+            "start": 14.2,
+            "end": 14.719999999999999,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748014477,
+        "contentEndSentAtEpochMs": 1785748014250,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 227
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "H.",
+        "words": [
+          {
+            "word": "H.",
+            "start": 14.2,
+            "end": 15.239999999999998,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748015013,
+        "contentEndSentAtEpochMs": 1785748014770,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 243
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.85,
+            "final": false
+          },
+          {
+            "word": "stable.",
+            "start": 14.85,
+            "end": 15.76,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748015564,
+        "contentEndSentAtEpochMs": 1785748015290,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 274
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable English.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.719999999999999,
+            "final": false
+          },
+          {
+            "word": "stable ",
+            "start": 14.719999999999999,
+            "end": 15.447999999999999,
+            "final": false
+          },
+          {
+            "word": "English.",
+            "start": 15.447999999999999,
+            "end": 16.28,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748016126,
+        "contentEndSentAtEpochMs": 1785748015810,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 316
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable English phrase.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.681,
+            "final": false
+          },
+          {
+            "word": "stable ",
+            "start": 14.681,
+            "end": 15.356,
+            "final": false
+          },
+          {
+            "word": "English ",
+            "start": 15.356,
+            "end": 16.125999999999998,
+            "final": false
+          },
+          {
+            "word": "phrase.",
+            "start": 16.125999999999998,
+            "end": 16.8,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748016662,
+        "contentEndSentAtEpochMs": 1785748016330,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 332
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable english phrase is.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.719999999999999,
+            "final": false
+          },
+          {
+            "word": "stable ",
+            "start": 14.719999999999999,
+            "end": 15.447999999999999,
+            "final": false
+          },
+          {
+            "word": "english ",
+            "start": 15.447999999999999,
+            "end": 16.28,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 16.28,
+            "end": 17.008,
+            "final": false
+          },
+          {
+            "word": "is.",
+            "start": 17.008,
+            "end": 17.32,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748017323,
+        "contentEndSentAtEpochMs": 1785748016850,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 473
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable English phrase is translated.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.644,
+            "final": false
+          },
+          {
+            "word": "stable ",
+            "start": 14.644,
+            "end": 15.264999999999999,
+            "final": false
+          },
+          {
+            "word": "English ",
+            "start": 15.264999999999999,
+            "end": 15.975999999999999,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 15.975999999999999,
+            "end": 16.596999999999998,
+            "final": false
+          },
+          {
+            "word": "is ",
+            "start": 16.596999999999998,
+            "end": 16.863,
+            "final": false
+          },
+          {
+            "word": "translated.",
+            "start": 16.863,
+            "end": 17.84,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748017872,
+        "contentEndSentAtEpochMs": 1785748017370,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 502
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable english phrase is translated.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.706999999999999,
+            "final": false
+          },
+          {
+            "word": "stable ",
+            "start": 14.706999999999999,
+            "end": 15.418,
+            "final": false
+          },
+          {
+            "word": "english ",
+            "start": 15.418,
+            "end": 16.229,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 16.229,
+            "end": 16.939999999999998,
+            "final": false
+          },
+          {
+            "word": "is ",
+            "start": 16.939999999999998,
+            "end": 17.244,
+            "final": false
+          },
+          {
+            "word": "translated.",
+            "start": 17.244,
+            "end": 18.36,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748018410,
+        "contentEndSentAtEpochMs": 1785748017890,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 520
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable english phrase is translated before.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.687,
+            "final": false
+          },
+          {
+            "word": "stable ",
+            "start": 14.687,
+            "end": 15.37,
+            "final": false
+          },
+          {
+            "word": "english ",
+            "start": 15.37,
+            "end": 16.15,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 16.15,
+            "end": 16.832,
+            "final": false
+          },
+          {
+            "word": "is ",
+            "start": 16.832,
+            "end": 17.125,
+            "final": false
+          },
+          {
+            "word": "translated ",
+            "start": 17.125,
+            "end": 18.197,
+            "final": false
+          },
+          {
+            "word": "before.",
+            "start": 18.197,
+            "end": 18.88,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748018937,
+        "contentEndSentAtEpochMs": 1785748018410,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 527
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "",
+        "stash": "Each stable English phrase is translated before it's played.",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.2,
+            "end": 14.633,
+            "final": false
+          },
+          {
+            "word": "stable ",
+            "start": 14.633,
+            "end": 15.239999999999998,
+            "final": false
+          },
+          {
+            "word": "English ",
+            "start": 15.239999999999998,
+            "end": 15.933,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 15.933,
+            "end": 16.54,
+            "final": false
+          },
+          {
+            "word": "is ",
+            "start": 16.54,
+            "end": 16.8,
+            "final": false
+          },
+          {
+            "word": "translated ",
+            "start": 16.8,
+            "end": 17.753,
+            "final": false
+          },
+          {
+            "word": "before ",
+            "start": 17.753,
+            "end": 18.36,
+            "final": false
+          },
+          {
+            "word": "it'",
+            "start": 18.36,
+            "end": 18.619999999999997,
+            "final": false
+          },
+          {
+            "word": "s ",
+            "start": 18.619999999999997,
+            "end": 18.793,
+            "final": false
+          },
+          {
+            "word": "played.",
+            "start": 18.793,
+            "end": 19.4,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748019501,
+        "contentEndSentAtEpochMs": 1785748018930,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 571
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "Each",
+        "stash": " stable english phrase is translated before its playback.",
+        "words": [
+          {
+            "word": "Each",
+            "start": 14.2,
+            "end": 19.919999999999998,
+            "final": true
+          },
+          {
+            "word": " stable ",
+            "start": 19.919999999999998,
+            "end": 20.08,
+            "final": false
+          },
+          {
+            "word": "english ",
+            "start": 20.08,
+            "end": 20.24,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 20.24,
+            "end": 20.38,
+            "final": false
+          },
+          {
+            "word": "is ",
+            "start": 20.38,
+            "end": 20.439999999999998,
+            "final": false
+          },
+          {
+            "word": "translated ",
+            "start": 20.439999999999998,
+            "end": 20.66,
+            "final": false
+          },
+          {
+            "word": "before ",
+            "start": 20.66,
+            "end": 20.799999999999997,
+            "final": false
+          },
+          {
+            "word": "its ",
+            "start": 20.799999999999997,
+            "end": 20.88,
+            "final": false
+          },
+          {
+            "word": "playback.",
+            "start": 20.88,
+            "end": 21.06,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748020145,
+        "contentEndSentAtEpochMs": 1785748020590,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": -445
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "Each stable",
+        "stash": " english phrase is translated before its playback deadline.",
+        "words": [
+          {
+            "word": "Each",
+            "start": 14.2,
+            "end": 19.919999999999998,
+            "final": true
+          },
+          {
+            "word": " stable",
+            "start": 19.919999999999998,
+            "end": 20.439999999999998,
+            "final": true
+          },
+          {
+            "word": " english ",
+            "start": 20.439999999999998,
+            "end": 20.619999999999997,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 20.619999999999997,
+            "end": 20.759999999999998,
+            "final": false
+          },
+          {
+            "word": "is ",
+            "start": 20.759999999999998,
+            "end": 20.82,
+            "final": false
+          },
+          {
+            "word": "translated ",
+            "start": 20.82,
+            "end": 21.04,
+            "final": false
+          },
+          {
+            "word": "before ",
+            "start": 21.04,
+            "end": 21.18,
+            "final": false
+          },
+          {
+            "word": "its ",
+            "start": 21.18,
+            "end": 21.259999999999998,
+            "final": false
+          },
+          {
+            "word": "playback ",
+            "start": 21.259999999999998,
+            "end": 21.439999999999998,
+            "final": false
+          },
+          {
+            "word": "deadline.",
+            "start": 21.439999999999998,
+            "end": 21.619999999999997,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748020693,
+        "contentEndSentAtEpochMs": 1785748021150,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": -457
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "Each stable",
+        "stash": " English phrase is translated before its playback deadline.",
+        "words": [
+          {
+            "word": "Each",
+            "start": 14.2,
+            "end": 19.919999999999998,
+            "final": true
+          },
+          {
+            "word": " stable",
+            "start": 19.919999999999998,
+            "end": 20.439999999999998,
+            "final": true
+          },
+          {
+            "word": " English ",
+            "start": 20.439999999999998,
+            "end": 20.619999999999997,
+            "final": false
+          },
+          {
+            "word": "phrase ",
+            "start": 20.619999999999997,
+            "end": 20.759999999999998,
+            "final": false
+          },
+          {
+            "word": "is ",
+            "start": 20.759999999999998,
+            "end": 20.82,
+            "final": false
+          },
+          {
+            "word": "translated ",
+            "start": 20.82,
+            "end": 21.04,
+            "final": false
+          },
+          {
+            "word": "before ",
+            "start": 21.04,
+            "end": 21.18,
+            "final": false
+          },
+          {
+            "word": "its ",
+            "start": 21.18,
+            "end": 21.259999999999998,
+            "final": false
+          },
+          {
+            "word": "playback ",
+            "start": 21.259999999999998,
+            "end": 21.439999999999998,
+            "final": false
+          },
+          {
+            "word": "deadline.",
+            "start": 21.439999999999998,
+            "end": 21.619999999999997,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748021232,
+        "contentEndSentAtEpochMs": 1785748021150,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 82
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "Each stable English phrase is translated before its playback deadline.",
+        "stash": "",
+        "words": [
+          {
+            "word": "Each",
+            "start": 14.2,
+            "end": 19.919999999999998,
+            "final": true
+          },
+          {
+            "word": " stable",
+            "start": 19.919999999999998,
+            "end": 20.439999999999998,
+            "final": true
+          },
+          {
+            "word": " English ",
+            "start": 20.439999999999998,
+            "end": 20.619999999999997,
+            "final": true
+          },
+          {
+            "word": "phrase ",
+            "start": 20.619999999999997,
+            "end": 20.759999999999998,
+            "final": true
+          },
+          {
+            "word": "is ",
+            "start": 20.759999999999998,
+            "end": 20.82,
+            "final": true
+          },
+          {
+            "word": "translated ",
+            "start": 20.82,
+            "end": 21.04,
+            "final": true
+          },
+          {
+            "word": "before ",
+            "start": 21.04,
+            "end": 21.18,
+            "final": true
+          },
+          {
+            "word": "its ",
+            "start": 21.18,
+            "end": 21.259999999999998,
+            "final": true
+          },
+          {
+            "word": "playback ",
+            "start": 21.259999999999998,
+            "end": 21.439999999999998,
+            "final": true
+          },
+          {
+            "word": "deadline.",
+            "start": 21.439999999999998,
+            "end": 21.619999999999997,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748021413,
+        "contentEndSentAtEpochMs": 1785748021150,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 263
+      },
+      {
+        "kind": "completed",
+        "type": "conversation.item.input_audio_transcription.completed",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_0",
+        "text": "Each stable English phrase is translated before its playback deadline.",
+        "stash": "",
+        "words": [
+          {
+            "word": "Each ",
+            "start": 14.76,
+            "end": 15.08,
+            "final": true
+          },
+          {
+            "word": "stable ",
+            "start": 15.16,
+            "end": 15.799999999999999,
+            "final": true
+          },
+          {
+            "word": "English ",
+            "start": 15.799999999999999,
+            "end": 16.28,
+            "final": true
+          },
+          {
+            "word": "phrase ",
+            "start": 16.28,
+            "end": 16.919999999999998,
+            "final": true
+          },
+          {
+            "word": "is ",
+            "start": 17.08,
+            "end": 17.24,
+            "final": true
+          },
+          {
+            "word": "translated ",
+            "start": 17.24,
+            "end": 18.2,
+            "final": true
+          },
+          {
+            "word": "before ",
+            "start": 18.36,
+            "end": 18.84,
+            "final": true
+          },
+          {
+            "word": "its ",
+            "start": 18.84,
+            "end": 19.08,
+            "final": true
+          },
+          {
+            "word": "playback ",
+            "start": 19.08,
+            "end": 19.88,
+            "final": true
+          },
+          {
+            "word": "deadline.",
+            "start": 19.96,
+            "end": 20.6,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748021625,
+        "contentEndSentAtEpochMs": 1785748020130,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1495
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause.",
+        "words": [
+          {
+            "word": "Pause.",
+            "start": 21.2,
+            "end": 23.799999999999997,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748024195,
+        "contentEndSentAtEpochMs": 1785748023330,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 865
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause.",
+        "words": [
+          {
+            "word": "Pause.",
+            "start": 21.2,
+            "end": 24.32,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748024844,
+        "contentEndSentAtEpochMs": 1785748023850,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 994
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause. Seek.",
+        "words": [
+          {
+            "word": "Pause. ",
+            "start": 21.2,
+            "end": 23.323,
+            "final": false
+          },
+          {
+            "word": "Seek.",
+            "start": 23.323,
+            "end": 24.84,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748025398,
+        "contentEndSentAtEpochMs": 1785748024370,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1028
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause. Seek. Speak.",
+        "words": [
+          {
+            "word": "Pause. ",
+            "start": 21.2,
+            "end": 22.732999999999997,
+            "final": false
+          },
+          {
+            "word": "Seek. ",
+            "start": 22.732999999999997,
+            "end": 24.046,
+            "final": false
+          },
+          {
+            "word": "Speak.",
+            "start": 24.046,
+            "end": 25.36,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748025961,
+        "contentEndSentAtEpochMs": 1785748024890,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1071
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause. Seek. Speed changes.",
+        "words": [
+          {
+            "word": "Pause. ",
+            "start": 21.2,
+            "end": 22.412999999999997,
+            "final": false
+          },
+          {
+            "word": "Seek. ",
+            "start": 22.412999999999997,
+            "end": 23.453,
+            "final": false
+          },
+          {
+            "word": "Speed ",
+            "start": 23.453,
+            "end": 24.493,
+            "final": false
+          },
+          {
+            "word": "changes.",
+            "start": 24.493,
+            "end": 25.88,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748026509,
+        "contentEndSentAtEpochMs": 1785748025410,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1099
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause seek speed changes and.",
+        "words": [
+          {
+            "word": "Pause ",
+            "start": 21.2,
+            "end": 22.276,
+            "final": false
+          },
+          {
+            "word": "seek ",
+            "start": 22.276,
+            "end": 23.171999999999997,
+            "final": false
+          },
+          {
+            "word": "speed ",
+            "start": 23.171999999999997,
+            "end": 24.247999999999998,
+            "final": false
+          },
+          {
+            "word": "changes ",
+            "start": 24.247999999999998,
+            "end": 25.683,
+            "final": false
+          },
+          {
+            "word": "and.",
+            "start": 25.683,
+            "end": 26.4,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748027035,
+        "contentEndSentAtEpochMs": 1785748025930,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1105
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause, seek, speed changes, and reconnect.",
+        "words": [
+          {
+            "word": "Pause, ",
+            "start": 21.2,
+            "end": 22.153,
+            "final": false
+          },
+          {
+            "word": "seek, ",
+            "start": 22.153,
+            "end": 22.97,
+            "final": false
+          },
+          {
+            "word": "speed ",
+            "start": 22.97,
+            "end": 23.787999999999997,
+            "final": false
+          },
+          {
+            "word": "changes, ",
+            "start": 23.787999999999997,
+            "end": 25.012999999999998,
+            "final": false
+          },
+          {
+            "word": "and ",
+            "start": 25.012999999999998,
+            "end": 25.558,
+            "final": false
+          },
+          {
+            "word": "reconnect.",
+            "start": 25.558,
+            "end": 26.92,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748027721,
+        "contentEndSentAtEpochMs": 1785748026450,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1271
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "",
+        "stash": "Pause seek speed changes and reconnect still.",
+        "words": [
+          {
+            "word": "Pause ",
+            "start": 21.2,
+            "end": 22.032,
+            "final": false
+          },
+          {
+            "word": "seek ",
+            "start": 22.032,
+            "end": 22.725,
+            "final": false
+          },
+          {
+            "word": "speed ",
+            "start": 22.725,
+            "end": 23.557,
+            "final": false
+          },
+          {
+            "word": "changes ",
+            "start": 23.557,
+            "end": 24.667,
+            "final": false
+          },
+          {
+            "word": "and ",
+            "start": 24.667,
+            "end": 25.221,
+            "final": false
+          },
+          {
+            "word": "reconnect ",
+            "start": 25.221,
+            "end": 26.607999999999997,
+            "final": false
+          },
+          {
+            "word": "still.",
+            "start": 26.607999999999997,
+            "end": 27.439999999999998,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748028229,
+        "contentEndSentAtEpochMs": 1785748026970,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1259
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "Pause,",
+        "stash": " seek, speed changes, and reconnects still follow.",
+        "words": [
+          {
+            "word": "Pause,",
+            "start": 21.2,
+            "end": 27.96,
+            "final": true
+          },
+          {
+            "word": " seek, ",
+            "start": 27.96,
+            "end": 28.1,
+            "final": false
+          },
+          {
+            "word": "speed ",
+            "start": 28.1,
+            "end": 28.22,
+            "final": false
+          },
+          {
+            "word": "changes, ",
+            "start": 28.22,
+            "end": 28.4,
+            "final": false
+          },
+          {
+            "word": "and ",
+            "start": 28.4,
+            "end": 28.479999999999997,
+            "final": false
+          },
+          {
+            "word": "reconnects ",
+            "start": 28.479999999999997,
+            "end": 28.7,
+            "final": false
+          },
+          {
+            "word": "still ",
+            "start": 28.7,
+            "end": 28.82,
+            "final": false
+          },
+          {
+            "word": "follow.",
+            "start": 28.82,
+            "end": 28.96,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748028827,
+        "contentEndSentAtEpochMs": 1785748028490,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 337
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "Pause, seek, speed changes",
+        "stash": ", and reconnects still follow the media.",
+        "words": [
+          {
+            "word": "Pause,",
+            "start": 21.2,
+            "end": 27.96,
+            "final": true
+          },
+          {
+            "word": " seek, ",
+            "start": 27.96,
+            "end": 28.142,
+            "final": true
+          },
+          {
+            "word": "speed ",
+            "start": 28.142,
+            "end": 28.298000000000002,
+            "final": true
+          },
+          {
+            "word": "changes, ",
+            "start": 28.298000000000002,
+            "end": 28.52,
+            "final": true
+          },
+          {
+            "word": "and ",
+            "start": 28.52,
+            "end": 28.6,
+            "final": false
+          },
+          {
+            "word": "reconnects ",
+            "start": 28.6,
+            "end": 28.82,
+            "final": false
+          },
+          {
+            "word": "still ",
+            "start": 28.82,
+            "end": 28.939999999999998,
+            "final": false
+          },
+          {
+            "word": "follow ",
+            "start": 28.939999999999998,
+            "end": 29.08,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 29.08,
+            "end": 29.16,
+            "final": false
+          },
+          {
+            "word": "media.",
+            "start": 29.16,
+            "end": 29.28,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748029331,
+        "contentEndSentAtEpochMs": 1785748028810,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 521
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "Pause, seek, speed changes",
+        "stash": " and reconnects still follow the media clock.",
+        "words": [
+          {
+            "word": "Pause,",
+            "start": 21.2,
+            "end": 27.96,
+            "final": true
+          },
+          {
+            "word": " seek, ",
+            "start": 27.96,
+            "end": 28.142,
+            "final": true
+          },
+          {
+            "word": "speed ",
+            "start": 28.142,
+            "end": 28.298000000000002,
+            "final": true
+          },
+          {
+            "word": "changes",
+            "start": 28.298000000000002,
+            "end": 28.479999999999997,
+            "final": true
+          },
+          {
+            "word": " and ",
+            "start": 28.479999999999997,
+            "end": 28.58,
+            "final": false
+          },
+          {
+            "word": "reconnects ",
+            "start": 28.58,
+            "end": 28.799999999999997,
+            "final": false
+          },
+          {
+            "word": "still ",
+            "start": 28.799999999999997,
+            "end": 28.92,
+            "final": false
+          },
+          {
+            "word": "follow ",
+            "start": 28.92,
+            "end": 29.06,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 29.06,
+            "end": 29.14,
+            "final": false
+          },
+          {
+            "word": "media ",
+            "start": 29.14,
+            "end": 29.259999999999998,
+            "final": false
+          },
+          {
+            "word": "clock.",
+            "start": 29.259999999999998,
+            "end": 29.38,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748029882,
+        "contentEndSentAtEpochMs": 1785748028910,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 972
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "Pause, seek, speed changes",
+        "stash": " and reconnects still follow the media clock.",
+        "words": [
+          {
+            "word": "Pause,",
+            "start": 21.2,
+            "end": 27.96,
+            "final": true
+          },
+          {
+            "word": " seek, ",
+            "start": 27.96,
+            "end": 28.142,
+            "final": true
+          },
+          {
+            "word": "speed ",
+            "start": 28.142,
+            "end": 28.298000000000002,
+            "final": true
+          },
+          {
+            "word": "changes",
+            "start": 28.298000000000002,
+            "end": 28.479999999999997,
+            "final": true
+          },
+          {
+            "word": " and ",
+            "start": 28.479999999999997,
+            "end": 28.596,
+            "final": false
+          },
+          {
+            "word": "reconnects ",
+            "start": 28.596,
+            "end": 28.85,
+            "final": false
+          },
+          {
+            "word": "still ",
+            "start": 28.85,
+            "end": 28.988,
+            "final": false
+          },
+          {
+            "word": "follow ",
+            "start": 28.988,
+            "end": 29.15,
+            "final": false
+          },
+          {
+            "word": "the ",
+            "start": 29.15,
+            "end": 29.243,
+            "final": false
+          },
+          {
+            "word": "media ",
+            "start": 29.243,
+            "end": 29.381,
+            "final": false
+          },
+          {
+            "word": "clock.",
+            "start": 29.381,
+            "end": 29.52,
+            "final": false
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748030510,
+        "contentEndSentAtEpochMs": 1785748029050,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1460
+      },
+      {
+        "kind": "delta",
+        "type": "conversation.item.input_audio_transcription.delta",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "Pause, seek, speed changes and reconnects still follow the media clock.",
+        "stash": "",
+        "words": [
+          {
+            "word": "Pause,",
+            "start": 21.2,
+            "end": 27.96,
+            "final": true
+          },
+          {
+            "word": " seek, ",
+            "start": 27.96,
+            "end": 28.142,
+            "final": true
+          },
+          {
+            "word": "speed ",
+            "start": 28.142,
+            "end": 28.298000000000002,
+            "final": true
+          },
+          {
+            "word": "changes",
+            "start": 28.298000000000002,
+            "end": 28.479999999999997,
+            "final": true
+          },
+          {
+            "word": " and ",
+            "start": 28.479999999999997,
+            "end": 28.618,
+            "final": true
+          },
+          {
+            "word": "reconnects ",
+            "start": 28.618,
+            "end": 28.921,
+            "final": true
+          },
+          {
+            "word": "still ",
+            "start": 28.921,
+            "end": 29.086,
+            "final": true
+          },
+          {
+            "word": "follow ",
+            "start": 29.086,
+            "end": 29.279,
+            "final": true
+          },
+          {
+            "word": "the ",
+            "start": 29.279,
+            "end": 29.389,
+            "final": true
+          },
+          {
+            "word": "media ",
+            "start": 29.389,
+            "end": 29.555,
+            "final": true
+          },
+          {
+            "word": "clock.",
+            "start": 29.555,
+            "end": 29.72,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748030719,
+        "contentEndSentAtEpochMs": 1785748029250,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 1469
+      },
+      {
+        "kind": "completed",
+        "type": "conversation.item.input_audio_transcription.completed",
+        "sessionIndex": 2,
+        "itemId": "2:item_87d41caa8713_14",
+        "text": "Pause, seek, speed changes and reconnects still follow the media clock.",
+        "stash": "",
+        "words": [
+          {
+            "word": "Pause, ",
+            "start": 23.36,
+            "end": 24,
+            "final": true
+          },
+          {
+            "word": "seek, ",
+            "start": 24.16,
+            "end": 24.799999999999997,
+            "final": true
+          },
+          {
+            "word": "speed ",
+            "start": 24.96,
+            "end": 25.439999999999998,
+            "final": true
+          },
+          {
+            "word": "changes ",
+            "start": 25.439999999999998,
+            "end": 26,
+            "final": true
+          },
+          {
+            "word": "and ",
+            "start": 26.24,
+            "end": 26.4,
+            "final": true
+          },
+          {
+            "word": "reconnects ",
+            "start": 26.4,
+            "end": 27.119999999999997,
+            "final": true
+          },
+          {
+            "word": "still ",
+            "start": 27.2,
+            "end": 27.52,
+            "final": true
+          },
+          {
+            "word": "follow ",
+            "start": 27.52,
+            "end": 28,
+            "final": true
+          },
+          {
+            "word": "the ",
+            "start": 28,
+            "end": 28.08,
+            "final": true
+          },
+          {
+            "word": "media ",
+            "start": 28.08,
+            "end": 28.56,
+            "final": true
+          },
+          {
+            "word": "clock.",
+            "start": 28.56,
+            "end": 29.04,
+            "final": true
+          }
+        ],
+        "providerSpeechStartSec": null,
+        "receivedAtEpochMs": 1785748030961,
+        "contentEndSentAtEpochMs": 1785748028570,
+        "sessionInputStartedAtEpochMs": 1785748013730,
+        "sessionMediaOffsetSec": 14.2,
+        "recognitionAfterAudioMs": 2391
+      }
+    ]
+  },
+  "translation": {
+    "jobCount": 4,
+    "successfulJobs": 4,
+    "errors": [],
+    "firstTokenMs": {
+      "count": 4,
+      "min": 332.7,
+      "median": 342.5,
+      "p95": 361.9,
+      "p05": 332.7,
+      "max": 361.9
+    },
+    "totalMs": {
+      "count": 4,
+      "min": 348.5,
+      "median": 351.6,
+      "p95": 379.9,
+      "p05": 348.5,
+      "max": 379.9
+    },
+    "jobs": [
+      {
+        "id": "1:item_f1adea4d3f7e_2:phrase",
+        "itemId": "1:item_f1adea4d3f7e_2",
+        "sessionIndex": 1,
+        "sourceText": "Welcome to the True Sync Subtitle Experiment.",
+        "translation": "欢迎来到真正的同步字幕实验。",
+        "speechAnchorSec": 1.11,
+        "sourceStartSec": 1.11,
+        "sourceEndSec": 5.32,
+        "asrKind": "delta",
+        "stabilizationWaitMs": 601,
+        "asrStableAtEpochMs": 1785748004187,
+        "readyAtEpochMs": 1785748004537,
+        "firstTokenMs": 347.3,
+        "translationMs": 348.5,
+        "audioToStableReadyMs": 1065
+      },
+      {
+        "id": "1:item_f1adea4d3f7e_12:phrase",
+        "itemId": "1:item_f1adea4d3f7e_12",
+        "sessionIndex": 1,
+        "sourceText": "The audio pipeline stays ahead, while the visible video waits.",
+        "translation": "音频管道保持领先，而可见视频则在等待。",
+        "speechAnchorSec": 7.489999999999998,
+        "sourceStartSec": 7.489999999999998,
+        "sourceEndSec": 12.48,
+        "asrKind": "delta",
+        "stabilizationWaitMs": 609,
+        "asrStableAtEpochMs": 1785748011531,
+        "readyAtEpochMs": 1785748011886,
+        "firstTokenMs": 342.5,
+        "translationMs": 355.3,
+        "audioToStableReadyMs": 1254
+      },
+      {
+        "id": "2:item_87d41caa8713_0:phrase",
+        "itemId": "2:item_87d41caa8713_0",
+        "sessionIndex": 2,
+        "sourceText": "Each stable English phrase is translated before its playback deadline.",
+        "translation": "每个稳定的英语短语都会在播放截止时间之前完成翻译。",
+        "speechAnchorSec": 14.749999999999998,
+        "sourceStartSec": 14.749999999999998,
+        "sourceEndSec": 21.619999999999997,
+        "asrKind": "delta",
+        "stabilizationWaitMs": 720,
+        "asrStableAtEpochMs": 1785748021413,
+        "readyAtEpochMs": 1785748021793,
+        "firstTokenMs": 361.9,
+        "translationMs": 379.9,
+        "audioToStableReadyMs": 643
+      },
+      {
+        "id": "2:item_87d41caa8713_14:phrase",
+        "itemId": "2:item_87d41caa8713_14",
+        "sessionIndex": 2,
+        "sourceText": "Pause, seek, speed changes and reconnects still follow the media clock.",
+        "translation": "暂停、拖动进度条、调整倍速以及重新连接仍然遵循媒体时钟。",
+        "speechAnchorSec": 23.390000000000015,
+        "sourceStartSec": 23.390000000000015,
+        "sourceEndSec": 29.52,
+        "asrKind": "delta",
+        "stabilizationWaitMs": 628,
+        "asrStableAtEpochMs": 1785748030510,
+        "readyAtEpochMs": 1785748030862,
+        "firstTokenMs": 332.7,
+        "translationMs": 351.6,
+        "audioToStableReadyMs": 1812
+      }
+    ]
+  },
+  "synchronization": {
+    "audioToStableReadyMs": {
+      "count": 4,
+      "min": 643,
+      "median": 1065,
+      "p95": 1812,
+      "p05": 643,
+      "max": 1812
+    },
+    "readyBeforeDisplayMs": {
+      "count": 4,
+      "min": 358,
+      "median": 581,
+      "p95": 1145,
+      "p05": 358,
+      "max": 1145
+    },
+    "readyBeforePlannedDisplayMs": {
+      "count": 4,
+      "min": 274.895,
+      "median": 714.09,
+      "p95": 1110,
+      "p05": 274.895,
+      "max": 1110
+    },
+    "displaySyncErrorMs": {
+      "count": 4,
+      "min": 10,
+      "median": 10,
+      "p95": 16.667,
+      "p05": 10,
+      "max": 16.667
+    },
+    "signedDisplaySyncErrorMs": {
+      "count": 4,
+      "min": -10,
+      "median": 10,
+      "p95": 16.667,
+      "p05": -10,
+      "max": 16.667
+    },
+    "finalAlignedDisplaySyncErrorMs": {
+      "count": 4,
+      "min": 6.667,
+      "median": 20,
+      "p95": 60,
+      "p05": 6.667,
+      "max": 60
+    },
+    "signedFinalAlignedDisplaySyncErrorMs": {
+      "count": 4,
+      "min": -20,
+      "median": 6.667,
+      "p95": 60,
+      "p05": -20,
+      "max": 60
+    },
+    "groundTruthDisplaySyncErrorMs": {
+      "count": 4,
+      "min": 0,
+      "median": 10,
+      "p95": 16.667,
+      "p05": 0,
+      "max": 16.667
+    },
+    "signedGroundTruthDisplaySyncErrorMs": {
+      "count": 4,
+      "min": -10,
+      "median": 0,
+      "p95": 16.667,
+      "p05": -10,
+      "max": 16.667
+    },
+    "groundTruthSamples": [
+      {
+        "cueId": "1:item_f1adea4d3f7e_2:phrase",
+        "acousticStartSec": 1.11,
+        "displayedMediaTimeSec": 1.1,
+        "syncErrorMs": -10.000000000000009
+      },
+      {
+        "cueId": "1:item_f1adea4d3f7e_12:phrase",
+        "acousticStartSec": 7.49,
+        "displayedMediaTimeSec": 7.5,
+        "syncErrorMs": 9.999999999999787
+      },
+      {
+        "cueId": "2:item_87d41caa8713_0:phrase",
+        "acousticStartSec": 14.75,
+        "displayedMediaTimeSec": 14.766667,
+        "syncErrorMs": 16.666999999999987
+      },
+      {
+        "cueId": "2:item_87d41caa8713_14:phrase",
+        "acousticStartSec": 23.4,
+        "displayedMediaTimeSec": 23.4,
+        "syncErrorMs": 0
+      }
+    ],
+    "displayedCueRewrites": 0,
+    "missedStableDeadlines": 0,
+    "initialMediaDelayMs": 5800,
+    "startupWallDelayMs": 6388,
+    "playbackLagSec": {
+      "count": 348,
+      "min": 0,
+      "median": 6.787,
+      "p95": 8.387,
+      "p05": 0.574,
+      "max": 8.682
+    },
+    "continuousPlaybackClockDriftMs": {
+      "sampleCount": 342,
+      "signedSumMs": -90.549,
+      "absoluteP95MsPer100msSample": 15.401
+    }
+  },
+  "recovery": {
+    "controls": [
+      {
+        "event": "pause",
+        "atEpochMs": 1785748008592,
+        "mediaTimeSec": 4.003286
+      },
+      {
+        "event": "resume",
+        "atEpochMs": 1785748009500,
+        "mediaTimeSec": 4.003286,
+        "pausedForMs": 908
+      },
+      {
+        "event": "seek-back",
+        "atEpochMs": 1785748013492,
+        "beforeMediaTimeSec": 8.013745,
+        "targetMediaTimeSec": 5.5
+      },
+      {
+        "event": "rate-1.25",
+        "atEpochMs": 1785748020153,
+        "mediaTimeSec": 12.021538
+      },
+      {
+        "event": "rate-1.0",
+        "atEpochMs": 1785748022597,
+        "mediaTimeSec": 15.026119
+      }
+    ],
+    "mediaEvents": [
+      {
+        "event": "loadedmetadata",
+        "atEpochMs": 1785747997818,
+        "mediaTimeSec": 0,
+        "playbackRate": 1
+      },
+      {
+        "event": "playing",
+        "atEpochMs": 1785748004542,
+        "mediaTimeSec": 0,
+        "playbackRate": 1
+      },
+      {
+        "event": "pause",
+        "atEpochMs": 1785748008592,
+        "mediaTimeSec": 4.003286,
+        "playbackRate": 1
+      },
+      {
+        "event": "playing",
+        "atEpochMs": 1785748009501,
+        "mediaTimeSec": 4.074667,
+        "playbackRate": 1
+      },
+      {
+        "event": "seeking",
+        "atEpochMs": 1785748013492,
+        "mediaTimeSec": 5.5,
+        "playbackRate": 1
+      },
+      {
+        "event": "waiting",
+        "atEpochMs": 1785748013492,
+        "mediaTimeSec": 5.5,
+        "playbackRate": 1
+      },
+      {
+        "event": "seeked",
+        "atEpochMs": 1785748013587,
+        "mediaTimeSec": 5.5,
+        "playbackRate": 1
+      },
+      {
+        "event": "playing",
+        "atEpochMs": 1785748013587,
+        "mediaTimeSec": 5.5,
+        "playbackRate": 1
+      },
+      {
+        "event": "ratechange",
+        "atEpochMs": 1785748020168,
+        "mediaTimeSec": 12.040744,
+        "playbackRate": 1.25
+      },
+      {
+        "event": "ratechange",
+        "atEpochMs": 1785748022597,
+        "mediaTimeSec": 15.026271,
+        "playbackRate": 1
+      },
+      {
+        "event": "pause",
+        "atEpochMs": 1785748030658,
+        "mediaTimeSec": 23.115105,
+        "playbackRate": 1
+      },
+      {
+        "event": "playing",
+        "atEpochMs": 1785748030948,
+        "mediaTimeSec": 23.181042,
+        "playbackRate": 1
+      },
+      {
+        "event": "pause",
+        "atEpochMs": 1785748040633,
+        "mediaTimeSec": 32.8,
+        "playbackRate": 1
+      },
+      {
+        "event": "ended",
+        "atEpochMs": 1785748040633,
+        "mediaTimeSec": 32.8,
+        "playbackRate": 1
+      }
+    ],
+    "safetyBufferEvents": [
+      {
+        "event": "safety-pause",
+        "reason": "caption-deadline",
+        "atEpochMs": 1785748030657,
+        "mediaTimeSec": 23.114979,
+        "lagSec": 6.685020999999999,
+        "pendingSpeechStartSec": 23.390000000000015
+      },
+      {
+        "event": "safety-resume",
+        "atEpochMs": 1785748030948,
+        "mediaTimeSec": 23.115114,
+        "lagSec": 6.984895000000002
+      }
+    ],
+    "asrReconnects": [
+      {
+        "event": "asr-reconnected",
+        "atEpochMs": 1785748013730,
+        "mediaOffsetSec": 14.2,
+        "recoveryMs": 155
+      }
+    ],
+    "cuesDisplayedAfterSeek": 5,
+    "endedNormally": true
+  },
+  "browser": {
+    "screenshot": "artifacts/true-sync-vod-probe.png",
+    "pageErrors": [],
+    "state": {
+      "durationSec": 32.8,
+      "currentTimeSec": 32.8,
+      "readyState": 4,
+      "ended": true,
+      "paused": true,
+      "playbackRate": 1,
+      "captionGuardSec": 0.35,
+      "videoSize": {
+        "width": 1280,
+        "height": 720
+      },
+      "targetDelaySec": 5.5,
+      "minDelaySec": 3,
+      "audioFrontierSec": 31.616,
+      "audioEnded": true,
+      "cueCount": 4,
+      "speechAnchors": [
+        {
+          "type": "speech-started",
+          "mediaTimeSec": 1.11,
+          "providerVadStartSec": 1.08,
+          "readyCueId": "1:item_f1adea4d3f7e_2:phrase",
+          "readyAtEpochMs": 1785748004537
+        },
+        {
+          "type": "speech-started",
+          "mediaTimeSec": 7.489999999999998,
+          "providerVadStartSec": 7.48,
+          "readyCueId": "1:item_f1adea4d3f7e_12:phrase",
+          "readyAtEpochMs": 1785748011886
+        },
+        {
+          "type": "speech-started",
+          "mediaTimeSec": 14.749999999999998,
+          "providerVadStartSec": 14.399999999999999,
+          "readyCueId": "2:item_87d41caa8713_0:phrase",
+          "readyAtEpochMs": 1785748021793
+        },
+        {
+          "type": "speech-started",
+          "mediaTimeSec": 23.390000000000015,
+          "providerVadStartSec": 23.4,
+          "readyCueId": "2:item_87d41caa8713_14:phrase",
+          "readyAtEpochMs": 1785748030862
+        }
+      ],
+      "cueArrivals": [
+        {
+          "cueId": "1:item_f1adea4d3f7e_2:phrase",
+          "atEpochMs": 1785748004540,
+          "arrivedMediaTimeSec": 0,
+          "schedulingLeadMs": 1110,
+          "readyBeforeArrivalMs": 3
+        },
+        {
+          "cueId": "1:item_f1adea4d3f7e_12:phrase",
+          "atEpochMs": 1785748011889,
+          "arrivedMediaTimeSec": 6.409208,
+          "schedulingLeadMs": 1080.7919999999988,
+          "readyBeforeArrivalMs": 3
+        },
+        {
+          "cueId": "2:item_87d41caa8713_0:phrase",
+          "atEpochMs": 1785748021796,
+          "arrivedMediaTimeSec": 14.03591,
+          "schedulingLeadMs": 714.0899999999988,
+          "readyBeforeArrivalMs": 3
+        },
+        {
+          "cueId": "2:item_87d41caa8713_14:phrase",
+          "atEpochMs": 1785748030864,
+          "arrivedMediaTimeSec": 23.115105,
+          "schedulingLeadMs": 274.895000000015,
+          "readyBeforeArrivalMs": 2
+        }
+      ],
+      "displays": [
+        {
+          "cueId": "1:item_f1adea4d3f7e_2:phrase",
+          "firstDisplay": true,
+          "atEpochMs": 1785748005682,
+          "displayedMediaTimeSec": 1.1,
+          "targetMediaTimeSec": 1.11,
+          "syncErrorMs": -10.000000000000009,
+          "stableReadyLeadMs": 1145
+        },
+        {
+          "cueId": "1:item_f1adea4d3f7e_2:phrase",
+          "firstDisplay": false,
+          "atEpochMs": 1785748011915,
+          "displayedMediaTimeSec": 6.433333,
+          "targetMediaTimeSec": 1.11,
+          "syncErrorMs": 5323.333,
+          "stableReadyLeadMs": 7378
+        },
+        {
+          "cueId": "1:item_f1adea4d3f7e_12:phrase",
+          "firstDisplay": true,
+          "atEpochMs": 1785748012982,
+          "displayedMediaTimeSec": 7.5,
+          "targetMediaTimeSec": 7.489999999999998,
+          "syncErrorMs": 10.000000000001563,
+          "stableReadyLeadMs": 1096
+        },
+        {
+          "cueId": "1:item_f1adea4d3f7e_2:phrase",
+          "firstDisplay": false,
+          "atEpochMs": 1785748013584,
+          "displayedMediaTimeSec": 5.5,
+          "targetMediaTimeSec": 1.11,
+          "syncErrorMs": 4390,
+          "stableReadyLeadMs": 9047
+        },
+        {
+          "cueId": "1:item_f1adea4d3f7e_12:phrase",
+          "firstDisplay": false,
+          "atEpochMs": 1785748015620,
+          "displayedMediaTimeSec": 7.5,
+          "targetMediaTimeSec": 7.489999999999998,
+          "syncErrorMs": 10.000000000001563,
+          "stableReadyLeadMs": 3734
+        },
+        {
+          "cueId": "1:item_f1adea4d3f7e_12:phrase",
+          "firstDisplay": false,
+          "atEpochMs": 1785748021816,
+          "displayedMediaTimeSec": 14.066667,
+          "targetMediaTimeSec": 7.489999999999998,
+          "syncErrorMs": 6576.667000000002,
+          "stableReadyLeadMs": 9930
+        },
+        {
+          "cueId": "2:item_87d41caa8713_0:phrase",
+          "firstDisplay": true,
+          "atEpochMs": 1785748022374,
+          "displayedMediaTimeSec": 14.766667,
+          "targetMediaTimeSec": 14.749999999999998,
+          "syncErrorMs": 16.667000000001764,
+          "stableReadyLeadMs": 581
+        },
+        {
+          "cueId": "2:item_87d41caa8713_0:phrase",
+          "firstDisplay": false,
+          "atEpochMs": 1785748030957,
+          "displayedMediaTimeSec": 23.133333,
+          "targetMediaTimeSec": 14.749999999999998,
+          "syncErrorMs": 8383.333000000002,
+          "stableReadyLeadMs": 9164
+        },
+        {
+          "cueId": "2:item_87d41caa8713_14:phrase",
+          "firstDisplay": true,
+          "atEpochMs": 1785748031220,
+          "displayedMediaTimeSec": 23.4,
+          "targetMediaTimeSec": 23.390000000000015,
+          "syncErrorMs": 9.9999999999838,
+          "stableReadyLeadMs": 358
+        }
+      ],
+      "controlEvents": [
+        {
+          "event": "pause",
+          "atEpochMs": 1785748008592,
+          "mediaTimeSec": 4.003286
+        },
+        {
+          "event": "resume",
+          "atEpochMs": 1785748009500,
+          "mediaTimeSec": 4.003286,
+          "pausedForMs": 908
+        },
+        {
+          "event": "seek-back",
+          "atEpochMs": 1785748013492,
+          "beforeMediaTimeSec": 8.013745,
+          "targetMediaTimeSec": 5.5
+        },
+        {
+          "event": "rate-1.25",
+          "atEpochMs": 1785748020153,
+          "mediaTimeSec": 12.021538
+        },
+        {
+          "event": "rate-1.0",
+          "atEpochMs": 1785748022597,
+          "mediaTimeSec": 15.026119
+        }
+      ],
+      "commandEvents": [
+        {
+          "command": "play",
+          "reason": "experiment-start",
+          "atEpochMs": 1785748004540,
+          "mediaTimeSec": 0
+        },
+        {
+          "command": "pause",
+          "reason": "control-pause",
+          "atEpochMs": 1785748008592,
+          "mediaTimeSec": 4.003167
+        },
+        {
+          "command": "play",
+          "reason": "control-resume",
+          "atEpochMs": 1785748009500,
+          "mediaTimeSec": 4.003286
+        },
+        {
+          "command": "pause",
+          "reason": "caption-deadline",
+          "atEpochMs": 1785748030657,
+          "mediaTimeSec": 23.114979
+        },
+        {
+          "command": "play",
+          "reason": "safety-resume",
+          "atEpochMs": 1785748030947,
+          "mediaTimeSec": 23.115105
+        }
+      ],
+      "guardEvents": [
+        {
+          "event": "safety-pause",
+          "reason": "caption-deadline",
+          "atEpochMs": 1785748030657,
+          "mediaTimeSec": 23.114979,
+          "lagSec": 6.685020999999999,
+          "pendingSpeechStartSec": 23.390000000000015
+        },
+        {
+          "event": "safety-resume",
+          "atEpochMs": 1785748030948,
+          "mediaTimeSec": 23.115114,
+          "lagSec": 6.984895000000002
+        }
+      ],
+      "mediaEvents": [
+        {
+          "event": "loadedmetadata",
+          "atEpochMs": 1785747997818,
+          "mediaTimeSec": 0,
+          "playbackRate": 1
+        },
+        {
+          "event": "playing",
+          "atEpochMs": 1785748004542,
+          "mediaTimeSec": 0,
+          "playbackRate": 1
+        },
+        {
+          "event": "pause",
+          "atEpochMs": 1785748008592,
+          "mediaTimeSec": 4.003286,
+          "playbackRate": 1
+        },
+        {
+          "event": "playing",
+          "atEpochMs": 1785748009501,
+          "mediaTimeSec": 4.074667,
+          "playbackRate": 1
+        },
+        {
+          "event": "seeking",
+          "atEpochMs": 1785748013492,
+          "mediaTimeSec": 5.5,
+          "playbackRate": 1
+        },
+        {
+          "event": "waiting",
+          "atEpochMs": 1785748013492,
+          "mediaTimeSec": 5.5,
+          "playbackRate": 1
+        },
+        {
+          "event": "seeked",
+          "atEpochMs": 1785748013587,
+          "mediaTimeSec": 5.5,
+          "playbackRate": 1
+        },
+        {
+          "event": "playing",
+          "atEpochMs": 1785748013587,
+          "mediaTimeSec": 5.5,
+          "playbackRate": 1
+        },
+        {
+          "event": "ratechange",
+          "atEpochMs": 1785748020168,
+          "mediaTimeSec": 12.040744,
+          "playbackRate": 1.25
+        },
+        {
+          "event": "ratechange",
+          "atEpochMs": 1785748022597,
+          "mediaTimeSec": 15.026271,
+          "playbackRate": 1
+        },
+        {
+          "event": "pause",
+          "atEpochMs": 1785748030658,
+          "mediaTimeSec": 23.115105,
+          "playbackRate": 1
+        },
+        {
+          "event": "playing",
+          "atEpochMs": 1785748030948,
+          "mediaTimeSec": 23.181042,
+          "playbackRate": 1
+        },
+        {
+          "event": "pause",
+          "atEpochMs": 1785748040633,
+          "mediaTimeSec": 32.8,
+          "playbackRate": 1
+        },
+        {
+          "event": "ended",
+          "atEpochMs": 1785748040633,
+          "mediaTimeSec": 32.8,
+          "playbackRate": 1
+        }
+      ],
+      "samples": [
+        {
+          "atEpochMs": 1785748004649,
+          "mediaTimeSec": 0.051716,
+          "audioFrontierSec": 5.9,
+          "lagSec": 5.8482840000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748004748,
+          "mediaTimeSec": 0.158083,
+          "audioFrontierSec": 6,
+          "lagSec": 5.841917,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748004843,
+          "mediaTimeSec": 0.259432,
+          "audioFrontierSec": 6.1,
+          "lagSec": 5.840567999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748004948,
+          "mediaTimeSec": 0.349974,
+          "audioFrontierSec": 6.2,
+          "lagSec": 5.850026,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005042,
+          "mediaTimeSec": 0.450684,
+          "audioFrontierSec": 6.3,
+          "lagSec": 5.849316,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005146,
+          "mediaTimeSec": 0.561139,
+          "audioFrontierSec": 6.4,
+          "lagSec": 5.8388610000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005242,
+          "mediaTimeSec": 0.642623,
+          "audioFrontierSec": 6.5,
+          "lagSec": 5.857377,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005348,
+          "mediaTimeSec": 0.754831,
+          "audioFrontierSec": 6.5,
+          "lagSec": 5.745169,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005448,
+          "mediaTimeSec": 0.862136,
+          "audioFrontierSec": 6.6,
+          "lagSec": 5.737864,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005547,
+          "mediaTimeSec": 0.946374,
+          "audioFrontierSec": 6.7,
+          "lagSec": 5.753626000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005648,
+          "mediaTimeSec": 1.054139,
+          "audioFrontierSec": 6.8,
+          "lagSec": 5.745861,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005748,
+          "mediaTimeSec": 1.160696,
+          "audioFrontierSec": 6.9,
+          "lagSec": 5.739304000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005842,
+          "mediaTimeSec": 1.259969,
+          "audioFrontierSec": 7,
+          "lagSec": 5.740031,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748005948,
+          "mediaTimeSec": 1.352392,
+          "audioFrontierSec": 7.1,
+          "lagSec": 5.747608,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006048,
+          "mediaTimeSec": 1.459377,
+          "audioFrontierSec": 7.2,
+          "lagSec": 5.740623,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006148,
+          "mediaTimeSec": 1.566035,
+          "audioFrontierSec": 7.3,
+          "lagSec": 5.7339649999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006242,
+          "mediaTimeSec": 1.645071,
+          "audioFrontierSec": 7.4,
+          "lagSec": 5.754929000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006348,
+          "mediaTimeSec": 1.757975,
+          "audioFrontierSec": 7.5,
+          "lagSec": 5.742025,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006443,
+          "mediaTimeSec": 1.859637,
+          "audioFrontierSec": 7.5,
+          "lagSec": 5.640363,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006548,
+          "mediaTimeSec": 1.950143,
+          "audioFrontierSec": 7.6,
+          "lagSec": 5.649857,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006643,
+          "mediaTimeSec": 2.051313,
+          "audioFrontierSec": 7.7,
+          "lagSec": 5.648687000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006748,
+          "mediaTimeSec": 2.163419,
+          "audioFrontierSec": 7.8,
+          "lagSec": 5.636581,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006848,
+          "mediaTimeSec": 2.248795,
+          "audioFrontierSec": 7.9,
+          "lagSec": 5.651205000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748006948,
+          "mediaTimeSec": 2.355308,
+          "audioFrontierSec": 8,
+          "lagSec": 5.644692,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007043,
+          "mediaTimeSec": 2.456691,
+          "audioFrontierSec": 8.1,
+          "lagSec": 5.6433089999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007148,
+          "mediaTimeSec": 2.547418,
+          "audioFrontierSec": 8.2,
+          "lagSec": 5.652581999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007244,
+          "mediaTimeSec": 2.649575,
+          "audioFrontierSec": 8.3,
+          "lagSec": 5.650425,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007342,
+          "mediaTimeSec": 2.754357,
+          "audioFrontierSec": 8.4,
+          "lagSec": 5.645643,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007446,
+          "mediaTimeSec": 2.864313,
+          "audioFrontierSec": 8.5,
+          "lagSec": 5.635687,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007548,
+          "mediaTimeSec": 2.952786,
+          "audioFrontierSec": 8.6,
+          "lagSec": 5.647214,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007647,
+          "mediaTimeSec": 3.058248,
+          "audioFrontierSec": 8.6,
+          "lagSec": 5.541752,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007743,
+          "mediaTimeSec": 3.160784,
+          "audioFrontierSec": 8.7,
+          "lagSec": 5.539216,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007846,
+          "mediaTimeSec": 3.248986,
+          "audioFrontierSec": 8.8,
+          "lagSec": 5.551014,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748007948,
+          "mediaTimeSec": 3.358105,
+          "audioFrontierSec": 8.9,
+          "lagSec": 5.541895,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008043,
+          "mediaTimeSec": 3.459449,
+          "audioFrontierSec": 9,
+          "lagSec": 5.540551,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008143,
+          "mediaTimeSec": 3.544589,
+          "audioFrontierSec": 9.1,
+          "lagSec": 5.555410999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008248,
+          "mediaTimeSec": 3.656914,
+          "audioFrontierSec": 9.2,
+          "lagSec": 5.543085999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008342,
+          "mediaTimeSec": 3.757289,
+          "audioFrontierSec": 9.3,
+          "lagSec": 5.542711000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008448,
+          "mediaTimeSec": 3.848946,
+          "audioFrontierSec": 9.4,
+          "lagSec": 5.551054000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008543,
+          "mediaTimeSec": 3.949805,
+          "audioFrontierSec": 9.5,
+          "lagSec": 5.550195,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008655,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 9.6,
+          "lagSec": 5.5967139999999995,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008748,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 9.7,
+          "lagSec": 5.696713999999999,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008842,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 9.8,
+          "lagSec": 5.796714000000001,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748008946,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 9.8,
+          "lagSec": 5.796714000000001,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009055,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 9.9,
+          "lagSec": 5.896714,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009147,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 10,
+          "lagSec": 5.996714,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009255,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 10.1,
+          "lagSec": 6.0967139999999995,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009346,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 10.2,
+          "lagSec": 6.196713999999999,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009455,
+          "mediaTimeSec": 4.003286,
+          "audioFrontierSec": 10.3,
+          "lagSec": 6.296714000000001,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009547,
+          "mediaTimeSec": 4.091394,
+          "audioFrontierSec": 10.4,
+          "lagSec": 6.308606,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009648,
+          "mediaTimeSec": 4.16901,
+          "audioFrontierSec": 10.5,
+          "lagSec": 6.33099,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009748,
+          "mediaTimeSec": 4.275664,
+          "audioFrontierSec": 10.6,
+          "lagSec": 6.324336,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009843,
+          "mediaTimeSec": 4.375347,
+          "audioFrontierSec": 10.7,
+          "lagSec": 6.324653,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748009948,
+          "mediaTimeSec": 4.467266,
+          "audioFrontierSec": 10.8,
+          "lagSec": 6.332734,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010048,
+          "mediaTimeSec": 4.574249,
+          "audioFrontierSec": 10.9,
+          "lagSec": 6.325751,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010148,
+          "mediaTimeSec": 4.680846,
+          "audioFrontierSec": 11,
+          "lagSec": 6.319154,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010243,
+          "mediaTimeSec": 4.760809,
+          "audioFrontierSec": 11.1,
+          "lagSec": 6.339191,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010348,
+          "mediaTimeSec": 4.872844,
+          "audioFrontierSec": 11.1,
+          "lagSec": 6.227156,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010442,
+          "mediaTimeSec": 4.973209,
+          "audioFrontierSec": 11.2,
+          "lagSec": 6.2267909999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010546,
+          "mediaTimeSec": 5.062557,
+          "audioFrontierSec": 11.3,
+          "lagSec": 6.237443000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010648,
+          "mediaTimeSec": 5.171524,
+          "audioFrontierSec": 11.4,
+          "lagSec": 6.228476000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010746,
+          "mediaTimeSec": 5.275687,
+          "audioFrontierSec": 11.5,
+          "lagSec": 6.224313,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010848,
+          "mediaTimeSec": 5.363601,
+          "audioFrontierSec": 11.6,
+          "lagSec": 6.236399,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748010944,
+          "mediaTimeSec": 5.46586,
+          "audioFrontierSec": 11.7,
+          "lagSec": 6.234139999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011048,
+          "mediaTimeSec": 5.576911,
+          "audioFrontierSec": 11.8,
+          "lagSec": 6.223089000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011145,
+          "mediaTimeSec": 5.658846,
+          "audioFrontierSec": 11.9,
+          "lagSec": 6.241154000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011248,
+          "mediaTimeSec": 5.768933,
+          "audioFrontierSec": 12,
+          "lagSec": 6.231067,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011344,
+          "mediaTimeSec": 5.871208,
+          "audioFrontierSec": 12.1,
+          "lagSec": 6.228791999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011448,
+          "mediaTimeSec": 5.980809,
+          "audioFrontierSec": 12.2,
+          "lagSec": 6.2191909999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011548,
+          "mediaTimeSec": 6.067602,
+          "audioFrontierSec": 12.3,
+          "lagSec": 6.232398000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011648,
+          "mediaTimeSec": 6.174235,
+          "audioFrontierSec": 12.4,
+          "lagSec": 6.225765,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011743,
+          "mediaTimeSec": 6.275498,
+          "audioFrontierSec": 12.5,
+          "lagSec": 6.224502,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011848,
+          "mediaTimeSec": 6.366255,
+          "audioFrontierSec": 12.5,
+          "lagSec": 6.133745,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748011943,
+          "mediaTimeSec": 6.467327,
+          "audioFrontierSec": 12.6,
+          "lagSec": 6.132673,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012048,
+          "mediaTimeSec": 6.579647,
+          "audioFrontierSec": 12.7,
+          "lagSec": 6.120353,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012143,
+          "mediaTimeSec": 6.65969,
+          "audioFrontierSec": 12.8,
+          "lagSec": 6.14031,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012248,
+          "mediaTimeSec": 6.77166,
+          "audioFrontierSec": 12.9,
+          "lagSec": 6.128340000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012342,
+          "mediaTimeSec": 6.872082,
+          "audioFrontierSec": 13,
+          "lagSec": 6.127918,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012448,
+          "mediaTimeSec": 6.963615,
+          "audioFrontierSec": 13.1,
+          "lagSec": 6.136385,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012543,
+          "mediaTimeSec": 7.064772,
+          "audioFrontierSec": 13.2,
+          "lagSec": 6.135228,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012648,
+          "mediaTimeSec": 7.176915,
+          "audioFrontierSec": 13.3,
+          "lagSec": 6.1230850000000006,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012748,
+          "mediaTimeSec": 7.262251,
+          "audioFrontierSec": 13.4,
+          "lagSec": 6.137749,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012847,
+          "mediaTimeSec": 7.367493,
+          "audioFrontierSec": 13.5,
+          "lagSec": 6.132507,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748012943,
+          "mediaTimeSec": 7.470297,
+          "audioFrontierSec": 13.6,
+          "lagSec": 6.129702999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013048,
+          "mediaTimeSec": 7.580708,
+          "audioFrontierSec": 13.7,
+          "lagSec": 6.119292,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013143,
+          "mediaTimeSec": 7.661768,
+          "audioFrontierSec": 13.8,
+          "lagSec": 6.138232,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013244,
+          "mediaTimeSec": 7.769926,
+          "audioFrontierSec": 13.9,
+          "lagSec": 6.1300740000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013349,
+          "mediaTimeSec": 7.881103,
+          "audioFrontierSec": 13.9,
+          "lagSec": 6.018897,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013447,
+          "mediaTimeSec": 7.965063,
+          "audioFrontierSec": 14,
+          "lagSec": 6.034937,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013556,
+          "mediaTimeSec": 5.5,
+          "audioFrontierSec": 14.1,
+          "lagSec": 8.6,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 1
+        },
+        {
+          "atEpochMs": 1785748013648,
+          "mediaTimeSec": 5.518013,
+          "audioFrontierSec": 14.2,
+          "lagSec": 8.681987,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013753,
+          "mediaTimeSec": 5.621225,
+          "audioFrontierSec": 14.2,
+          "lagSec": 8.578775,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013843,
+          "mediaTimeSec": 5.716858,
+          "audioFrontierSec": 14.3,
+          "lagSec": 8.583142,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748013943,
+          "mediaTimeSec": 5.801923,
+          "audioFrontierSec": 14.4,
+          "lagSec": 8.598077,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014049,
+          "mediaTimeSec": 5.914877,
+          "audioFrontierSec": 14.4,
+          "lagSec": 8.485123000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014153,
+          "mediaTimeSec": 6.026532,
+          "audioFrontierSec": 14.5,
+          "lagSec": 8.473468,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014247,
+          "mediaTimeSec": 6.125137,
+          "audioFrontierSec": 14.6,
+          "lagSec": 8.474863,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014353,
+          "mediaTimeSec": 6.218504,
+          "audioFrontierSec": 14.7,
+          "lagSec": 8.481496,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014446,
+          "mediaTimeSec": 6.317408,
+          "audioFrontierSec": 14.8,
+          "lagSec": 8.482592,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014552,
+          "mediaTimeSec": 6.429766,
+          "audioFrontierSec": 14.9,
+          "lagSec": 8.470234000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014643,
+          "mediaTimeSec": 6.506392,
+          "audioFrontierSec": 15,
+          "lagSec": 8.493608,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014750,
+          "mediaTimeSec": 6.619918,
+          "audioFrontierSec": 15.1,
+          "lagSec": 8.480082,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014843,
+          "mediaTimeSec": 6.719446,
+          "audioFrontierSec": 15.2,
+          "lagSec": 8.480554,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748014950,
+          "mediaTimeSec": 6.81232,
+          "audioFrontierSec": 15.3,
+          "lagSec": 8.487680000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015044,
+          "mediaTimeSec": 6.912904,
+          "audioFrontierSec": 15.3,
+          "lagSec": 8.387096,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015151,
+          "mediaTimeSec": 7.027839,
+          "audioFrontierSec": 15.4,
+          "lagSec": 8.372161,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015243,
+          "mediaTimeSec": 7.10368,
+          "audioFrontierSec": 15.5,
+          "lagSec": 8.39632,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015350,
+          "mediaTimeSec": 7.216768,
+          "audioFrontierSec": 15.6,
+          "lagSec": 8.383232,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015442,
+          "mediaTimeSec": 7.315706,
+          "audioFrontierSec": 15.7,
+          "lagSec": 8.384294,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015549,
+          "mediaTimeSec": 7.408708,
+          "audioFrontierSec": 15.8,
+          "lagSec": 8.391292,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015653,
+          "mediaTimeSec": 7.519908,
+          "audioFrontierSec": 15.9,
+          "lagSec": 8.380092000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015750,
+          "mediaTimeSec": 7.622083,
+          "audioFrontierSec": 16,
+          "lagSec": 8.377917,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015843,
+          "mediaTimeSec": 7.720746,
+          "audioFrontierSec": 16.1,
+          "lagSec": 8.379254000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748015951,
+          "mediaTimeSec": 7.816963,
+          "audioFrontierSec": 16.2,
+          "lagSec": 8.383036999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016043,
+          "mediaTimeSec": 7.914411,
+          "audioFrontierSec": 16.3,
+          "lagSec": 8.385589,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016150,
+          "mediaTimeSec": 8.028098,
+          "audioFrontierSec": 16.4,
+          "lagSec": 8.371901999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016253,
+          "mediaTimeSec": 8.117254,
+          "audioFrontierSec": 16.5,
+          "lagSec": 8.382746,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016343,
+          "mediaTimeSec": 8.212654,
+          "audioFrontierSec": 16.6,
+          "lagSec": 8.387346,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016442,
+          "mediaTimeSec": 8.318774,
+          "audioFrontierSec": 16.7,
+          "lagSec": 8.381226,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016549,
+          "mediaTimeSec": 8.411078,
+          "audioFrontierSec": 16.7,
+          "lagSec": 8.288922,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016651,
+          "mediaTimeSec": 8.52044,
+          "audioFrontierSec": 16.8,
+          "lagSec": 8.27956,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016747,
+          "mediaTimeSec": 8.622379,
+          "audioFrontierSec": 16.9,
+          "lagSec": 8.277620999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016853,
+          "mediaTimeSec": 8.714661,
+          "audioFrontierSec": 17,
+          "lagSec": 8.285339,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748016943,
+          "mediaTimeSec": 8.80997,
+          "audioFrontierSec": 17.1,
+          "lagSec": 8.290030000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017045,
+          "mediaTimeSec": 8.919028,
+          "audioFrontierSec": 17.2,
+          "lagSec": 8.280971999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017153,
+          "mediaTimeSec": 9.013367,
+          "audioFrontierSec": 17.3,
+          "lagSec": 8.286633,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017244,
+          "mediaTimeSec": 9.109906,
+          "audioFrontierSec": 17.4,
+          "lagSec": 8.290093999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017352,
+          "mediaTimeSec": 9.22579,
+          "audioFrontierSec": 17.5,
+          "lagSec": 8.27421,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017444,
+          "mediaTimeSec": 9.321771,
+          "audioFrontierSec": 17.6,
+          "lagSec": 8.278229000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017553,
+          "mediaTimeSec": 9.41866,
+          "audioFrontierSec": 17.7,
+          "lagSec": 8.28134,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017646,
+          "mediaTimeSec": 9.51749,
+          "audioFrontierSec": 17.8,
+          "lagSec": 8.28251,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017753,
+          "mediaTimeSec": 9.630685,
+          "audioFrontierSec": 17.9,
+          "lagSec": 8.269314999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017847,
+          "mediaTimeSec": 9.710332,
+          "audioFrontierSec": 17.9,
+          "lagSec": 8.189668,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748017953,
+          "mediaTimeSec": 9.823947,
+          "audioFrontierSec": 18,
+          "lagSec": 8.176053,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018047,
+          "mediaTimeSec": 9.923895,
+          "audioFrontierSec": 18.1,
+          "lagSec": 8.176105000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018153,
+          "mediaTimeSec": 10.015985,
+          "audioFrontierSec": 18.2,
+          "lagSec": 8.184014999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018242,
+          "mediaTimeSec": 10.110472,
+          "audioFrontierSec": 18.3,
+          "lagSec": 8.189528000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018353,
+          "mediaTimeSec": 10.229319,
+          "audioFrontierSec": 18.4,
+          "lagSec": 8.170680999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018447,
+          "mediaTimeSec": 10.307467,
+          "audioFrontierSec": 18.5,
+          "lagSec": 8.192533,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018553,
+          "mediaTimeSec": 10.421505,
+          "audioFrontierSec": 18.6,
+          "lagSec": 8.178495000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018643,
+          "mediaTimeSec": 10.517157,
+          "audioFrontierSec": 18.7,
+          "lagSec": 8.182843,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018753,
+          "mediaTimeSec": 10.613551,
+          "audioFrontierSec": 18.8,
+          "lagSec": 8.186449000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018846,
+          "mediaTimeSec": 10.712154,
+          "audioFrontierSec": 18.9,
+          "lagSec": 8.187845999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748018953,
+          "mediaTimeSec": 10.826635,
+          "audioFrontierSec": 19,
+          "lagSec": 8.173365,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019049,
+          "mediaTimeSec": 10.926877,
+          "audioFrontierSec": 19.1,
+          "lagSec": 8.173123000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019153,
+          "mediaTimeSec": 11.01869,
+          "audioFrontierSec": 19.2,
+          "lagSec": 8.18131,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019243,
+          "mediaTimeSec": 11.114306,
+          "audioFrontierSec": 19.2,
+          "lagSec": 8.085694,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019343,
+          "mediaTimeSec": 11.221037,
+          "audioFrontierSec": 19.3,
+          "lagSec": 8.078963,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019443,
+          "mediaTimeSec": 11.305993,
+          "audioFrontierSec": 19.4,
+          "lagSec": 8.094006999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019553,
+          "mediaTimeSec": 11.424036,
+          "audioFrontierSec": 19.5,
+          "lagSec": 8.075964,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019646,
+          "mediaTimeSec": 11.522672,
+          "audioFrontierSec": 19.6,
+          "lagSec": 8.077328000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019753,
+          "mediaTimeSec": 11.616089,
+          "audioFrontierSec": 19.7,
+          "lagSec": 8.083910999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019847,
+          "mediaTimeSec": 11.715747,
+          "audioFrontierSec": 19.8,
+          "lagSec": 8.084253,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748019952,
+          "mediaTimeSec": 11.828842,
+          "audioFrontierSec": 19.9,
+          "lagSec": 8.071157999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020046,
+          "mediaTimeSec": 11.906634,
+          "audioFrontierSec": 20,
+          "lagSec": 8.093366,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020153,
+          "mediaTimeSec": 12.021454,
+          "audioFrontierSec": 20.1,
+          "lagSec": 8.078546000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020245,
+          "mediaTimeSec": 12.117739,
+          "audioFrontierSec": 20.2,
+          "lagSec": 8.082260999999999,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020351,
+          "mediaTimeSec": 12.217826,
+          "audioFrontierSec": 20.3,
+          "lagSec": 8.082174,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020445,
+          "mediaTimeSec": 12.347147,
+          "audioFrontierSec": 20.4,
+          "lagSec": 8.052852999999999,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020553,
+          "mediaTimeSec": 12.489158,
+          "audioFrontierSec": 20.5,
+          "lagSec": 8.010842,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020643,
+          "mediaTimeSec": 12.607086,
+          "audioFrontierSec": 20.5,
+          "lagSec": 7.892913999999999,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020743,
+          "mediaTimeSec": 12.719781,
+          "audioFrontierSec": 20.6,
+          "lagSec": 7.880219000000002,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020850,
+          "mediaTimeSec": 12.853546,
+          "audioFrontierSec": 20.7,
+          "lagSec": 7.846454,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748020957,
+          "mediaTimeSec": 12.999601,
+          "audioFrontierSec": 20.8,
+          "lagSec": 7.8003990000000005,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021043,
+          "mediaTimeSec": 13.089598,
+          "audioFrontierSec": 20.9,
+          "lagSec": 7.810401999999998,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021153,
+          "mediaTimeSec": 13.232008,
+          "audioFrontierSec": 21,
+          "lagSec": 7.767992,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021248,
+          "mediaTimeSec": 13.363434,
+          "audioFrontierSec": 21.1,
+          "lagSec": 7.736566000000002,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021342,
+          "mediaTimeSec": 13.455894,
+          "audioFrontierSec": 21.2,
+          "lagSec": 7.744105999999999,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021451,
+          "mediaTimeSec": 13.605015,
+          "audioFrontierSec": 21.3,
+          "lagSec": 7.694985000000001,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021546,
+          "mediaTimeSec": 13.735901,
+          "audioFrontierSec": 21.4,
+          "lagSec": 7.664098999999998,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021654,
+          "mediaTimeSec": 13.846049,
+          "audioFrontierSec": 21.5,
+          "lagSec": 7.653950999999999,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021746,
+          "mediaTimeSec": 13.973203,
+          "audioFrontierSec": 21.6,
+          "lagSec": 7.626797000000002,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021843,
+          "mediaTimeSec": 14.101635,
+          "audioFrontierSec": 21.7,
+          "lagSec": 7.598364999999999,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748021945,
+          "mediaTimeSec": 14.21,
+          "audioFrontierSec": 21.7,
+          "lagSec": 7.489999999999998,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022053,
+          "mediaTimeSec": 14.357333,
+          "audioFrontierSec": 21.8,
+          "lagSec": 7.442667,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022148,
+          "mediaTimeSec": 14.477389,
+          "audioFrontierSec": 21.9,
+          "lagSec": 7.422610999999998,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022243,
+          "mediaTimeSec": 14.609612,
+          "audioFrontierSec": 22,
+          "lagSec": 7.390388,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022345,
+          "mediaTimeSec": 14.722849,
+          "audioFrontierSec": 22.1,
+          "lagSec": 7.377151000000001,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022443,
+          "mediaTimeSec": 14.845593,
+          "audioFrontierSec": 22.2,
+          "lagSec": 7.354407,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022550,
+          "mediaTimeSec": 14.992924,
+          "audioFrontierSec": 22.3,
+          "lagSec": 7.307076,
+          "paused": false,
+          "playbackRate": 1.25,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022642,
+          "mediaTimeSec": 15.087842,
+          "audioFrontierSec": 22.4,
+          "lagSec": 7.312157999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022751,
+          "mediaTimeSec": 15.215132,
+          "audioFrontierSec": 22.5,
+          "lagSec": 7.2848679999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022843,
+          "mediaTimeSec": 15.313071,
+          "audioFrontierSec": 22.6,
+          "lagSec": 7.286929000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748022951,
+          "mediaTimeSec": 15.407727,
+          "audioFrontierSec": 22.7,
+          "lagSec": 7.292273,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023045,
+          "mediaTimeSec": 15.506933,
+          "audioFrontierSec": 22.8,
+          "lagSec": 7.293067000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023153,
+          "mediaTimeSec": 15.622862,
+          "audioFrontierSec": 22.9,
+          "lagSec": 7.277137999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023245,
+          "mediaTimeSec": 15.698163,
+          "audioFrontierSec": 22.9,
+          "lagSec": 7.201836999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023352,
+          "mediaTimeSec": 15.813662,
+          "audioFrontierSec": 23,
+          "lagSec": 7.186337999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023447,
+          "mediaTimeSec": 15.913379,
+          "audioFrontierSec": 23.1,
+          "lagSec": 7.186621000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023553,
+          "mediaTimeSec": 16.006959,
+          "audioFrontierSec": 23.2,
+          "lagSec": 7.193041000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023646,
+          "mediaTimeSec": 16.104888,
+          "audioFrontierSec": 23.3,
+          "lagSec": 7.195112000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023753,
+          "mediaTimeSec": 16.220171,
+          "audioFrontierSec": 23.4,
+          "lagSec": 7.179828999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023843,
+          "mediaTimeSec": 16.314231,
+          "audioFrontierSec": 23.5,
+          "lagSec": 7.1857690000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748023951,
+          "mediaTimeSec": 16.410207,
+          "audioFrontierSec": 23.6,
+          "lagSec": 7.189793000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024045,
+          "mediaTimeSec": 16.509393,
+          "audioFrontierSec": 23.7,
+          "lagSec": 7.190607,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024154,
+          "mediaTimeSec": 16.624963,
+          "audioFrontierSec": 23.8,
+          "lagSec": 7.175037,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024247,
+          "mediaTimeSec": 16.703392,
+          "audioFrontierSec": 23.9,
+          "lagSec": 7.196607999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024342,
+          "mediaTimeSec": 16.804947,
+          "audioFrontierSec": 24,
+          "lagSec": 7.1950530000000015,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024442,
+          "mediaTimeSec": 16.911432,
+          "audioFrontierSec": 24.1,
+          "lagSec": 7.188568,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024542,
+          "mediaTimeSec": 16.997027,
+          "audioFrontierSec": 24.2,
+          "lagSec": 7.202973,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024647,
+          "mediaTimeSec": 17.108672,
+          "audioFrontierSec": 24.2,
+          "lagSec": 7.091328000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024742,
+          "mediaTimeSec": 17.210733,
+          "audioFrontierSec": 24.3,
+          "lagSec": 7.0892669999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024847,
+          "mediaTimeSec": 17.300545,
+          "audioFrontierSec": 24.4,
+          "lagSec": 7.099454999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748024955,
+          "mediaTimeSec": 17.41699,
+          "audioFrontierSec": 24.5,
+          "lagSec": 7.083010000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025049,
+          "mediaTimeSec": 17.516151,
+          "audioFrontierSec": 24.6,
+          "lagSec": 7.083849000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025144,
+          "mediaTimeSec": 17.596385,
+          "audioFrontierSec": 24.7,
+          "lagSec": 7.103614999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025242,
+          "mediaTimeSec": 17.701111,
+          "audioFrontierSec": 24.8,
+          "lagSec": 7.098889,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025344,
+          "mediaTimeSec": 17.809467,
+          "audioFrontierSec": 24.9,
+          "lagSec": 7.090532999999997,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025451,
+          "mediaTimeSec": 17.903183,
+          "audioFrontierSec": 25,
+          "lagSec": 7.0968170000000015,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025543,
+          "mediaTimeSec": 18.000929,
+          "audioFrontierSec": 25.1,
+          "lagSec": 7.099071000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025651,
+          "mediaTimeSec": 18.116148,
+          "audioFrontierSec": 25.2,
+          "lagSec": 7.083852,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025743,
+          "mediaTimeSec": 18.214231,
+          "audioFrontierSec": 25.3,
+          "lagSec": 7.085768999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025851,
+          "mediaTimeSec": 18.308887,
+          "audioFrontierSec": 25.4,
+          "lagSec": 7.091113,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748025945,
+          "mediaTimeSec": 18.408345,
+          "audioFrontierSec": 25.4,
+          "lagSec": 6.991654999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026053,
+          "mediaTimeSec": 18.524178,
+          "audioFrontierSec": 25.5,
+          "lagSec": 6.975822000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026145,
+          "mediaTimeSec": 18.600418,
+          "audioFrontierSec": 25.6,
+          "lagSec": 6.999582,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026253,
+          "mediaTimeSec": 18.7161,
+          "audioFrontierSec": 25.7,
+          "lagSec": 6.983899999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026345,
+          "mediaTimeSec": 18.813341,
+          "audioFrontierSec": 25.8,
+          "lagSec": 6.9866589999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026452,
+          "mediaTimeSec": 18.906518,
+          "audioFrontierSec": 25.9,
+          "lagSec": 6.993482,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026545,
+          "mediaTimeSec": 19.005424,
+          "audioFrontierSec": 26,
+          "lagSec": 6.994575999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026652,
+          "mediaTimeSec": 19.1204,
+          "audioFrontierSec": 26.1,
+          "lagSec": 6.979600000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026745,
+          "mediaTimeSec": 19.197661,
+          "audioFrontierSec": 26.2,
+          "lagSec": 7.002338999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026853,
+          "mediaTimeSec": 19.313551,
+          "audioFrontierSec": 26.3,
+          "lagSec": 6.986449,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748026942,
+          "mediaTimeSec": 19.407391,
+          "audioFrontierSec": 26.4,
+          "lagSec": 6.992608999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027042,
+          "mediaTimeSec": 19.512829,
+          "audioFrontierSec": 26.5,
+          "lagSec": 6.987171,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027147,
+          "mediaTimeSec": 19.604156,
+          "audioFrontierSec": 26.5,
+          "lagSec": 6.895844,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027254,
+          "mediaTimeSec": 19.7192,
+          "audioFrontierSec": 26.6,
+          "lagSec": 6.880800000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027346,
+          "mediaTimeSec": 19.817094,
+          "audioFrontierSec": 26.7,
+          "lagSec": 6.882905999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027453,
+          "mediaTimeSec": 19.911093,
+          "audioFrontierSec": 26.8,
+          "lagSec": 6.888907,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027546,
+          "mediaTimeSec": 20.008494,
+          "audioFrontierSec": 26.9,
+          "lagSec": 6.891506,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027652,
+          "mediaTimeSec": 20.122941,
+          "audioFrontierSec": 27,
+          "lagSec": 6.877058999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027744,
+          "mediaTimeSec": 20.199106,
+          "audioFrontierSec": 27.1,
+          "lagSec": 6.900894000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027853,
+          "mediaTimeSec": 20.316216,
+          "audioFrontierSec": 27.2,
+          "lagSec": 6.883783999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748027946,
+          "mediaTimeSec": 20.414495,
+          "audioFrontierSec": 27.3,
+          "lagSec": 6.885505000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028055,
+          "mediaTimeSec": 20.509497,
+          "audioFrontierSec": 27.4,
+          "lagSec": 6.890502999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028147,
+          "mediaTimeSec": 20.607594,
+          "audioFrontierSec": 27.5,
+          "lagSec": 6.892406000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028242,
+          "mediaTimeSec": 20.709048,
+          "audioFrontierSec": 27.6,
+          "lagSec": 6.890952000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028342,
+          "mediaTimeSec": 20.794061,
+          "audioFrontierSec": 27.7,
+          "lagSec": 6.905939,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028443,
+          "mediaTimeSec": 20.902415,
+          "audioFrontierSec": 27.7,
+          "lagSec": 6.797584999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028551,
+          "mediaTimeSec": 21.017827,
+          "audioFrontierSec": 27.8,
+          "lagSec": 6.782173,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028645,
+          "mediaTimeSec": 21.115478,
+          "audioFrontierSec": 27.9,
+          "lagSec": 6.784521999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028750,
+          "mediaTimeSec": 21.208033,
+          "audioFrontierSec": 28,
+          "lagSec": 6.791967,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028842,
+          "mediaTimeSec": 21.306246,
+          "audioFrontierSec": 28.1,
+          "lagSec": 6.793754,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748028952,
+          "mediaTimeSec": 21.422492,
+          "audioFrontierSec": 28.2,
+          "lagSec": 6.777508000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029043,
+          "mediaTimeSec": 21.499691,
+          "audioFrontierSec": 28.3,
+          "lagSec": 6.800309000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029150,
+          "mediaTimeSec": 21.61305,
+          "audioFrontierSec": 28.4,
+          "lagSec": 6.786949999999997,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029243,
+          "mediaTimeSec": 21.712735,
+          "audioFrontierSec": 28.5,
+          "lagSec": 6.787265000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029352,
+          "mediaTimeSec": 21.807909,
+          "audioFrontierSec": 28.6,
+          "lagSec": 6.792091000000003,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029444,
+          "mediaTimeSec": 21.906049,
+          "audioFrontierSec": 28.7,
+          "lagSec": 6.793951,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029550,
+          "mediaTimeSec": 22.018157,
+          "audioFrontierSec": 28.8,
+          "lagSec": 6.781843000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029642,
+          "mediaTimeSec": 22.09596,
+          "audioFrontierSec": 28.9,
+          "lagSec": 6.804039999999997,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029743,
+          "mediaTimeSec": 22.203698,
+          "audioFrontierSec": 29,
+          "lagSec": 6.796302000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029843,
+          "mediaTimeSec": 22.310317,
+          "audioFrontierSec": 29,
+          "lagSec": 6.689682999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748029951,
+          "mediaTimeSec": 22.402916,
+          "audioFrontierSec": 29.1,
+          "lagSec": 6.697084,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030043,
+          "mediaTimeSec": 22.501508,
+          "audioFrontierSec": 29.2,
+          "lagSec": 6.698491999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030151,
+          "mediaTimeSec": 22.617799,
+          "audioFrontierSec": 29.3,
+          "lagSec": 6.682200999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030243,
+          "mediaTimeSec": 22.714047,
+          "audioFrontierSec": 29.4,
+          "lagSec": 6.685952999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030349,
+          "mediaTimeSec": 22.806972,
+          "audioFrontierSec": 29.5,
+          "lagSec": 6.693028000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030456,
+          "mediaTimeSec": 22.92204,
+          "audioFrontierSec": 29.6,
+          "lagSec": 6.677960000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030549,
+          "mediaTimeSec": 23.020027,
+          "audioFrontierSec": 29.7,
+          "lagSec": 6.679973,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030657,
+          "mediaTimeSec": 23.114979,
+          "audioFrontierSec": 29.8,
+          "lagSec": 6.685020999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030749,
+          "mediaTimeSec": 23.115105,
+          "audioFrontierSec": 29.9,
+          "lagSec": 6.784894999999999,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030856,
+          "mediaTimeSec": 23.115105,
+          "audioFrontierSec": 30,
+          "lagSec": 6.884895,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748030947,
+          "mediaTimeSec": 23.115105,
+          "audioFrontierSec": 30.1,
+          "lagSec": 6.984895000000002,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031042,
+          "mediaTimeSec": 23.226449,
+          "audioFrontierSec": 30.2,
+          "lagSec": 6.9735510000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031148,
+          "mediaTimeSec": 23.339193,
+          "audioFrontierSec": 30.3,
+          "lagSec": 6.960806999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031249,
+          "mediaTimeSec": 23.446669,
+          "audioFrontierSec": 30.4,
+          "lagSec": 6.953330999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031345,
+          "mediaTimeSec": 23.528035,
+          "audioFrontierSec": 30.4,
+          "lagSec": 6.871964999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031449,
+          "mediaTimeSec": 23.638716,
+          "audioFrontierSec": 30.5,
+          "lagSec": 6.861284000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031548,
+          "mediaTimeSec": 23.744663,
+          "audioFrontierSec": 30.6,
+          "lagSec": 6.855337000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031649,
+          "mediaTimeSec": 23.83072,
+          "audioFrontierSec": 30.7,
+          "lagSec": 6.86928,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031745,
+          "mediaTimeSec": 23.933452,
+          "audioFrontierSec": 30.8,
+          "lagSec": 6.866548000000002,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031849,
+          "mediaTimeSec": 24.044072,
+          "audioFrontierSec": 30.9,
+          "lagSec": 6.855927999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748031949,
+          "mediaTimeSec": 24.129423,
+          "audioFrontierSec": 31,
+          "lagSec": 6.870577000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032049,
+          "mediaTimeSec": 24.236029,
+          "audioFrontierSec": 31.1,
+          "lagSec": 6.863971000000003,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032148,
+          "mediaTimeSec": 24.342081,
+          "audioFrontierSec": 31.2,
+          "lagSec": 6.857918999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032249,
+          "mediaTimeSec": 24.448053,
+          "audioFrontierSec": 31.3,
+          "lagSec": 6.851946999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032344,
+          "mediaTimeSec": 24.529101,
+          "audioFrontierSec": 31.4,
+          "lagSec": 6.870898999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032449,
+          "mediaTimeSec": 24.641472,
+          "audioFrontierSec": 31.5,
+          "lagSec": 6.858528,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032549,
+          "mediaTimeSec": 24.748174,
+          "audioFrontierSec": 31.6,
+          "lagSec": 6.851826000000003,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032644,
+          "mediaTimeSec": 24.828591,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.787409,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032749,
+          "mediaTimeSec": 24.940091,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.675909000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032849,
+          "mediaTimeSec": 25.04689,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.5691099999999985,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748032945,
+          "mediaTimeSec": 25.128117,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.487883,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033042,
+          "mediaTimeSec": 25.232099,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.383900999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033149,
+          "mediaTimeSec": 25.345449,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.270551000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033243,
+          "mediaTimeSec": 25.424957,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.1910430000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033349,
+          "mediaTimeSec": 25.537439,
+          "audioFrontierSec": 31.616,
+          "lagSec": 6.0785610000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033442,
+          "mediaTimeSec": 25.636706,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.979293999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033549,
+          "mediaTimeSec": 25.729511,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.886489000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033647,
+          "mediaTimeSec": 25.833495,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.7825050000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033745,
+          "mediaTimeSec": 25.93891,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.67709,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033843,
+          "mediaTimeSec": 26.041417,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.5745830000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748033949,
+          "mediaTimeSec": 26.134804,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.481196000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034047,
+          "mediaTimeSec": 26.239516,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.376484000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034145,
+          "mediaTimeSec": 26.344154,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.271846,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034249,
+          "mediaTimeSec": 26.433523,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.182476999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034343,
+          "mediaTimeSec": 26.534379,
+          "audioFrontierSec": 31.616,
+          "lagSec": 5.081620999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034449,
+          "mediaTimeSec": 26.646897,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.9691030000000005,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034545,
+          "mediaTimeSec": 26.728244,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.8877559999999995,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034649,
+          "mediaTimeSec": 26.838957,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.777042999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034746,
+          "mediaTimeSec": 26.9425,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.673500000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034849,
+          "mediaTimeSec": 27.030875,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.585124999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748034945,
+          "mediaTimeSec": 27.133519,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.482481,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035049,
+          "mediaTimeSec": 27.244241,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.371759000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035147,
+          "mediaTimeSec": 27.326806,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.289193999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035249,
+          "mediaTimeSec": 27.436212,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.1797879999999985,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035345,
+          "mediaTimeSec": 27.538842,
+          "audioFrontierSec": 31.616,
+          "lagSec": 4.077158000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035449,
+          "mediaTimeSec": 27.648301,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.9676989999999996,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035547,
+          "mediaTimeSec": 27.732865,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.8831349999999993,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035649,
+          "mediaTimeSec": 27.841523,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.774477000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035745,
+          "mediaTimeSec": 27.944006,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.671993999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035844,
+          "mediaTimeSec": 28.02783,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.588169999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748035949,
+          "mediaTimeSec": 28.140306,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.4756940000000007,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036042,
+          "mediaTimeSec": 28.239527,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.3764730000000007,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036146,
+          "mediaTimeSec": 28.328587,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.287413000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036242,
+          "mediaTimeSec": 28.43156,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.1844399999999986,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036349,
+          "mediaTimeSec": 28.545559,
+          "audioFrontierSec": 31.616,
+          "lagSec": 3.070440999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036443,
+          "mediaTimeSec": 28.624334,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.9916659999999986,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036549,
+          "mediaTimeSec": 28.737552,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.878447999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036644,
+          "mediaTimeSec": 28.838667,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.7773329999999987,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036749,
+          "mediaTimeSec": 28.929616,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.6863840000000003,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036847,
+          "mediaTimeSec": 29.033733,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.582266999999998,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748036945,
+          "mediaTimeSec": 29.138966,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.4770339999999997,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037047,
+          "mediaTimeSec": 29.246403,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.369596999999999,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037143,
+          "mediaTimeSec": 29.328107,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.2878930000000004,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037242,
+          "mediaTimeSec": 29.434105,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.181895000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037343,
+          "mediaTimeSec": 29.542262,
+          "audioFrontierSec": 31.616,
+          "lagSec": 2.0737379999999987,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037448,
+          "mediaTimeSec": 29.631833,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.9841669999999993,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037549,
+          "mediaTimeSec": 29.740269,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.8757309999999983,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037646,
+          "mediaTimeSec": 29.844052,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.7719479999999983,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037749,
+          "mediaTimeSec": 29.932264,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.6837359999999997,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037849,
+          "mediaTimeSec": 30.038714,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.5772860000000009,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748037949,
+          "mediaTimeSec": 30.145614,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.4703860000000013,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038049,
+          "mediaTimeSec": 30.230958,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.3850419999999986,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038149,
+          "mediaTimeSec": 30.337781,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.278219,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038249,
+          "mediaTimeSec": 30.444266,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.1717340000000007,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038349,
+          "mediaTimeSec": 30.529684,
+          "audioFrontierSec": 31.616,
+          "lagSec": 1.086316,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038450,
+          "mediaTimeSec": 30.636434,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.9795659999999984,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038542,
+          "mediaTimeSec": 30.735547,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.8804529999999993,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038649,
+          "mediaTimeSec": 30.848366,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.767634000000001,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038742,
+          "mediaTimeSec": 30.928001,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.6879990000000014,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038850,
+          "mediaTimeSec": 31.041798,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.5742019999999997,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748038950,
+          "mediaTimeSec": 31.148498,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.46750199999999964,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039050,
+          "mediaTimeSec": 31.23388,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.38212000000000046,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039143,
+          "mediaTimeSec": 31.333762,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.28223799999999954,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039250,
+          "mediaTimeSec": 31.447206,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.16879399999999833,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039343,
+          "mediaTimeSec": 31.52637,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0.08962999999999965,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039449,
+          "mediaTimeSec": 31.635218,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039543,
+          "mediaTimeSec": 31.725902,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039643,
+          "mediaTimeSec": 31.811853,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039750,
+          "mediaTimeSec": 31.924739,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039850,
+          "mediaTimeSec": 32.031437,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748039944,
+          "mediaTimeSec": 32.111198,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040050,
+          "mediaTimeSec": 32.223512,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040149,
+          "mediaTimeSec": 32.330041,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040250,
+          "mediaTimeSec": 32.435417,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040343,
+          "mediaTimeSec": 32.515164,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040449,
+          "mediaTimeSec": 32.628707,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040545,
+          "mediaTimeSec": 32.730616,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": false,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040645,
+          "mediaTimeSec": 32.8,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040746,
+          "mediaTimeSec": 32.8,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040854,
+          "mediaTimeSec": 32.8,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        },
+        {
+          "atEpochMs": 1785748040945,
+          "mediaTimeSec": 32.8,
+          "audioFrontierSec": 31.616,
+          "lagSec": 0,
+          "paused": true,
+          "playbackRate": 1,
+          "readyState": 4
+        }
+      ],
+      "revisionAttempts": 0,
+      "guardPaused": false,
+      "controls": {
+        "paused": true,
+        "sought": true,
+        "spedUp": true,
+        "restoredRate": true
+      },
+      "playbackStartedAtEpochMs": 1785748004540,
+      "playbackStartedAtMediaSec": 0,
+      "visibleSource": "",
+      "visibleTranslation": ""
+    }
+  },
+  "acceptance": {
+    "noSubtitleTrack": true,
+    "everyStableCueReadyBeforeDisplay": true,
+    "p95SyncErrorAtMost300Ms": true,
+    "displayedCuesNeverRewritten": true,
+    "pauseSeekRateRecovered": true,
+    "reconnectRecovered": true
+  }
+}

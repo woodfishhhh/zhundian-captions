@@ -1,0 +1,16 @@
+node_modules/
+work/
+.playwright-profile/
+*.log
+.env
+.env.*
+!.env.example
+
+# Experiment output is local by default. Only the reviewed evidence allowlist is public.
+artifacts/*
+!artifacts/README.md
+!artifacts/bilibili-vod-capability-probe.json
+!artifacts/media-clock-soak-600s.json
+!artifacts/true-sync-vod-latency-spike-probe.json
+!artifacts/true-sync-vod-probe.json
+!artifacts/true-sync-vod-probe.png

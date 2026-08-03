@@ -1,0 +1,44 @@
+name: Feature proposal
+description: Propose a user-visible feature, platform adapter, protocol path, or product-mode change.
+title: "[Proposal]: "
+labels:
+  - proposal
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Describe the problem without assuming an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Existing evidence
+      description: Link sanitized probes, protocol documentation, or comparable products. Mark inference clearly.
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed behavior
+      description: Explain true-sync/chase-live semantics and visible failure states.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and non-goals
+      description: Cover media timing, browser APIs, protocols, privacy, security, and exclusions.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance evidence
+      description: Define measurable sync, latency, stability, duration and recovery results.
+    validations:
+      required: true
+  - type: checkboxes
+    id: invariant
+    attributes:
+      label: Product check
+      options:
+        - label: This does not silently turn true-sync mode into chase-style captions.
+          required: true

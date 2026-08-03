@@ -1,0 +1,37 @@
+{
+  "name": "zhundian-captions-experiments",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Research probes for Zhundian Captions using leading audio and delayed A/V playback.",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "check": "npm run docs:check && npm run secrets:check && npm test",
+    "docs:check": "node scripts/check-docs.mjs",
+    "secrets:check": "node scripts/check-secrets.mjs",
+    "test": "node --test",
+    "probe:asr": "node scripts/probe-stepaudio.mjs",
+    "probe:translation": "node scripts/probe-stepfun-translation.mjs",
+    "probe:translation:stability": "node scripts/probe-translation-stability.mjs",
+    "probe:translation:compliance": "node scripts/probe-target-language-compliance.mjs",
+    "probe:bilibili": "node scripts/probe-bilibili-player.mjs",
+    "probe:bilibili:vod": "node scripts/probe-bilibili-vod-capabilities.mjs",
+    "probe:buffer": "node scripts/probe-bilibili-media-buffer.mjs",
+    "probe:live": "node scripts/probe-bilibili-asr-overlay.mjs",
+    "probe:live:translation": "node scripts/probe-bilibili-asr-overlay.mjs --translation",
+    "probe:live:translation:speculative": "node scripts/probe-bilibili-asr-overlay.mjs --translation --speculative",
+    "probe:live:translation:windowed": "node scripts/probe-bilibili-asr-overlay.mjs --translation --windowed",
+    "probe:live:translation:clause": "node scripts/probe-bilibili-asr-overlay.mjs --translation --clause",
+    "probe:vod:true-sync": "node scripts/probe-true-sync-vod.mjs",
+    "probe:clock:10m": "node scripts/probe-media-clock-soak.mjs",
+    "evaluate:captions": "node scripts/evaluate-caption-strategies.mjs",
+    "experiment:e2e": "npm run probe:live"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright-core": "^1.62.1",
+    "ws": "^8.21.1"
+  }
+}

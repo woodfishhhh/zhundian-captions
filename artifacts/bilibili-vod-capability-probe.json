@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-08-03T07:44:37.129Z",
+  "candidate": {
+    "bvid": "BV1bz3Q6oEMP",
+    "aid": 117024906807015,
+    "cid": 40526414259,
+    "title": "大家还想看我搬空什么店",
+    "durationSec": 199,
+    "subtitleCount": 0,
+    "selectedFrom": "Bilibili public popular list"
+  },
+  "pageEvidence": {
+    "video": {
+      "width": 360,
+      "height": 640,
+      "durationSec": 199,
+      "pausedClockAdvanceMs": 3.941,
+      "forcedResumeAttempts": 1,
+      "captureStreamAvailable": true,
+      "captureTracks": {
+        "audio": 1,
+        "video": 1
+      }
+    },
+    "playInfo": {
+      "hasDash": true,
+      "videoRepresentations": 6,
+      "audioRepresentations": 3,
+      "hasSeparateAudioUrl": true,
+      "audioCodec": "mp4a.40.2",
+      "videoCodec": "avc1.640033",
+      "source": "playurl-api",
+      "sanitizedAudioUrl": {
+        "protocol": "https:",
+        "host": "xy116x196x140x58xy.mcdn.bilivideo.cn:8082",
+        "pathExtension": "m4s",
+        "hasSignedQuery": true
+      }
+    },
+    "pageFetch": {
+      "ok": false,
+      "error": "Failed to fetch"
+    }
+  },
+  "independentAudioRequest": {
+    "ok": true,
+    "status": 206,
+    "firstByteMs": 105.1,
+    "firstChunkBytes": 960,
+    "contentRange": "bytes 0-262143/2680367",
+    "contentLength": "262144",
+    "endpoint": {
+      "protocol": "https:",
+      "host": "xy116x196x140x58xy.mcdn.bilivideo.cn:8082",
+      "pathExtension": "m4s",
+      "hasSignedQuery": true
+    },
+    "retry": 1,
+    "attempts": [
+      {
+        "ok": true,
+        "status": 206,
+        "firstByteMs": 105.1,
+        "firstChunkBytes": 960,
+        "contentRange": "bytes 0-262143/2680367",
+        "contentLength": "262144",
+        "endpoint": {
+          "protocol": "https:",
+          "host": "xy116x196x140x58xy.mcdn.bilivideo.cn:8082",
+          "pathExtension": "m4s",
+          "hasSignedQuery": true
+        },
+        "retry": 1
+      }
+    ]
+  },
+  "pageErrors": [],
+  "conclusions": {
+    "noPlatformSubtitleEntries": true,
+    "separateDashAudioAvailable": true,
+    "audioCanBeReadWhileVisiblePlayerIsPaused": true,
+    "renderedMediaCaptureAvailable": true
+  }
+}
